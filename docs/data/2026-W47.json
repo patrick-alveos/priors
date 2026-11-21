@@ -1,0 +1,1096 @@
+{
+  "week": "2026-W47",
+  "period_start": "2026-11-14",
+  "period_end": "2026-11-21",
+  "digest_name": "Priors",
+  "tagline": "Update your priors, weekly.",
+  "accent_color": "#3E5C48",
+  "sections": [
+    {
+      "key": "politics",
+      "title": "Politics & Geopolitics",
+      "stories": [
+        {
+          "section": "politics",
+          "headline": "Trump calls Putin a friend at the same summit that forgot to mention Ukraine",
+          "what_happened": "Trump, Xi and Putin held a trilateral summit and issued a joint peace declaration covering UN reform, oil supply and diplomatic immunity — but not a word on the wars in Ukraine or Iran. Days earlier Trump had greeted Putin warmly, calling their relationship \"great.\" Zelensky responded by calling Putin a \"killer.\" Meanwhile Russia struck bridges and a railway station in Kyiv with ballistic missiles, though the city's infrastructure held and residents largely shrugged off the damage.",
+          "potential_implications": "The gap between the summit's language and the week's events is the story: three major powers produced a document about diplomatic immunity and oil supply while one of them was dropping missiles on a capital city's bridges. That's not necessarily cynical — vague communiqués are often what's left when the substantive disagreements (namely, the war) can't be bridged yet — but it does suggest Ukraine's war is being managed around rather than toward resolution. A prediction market puts the odds of Ukraine holding a presidential election before 2027 at just 3%, unchanged this week, which tells you more than any summit statement: nobody expects the war, or the martial law that comes with it, to end soon. The more interesting shift to watch is rhetorical — an American president calling Putin a friend is a break from the posture of the last three years, and if it persists it will matter more for Ukraine's negotiating position than any missile strike on a bridge Kyiv has already learned to route around.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cxnv4zvmdy0jo?at_medium=RSS&at_campaign=rss",
+              "text": "frames Zelensky's \"killer\" remark as a direct rebuke of Trump's newly warm language toward Putin, highlighting how exposed Kyiv feels as Washington's tone shifts."
+            },
+            {
+              "source": "World news | The Guardian",
+              "source_url": "https://www.theguardian.com/world/2026/nov/19/china-russia-us-agree-peace-statement-no-mention-ukraine-iran-wars",
+              "text": "notes the trilateral declaration's conspicuous silence on the two live wars involving its own signatories, questioning how much the \"peace statement\" actually commits anyone to."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will Ukraine hold a presidential election before Jan 1, 2027?",
+              "probability": 0.03,
+              "delta_pp": 0.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxelectukraine"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ad75/live/e17f2c40-e56d-11f1-b01f-57dbbf219200.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cxnv4zvmdy0jo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "9bc8a6e38b5a853e",
+              "url": "https://www.bbc.co.uk/news/articles/cxnv4zvmdy0jo?at_medium=RSS&at_campaign=rss",
+              "title": "Zelensky says Putin is a 'killer' after Trump calls Russian leader a friend",
+              "source": "BBC News",
+              "published_at": "2026-11-21T08:10:25Z",
+              "summary": "Earlier this week, Trump greeted Putin ahead of a meeting in China and said the pair have a \"great relationship\".",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad75/live/e17f2c40-e56d-11f1-b01f-57dbbf219200.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "09ca9a5a658a5ee8",
+              "url": "https://www.theguardian.com/world/2026/nov/19/china-russia-us-agree-peace-statement-no-mention-ukraine-iran-wars",
+              "title": "China, Russia and US agree peace declaration with no mention of Ukraine and Iran wars",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-19T17:13:23Z",
+              "summary": "<p>Xi, Putin and Trump outline priorities that include UN reform, boosting oil supplies and ‘protection of diplomatic immunity’</p><p></p><p>China, Russia and the US say they have agreed a peace statement after an unprecedented trilateral summit, but the declaration made no mention of the wars in Ukraine and Iran caused by two of the participants.</p><p>The declaration on Thursday also outlined a set of priorities that included changing the UN, boosting oil supplies and what it said was the protection of diplomatic immunity.</p> <a href=\"https://www.theguardian.com/world/2026/nov/19/china-russia-us-agree-peace-statement-no-mention-ukraine-iran-wars\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/8a7d32d3197bc67811a5805eb05a308525f47b92/153_59_1632_1306/master/1632.jpg?width=140&quality=85&auto=format&fit=max&s=92c6d97e2934ea2f2295ecc777f5fa09",
+              "section_hint": "politics"
+            },
+            {
+              "id": "0417e0a9af903990",
+              "url": "https://www.bbc.co.uk/news/videos/c65y19wy3xl8o?at_medium=RSS&at_campaign=rss",
+              "title": "What we know about the latest Russian missile strikes on Ukraine",
+              "source": "BBC News",
+              "published_at": "2026-11-20T15:14:01Z",
+              "summary": "Russia struck bridges and railway stations in the capital Kyiv in a major attack.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a2f6/live/3145d4a0-e4f0-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "e3251cb4a7cb260c",
+              "url": "https://www.theguardian.com/world/2026/nov/21/kyiv-russian-attacks-bridges",
+              "title": "‘So what if there’s a hole? It hasn’t collapsed’: Kyiv residents unbothered by Russian attacks on city’s bridges",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-21T05:00:50Z",
+              "summary": "<p>Despite dodging tears in the tarmac, people are confident in city’s infrastructure – and will not worry about what has not happened yet</p><p>Mykola expects to drive his battered beige passenger minibus 20 to 24 times a day past the holes in the road on Kyiv’s damaged Northern Bridge that were caused by a Russian ballistic missile attack on Tuesday.</p><p>Buses are now the only motor transport allowed across the normally busy multi-lane crossing, though on their way into the city centre they have to skirt the tears in the tarmac, using the only functioning lane to get by.</p> <a href=\"https://www.theguardian.com/world/2026/nov/21/kyiv-russian-attacks-bridges\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/6d132cb3da5f06c121f49b617e424621050b17ce/188_0_5624_4500/master/5624.jpg?width=140&quality=85&auto=format&fit=max&s=b518285330ac63c934be7240c7e3a2f5",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Trump threatens 'tremendous' penalties on US firms building AI data centers abroad, with no plan yet",
+          "what_happened": "At a White House press conference on Friday, Trump said the US would not allow American companies to build data centers outside the country and threatened unspecified 'tremendous penalties' or a 'tremendous tax' on firms that do. He offered no legal mechanism, timeline, or definition of which companies or projects would be covered, and said his own officials were hearing about the idea for the first time. The comments came amid a wide-ranging briefing that also touched on Iran, Putin, Xi, and VP Vance's remarks on midterm losses.",
+          "potential_implications": "This reads much like Trump's early tariff threats: a headline-grabbing number with no policy architecture behind it, floated before the people who'd have to implement it even know it exists. That doesn't mean it's nothing — markets and foreign governments have learned to take these trial balloons seriously enough to start hedging, which is itself a cost even if the policy never materializes. The more interesting tension is domestic: several US states and cities are simultaneously restricting new data center permits over power and water concerns, so a company squeezed out of, say, Virginia or Texas now has fewer places to go, at home or abroad, than Trump's framing suggests. On the energy side, a prediction market tracking whether the US starts building a nuclear-powered data center on a military base before 2030 sits at 59%, down 4 points — a reminder that the real bottleneck for keeping AI infrastructure onshore is power generation, not presidential rhetoric. If Trump is serious about this, expect the actual fight to be over SMRs and grid interconnects, not tariffs.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
+              "text": "notes the striking absence of detail, including Trump's own admission that his team hadn't been briefed on the idea before he announced it publicly."
+            },
+            {
+              "source": "World news | The Guardian",
+              "source_url": "https://www.theguardian.com/us-news/2026/nov/20/trump-datacenters-white-house",
+              "text": "situates the threat within a sprawling, improvisational press conference that also covered an alleged Iranian dirty bomb plot and Trump's praise for Putin and Xi, suggesting the datacenter line was one of many loose threads rather than a prepared policy rollout."
+            },
+            {
+              "source": "The Verge",
+              "source_url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
+              "text": "points out the irony that while Trump wants to keep data centers onshore, states and cities across the US are simultaneously tightening restrictions on new data center construction within their own borders."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will the US start the process of building a nuclear-powered data center on a military base before 2030?",
+              "probability": 0.59,
+              "delta_pp": -4.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxdatacenter"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5eb0/live/a9cadc20-e529-11f1-99a1-253766e7ad8b.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "d020b8aa67dc2154",
+              "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
+              "title": "Trump threatens ban on US firms building AI data centres overseas",
+              "source": "BBC News",
+              "published_at": "2026-11-20T20:54:12Z",
+              "summary": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eb0/live/a9cadc20-e529-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "9a38142955443e68",
+              "url": "https://www.theguardian.com/us-news/2026/nov/20/trump-datacenters-white-house",
+              "title": "Trump threatens ‘tremendous penalties’ for US tech firms that build datacenters abroad",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-20T21:47:41Z",
+              "summary": "<p>President gives wide-ranging White House press conference and says he has ‘fantastic relationships’ with Putin and Xi</p><p>Donald Trump threatened on Friday to impose “tremendous penalties” on American tech companies that build datacenters outside the US, though he gave no details and told reporters he had not yet informed his own officials about the plan.</p><p>In a discursive press conference from the White House briefing room, Trump also said he would “look into” the report that Iran had been planning to possibly detonate a “dirty bomb” in Washington DC, and backed JD Vance over comments the vice-president made blaming Republican midterm losses on the Iran war.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/20/trump-datacenters-white-house\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/9532d886df85f2ca4c23d7e6a6341c606f995971/357_0_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=07ff49e86c3162c2f8cbd055b6230888",
+              "section_hint": "politics"
+            },
+            {
+              "id": "3afdf5a7b1a6fd8a",
+              "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
+              "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
+              "source": "The Verge",
+              "published_at": "2026-11-20T18:50:19Z",
+              "summary": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applications to build them. \"We're not going to allow our companies to build data centers outside of our country,\" Trump said at a [&#8230;]",
+              "image_url": null,
+              "section_hint": "scitech"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "World court finds Myanmar guilty of genocide — a legal first with Gaza implications",
+          "what_happened": "The International Court of Justice ruled this week, 9-6, that Myanmar's military committed genocide against the Rohingya minority during its 2017 campaign, which killed more than 10,000 people and drove 700,000 into Bangladesh. It is the first time in the ICJ's history that the court has found a state responsible for genocide, ending a seven-year legal battle. The US responded cautiously, the EU praised the court's role, and China raised concerns about judicial overreach; separately, there is growing speculation the US could sanction ICJ judges, including Nobel peace laureate Navi Pillay, given the ruling's relevance to a pending genocide case against Israel over Gaza.",
+          "potential_implications": "The headline fact here isn't really about Myanmar — a junta with no functioning government to pay reparations or hand over suspects was always going to be a low-cost first conviction for the court. The real action is the legal roadmap the judges laid out for proving genocidal intent, which is exactly the question at the center of South Africa's case against Israel. Expect that case to cite this ruling extensively. The bigger wildcard is the US reaction: sanctioning sitting ICJ judges would be an extraordinary move, essentially declaring the court itself illegitimate for touching a question involving a US ally, and would likely accelerate the court's declining relevance among major powers (China's 'judicial overreach' framing is a preview of that argument). Base rate for compliance with ICJ atrocity rulings is poor — Serbia never fully complied after Bosnia, Russia ignored the Ukraine provisional measures — so treat this as a symbolic and legal landmark rather than one that reliably produces accountability on the ground.",
+          "takes": [
+            {
+              "source": "World news | The Guardian",
+              "source_url": "https://www.theguardian.com/world/2026/nov/18/us-sanctions-icj-judges-myanmar-genocide-ruling-israel-gaza-court",
+              "text": "warns that Washington may move to sanction ICJ judges, including Nobel laureate Navi Pillay, precisely because this ruling could set precedent for the Gaza case against Israel."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://i.guim.co.uk/img/media/a03f114d715bb74ab2b82e63a222dbf68b76637b/194_0_2161_1729/master/2161.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=241d36456a6aa7c9bcc0d9abfc3646a5",
+            "attribution": "World news | The Guardian",
+            "attribution_url": "https://www.theguardian.com/world/2026/nov/18/us-sanctions-icj-judges-myanmar-genocide-ruling-israel-gaza-court"
+          },
+          "articles": [
+            {
+              "id": "11b2c0aec9d7aaef",
+              "url": "https://www.theguardian.com/world/2026/nov/18/us-sanctions-icj-judges-myanmar-genocide-ruling-israel-gaza-court",
+              "title": "Fears grow that US will put Nobel-winning judge under sanctions after Myanmar genocide ruling",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-18T09:58:28Z",
+              "summary": "<p>A ruling against Myanmar could set precedent for court’s judgment on Israel’s actions in Gaza</p><p>Fears are growing that the US could impose sanctions on judges at the international court of justice, including this year’s <a href=\"https://www.theguardian.com/world/2026/oct/09/navanethem-navi-pillay-wins-nobel-peace-prize\">Nobel peace prize winner, Navi Pillay</a>, if the <a href=\"https://www.theguardian.com/world/2026/nov/15/myanmar-rohingya-genocide-icj\">court rules on Thursday that the Myanmar government committed genocide</a> against the Rohingya.</p><p>The ICJ has never found a state responsible for committing genocide, and a significant factor in previous cases has been how to prove “intent” in a crime defined as acts committed with the “intent to destroy, in whole or in part” a national, ethnical, racial or religious group.</p> <a href=\"https://www.theguardian.com/world/2026/nov/18/us-sanctions-icj-judges-myanmar-genocide-ruling-israel-gaza-court\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/a03f114d715bb74ab2b82e63a222dbf68b76637b/194_0_2161_1729/master/2161.jpg?width=140&quality=85&auto=format&fit=max&s=47f1524f7013cb8ff259c8847b637917",
+              "section_hint": "politics"
+            },
+            {
+              "id": "644ba74b9c8eda8e",
+              "url": "https://www.theguardian.com/law/2026/nov/20/us-eu-reaction-myanmar-rohingya-genocide-icj-ruling-trump-international-law",
+              "title": "US reacts cautiously to Myanmar genocide ruling as EU praises ‘critical’ role of UN’s top court",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-20T11:57:43Z",
+              "summary": "<p>Reactions to ICJ ruling underline global divisions over court with China raising concerns about judicial overreach</p><p>The US has greeted with caution the world’s highest court’s ruling that <a href=\"https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar\">Myanmar committed genocide</a> against its Rohingya minority, while China has raised concerns of judicial overreach.</p><p>Reactions to Thursday’s historic ruling underlined deep international division over the role of the court and similar institutions. The international court of justice (ICJ) had never previously found a state responsible for genocide and the decision could set a precedent for future genocide claims, notably a <a href=\"https://www.theguardian.com/world/2024/jan/11/icj-case-against-israel-could-finally-empower-the-genocide-convention\">case against Israel</a>.</p> <a href=\"https://www.theguardian.com/law/2026/nov/20/us-eu-reaction-myanmar-rohingya-genocide-ic",
+              "image_url": "https://i.guim.co.uk/img/media/5988d82b73797347e49b6c59007fbef9ae747fbb/264_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3d3d5da12d382fb35136edd4ce049ed7",
+              "section_hint": "politics"
+            },
+            {
+              "id": "e867d5490daa2007",
+              "url": "https://www.theguardian.com/global-development/2026/nov/19/everyone-struggled-for-this-justice-tears-in-court-as-rohingya-vindicated-in-myanmar-genocide-ruling",
+              "title": "‘Everyone struggled for this justice’: tears in court as Rohingya vindicated in Myanmar genocide ruling",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-19T16:15:52Z",
+              "summary": "<p>Relief in the immediate aftermath of a landmark ruling, but what happens next is in the hands of governments around the world</p><p>There were tears in the halls of The Hague in the Netherlands and an eruption of applause in the refugee camps of Bangladesh as the scattered communities of Rohingya watched the <a href=\"https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar\">UN’s top court rule the Myanmar military</a> had committed genocide against them.</p><p>For almost a decade, the Rohingya have awaited this moment; recognition from the international court of justice (ICJ) that Myanmar in 2017 intentionally tried to destroy the mostly Muslim minority group through a campaign of mass killings and rape. More than 10,000 Rohingya were killed and 700,000 fled to neighbouring Bangladesh.</p> <a href=\"https://www.theguardian.com/global-development/2026/nov/19/everyone-struggled-for-this-justice-tears-in-court-as-rohingya-vindicated-i",
+              "image_url": "https://i.guim.co.uk/img/media/4e0b4c5c18a104b80eb856eb0e127b220dae2103/219_0_3448_2758/master/3448.jpg?width=140&quality=85&auto=format&fit=max&s=5ed800299799e0f85c0522c5daefd9d0",
+              "section_hint": "politics"
+            },
+            {
+              "id": "494a84273146762f",
+              "url": "https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar",
+              "title": "Myanmar committed genocide against Rohingya minority, world’s top court rules",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-19T13:52:10Z",
+              "summary": "<p>Judgment finds ‘intent to destroy a substantial part of the Rohingya population’ after case seen as critical test for dealing with most serious of state crimes</p><p>Myanmar committed genocide against its Rohingya minority during a 2017 military campaign, the world’s highest court has ruled, in a historic and unprecedented decision.</p><p>The judgment from the international court of justice (ICJ) – which has never previously found a state responsible for genocide – ends a seven-year legal battle that was seen as a critical global test for dealing with the most serious of all state crimes.</p> <a href=\"https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/16e3b91946d9a70788aadd1f8242b43c0244fe94/443_0_2913_2329/master/2913.jpg?width=140&quality=85&auto=format&fit=max&s=dd0fed01b92f1c8ac94e55192bc965d1",
+              "section_hint": "politics"
+            },
+            {
+              "id": "9d73a58cb838c3e8",
+              "url": "https://www.theguardian.com/world/2026/nov/21/rohingya-who-escaped-myanmars-genocide-tell-their-stories",
+              "title": "When you see smoke, run: Rohingya who escaped Myanmar’s genocide tell their stories",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-21T04:00:47Z",
+              "summary": "<p>Survivors recount rivers red with blood and burning nearby villages serving as an urgent warning to flee their homes</p><p>Smoke was often the signal to run – seen from a distance, it was the indication for Rohingya that a neighbouring village was under attack and that theirs would be next.</p><p>In other places, they saw the rivers run red and would pull out the bodies, perform quick burial rites and then flee.</p> <a href=\"https://www.theguardian.com/world/2026/nov/21/rohingya-who-escaped-myanmars-genocide-tell-their-stories\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/2ff5d1e8e72cae560f6ff28cfc6de81f85a9e5e0/805_50_3971_3177/master/3971.jpg?width=140&quality=85&auto=format&fit=max&s=702471ece579024da236e1a8b3f5208a",
+              "section_hint": "politics"
+            },
+            {
+              "id": "74bf733e801e15fa",
+              "url": "https://www.theguardian.com/law/2026/nov/19/myanmar-ruling-new-relevance-genocide-convention-messages-israel",
+              "title": "Myanmar ruling gives new relevance to genocide convention and is ‘full of messages’ for Israel",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-19T17:14:55Z",
+              "summary": "<p>Hailed as ‘a rare moment of justice’, judges’ decision sets out a roadmap for assessing the question of intent</p><p>The <a href=\"https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar\">international court of justice (ICJ) verdict</a> making Myanmar the first country in history to be found guilty of committing genocide does not just deliver justice for Rohingya victims. It also gives the 1948 <a href=\"https://treaties.un.org/doc/publication/unts/volume%2078/volume-78-i-1021-english.pdf\">genocide convention</a> new relevance in governing the actions of nation states.</p><p>In their nine votes to six majority ruling, the panel of judges in The Hague set out a detailed roadmap for how the convention should be applied to real-world situations in which a government is accused of committing genocide against a whole population group, especially when it comes to assessing the question of intent.</p> <a href=\"https://www.theguardian.com/",
+              "image_url": "https://i.guim.co.uk/img/media/12a1d2778195e55812e2b14410698d1ff3269a45/107_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=e836f93787b1a456eab77e2cd528e1be",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "COP31 runs into overtime as fossil fuels and funding stay unresolved",
+          "what_happened": "COP31 in Antalya, Turkey, ran past its scheduled November 20 close with nearly 200 countries deadlocked over fossil fuel language and climate financing. China's delegation, represented by adviser Wang Yi, used the overtime to push a separate proposal: get countries to commit to deriving 35% of their energy from electricity by 2035, framed as low-carbon electrification with help offered to developing nations. Meanwhile UN Resident Coordinators from Cabo Verde, Nepal, and Türkiye used the summit to press the case that financing promises need to turn into actual implementation on the ground.",
+          "potential_implications": "COPs running into overtime over fossil fuel and funding language is close to a base rate at this point — it happened at Dubai, at Baku, and now at Antalya — so the deadlock itself isn't news so much as the specific fault lines are. What's worth watching is whether China's electrification push (35% of energy from electricity by 2035) becomes a substitute for a fossil-fuel phaseout commitment that rich and poor countries can't agree on; pledging supply-side infrastructure is generally easier to get consensus on than demand-side fossil fuel restrictions, because it doesn't require anyone to leave money on the table immediately. The prediction markets here are telling: the world is given a 67% chance of passing 2°C before 2050 (down only 1pp this week) and the US is given just an 8% chance of meeting its own climate goals. Neither number moved much, which suggests traders aren't treating COP31's outcome, whatever it ends up being, as likely to change the trajectory much either way. If you're a betting person, the realistic range of outcomes here is: a watered-down joint statement with vague electrification language, modest financing commitments that under-deliver on implementation (per the UN coordinators' concern), and the 2°C odds staying roughly where they are next year too.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
+              "text": "frames the talks as a genuine deadlock, with nearly 200 countries unable to bridge the fossil fuel divide even in overtime."
+            },
+            {
+              "source": "World news | The Guardian",
+              "source_url": "https://www.theguardian.com/environment/2026/nov/21/china-commits-low-carbon-electrification-help-others-improve",
+              "text": "highlights China's electrification pitch as a notable, exclusive commitment that could offer a path forward distinct from the stalled fossil fuel fight."
+            },
+            {
+              "source": "United Nations Sustainable Development Group",
+              "source_url": "https://unsdg.un.org/latest/stories/islands-himalayas-un-resident-coordinators-bring-urgency-antalya",
+              "text": "centers the perspective of UN coordinators from vulnerable countries, arguing the real test is whether financing pledges translate into implementation on the ground."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will the US meet its climate goals?",
+              "probability": 0.079,
+              "delta_pp": 0.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxusclimate"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Will the world pass 2 degrees Celsius over pre-industrial levels before 2050?",
+              "probability": 0.67,
+              "delta_pp": -1.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxwarming"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5253/live/c9ca5500-e579-11f1-a5f6-b3028adf2d6d.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "e54ec07f73645f1c",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
+              "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
+              "source": "BBC News",
+              "published_at": "2026-11-21T09:52:11Z",
+              "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5253/live/c9ca5500-e579-11f1-a5f6-b3028adf2d6d.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "f46ca9a79cba57f0",
+              "url": "https://www.theguardian.com/environment/2026/nov/21/china-commits-low-carbon-electrification-help-others-improve",
+              "title": "China commits to low-carbon electrification and help for others to improve",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-21T09:47:57Z",
+              "summary": "<p><strong>Exclusive:</strong> Countries at Cop31 are being urged to commit to deriving 35% of their energy from electricity by 2035</p><ul><li><p><a href=\"https://www.theguardian.com/environment/live/2026/nov/21/cop31-climate-deal-latest-news-updates\">Cop31 live – latest updates</a></p></li></ul><p>China is pushing for rapid electrification of its economy using low-carbon energy and will help other countries do the same, a senior member of the Chinese delegation at the <a href=\"https://www.theguardian.com/environment/cop31\">Cop31 UN climate</a> summit has said.</p><p>Wang Yi, a professor of energy and environment policy at the Chinese Academy of Sciences and a senior adviser to China’s government, said: “End-use electrification is a very clear direction. We can follow this direction while making the source of electricity clean. That’s the way to go forward.”</p> <a href=\"https://www.theguardian.com/environment/2026/nov/21/china-commits-low-carbon-electrification-help-others-improve\">C",
+              "image_url": "https://i.guim.co.uk/img/media/9e68aee336577ce0e768fd142e23caf3b9396a18/240_71_6107_4885/master/6107.jpg?width=140&quality=85&auto=format&fit=max&s=71e768ed29a219f5ff58d9520b737a67",
+              "section_hint": "politics"
+            },
+            {
+              "id": "de9e0ce90934549e",
+              "url": "https://www.lemonde.fr/en/environment/article/2026/11/20/cop31-fossil-fuels-and-climate-funding-take-center-stage-in-final-stretch-of-negotiations_6785737_114.html",
+              "title": "COP31: Fossil fuels and climate funding take center stage in final stretch of negotiations",
+              "source": "Le Monde.fr",
+              "published_at": "2026-11-20T22:35:30Z",
+              "summary": "The talks at the 31st World Climate Conference (COP31) in Antalya, Turkey, were scheduled to conclude on November 20. Deliberations continued into overtime due to lack of agreement on key issues such as fossil fuels and funding.",
+              "image_url": "https://img.lemde.fr/2026/11/20/1/0/5500/3666/1440/960/60/0/f139425_ftp-1-jffoew2a5gyb-2026-11-20t143649z-1236454159-rc2proagsqo7-rtrmadp-3-climate-cop31.JPG",
+              "section_hint": "politics"
+            },
+            {
+              "id": "2f5752d8d314a356",
+              "url": "https://unsdg.un.org/latest/stories/islands-himalayas-un-resident-coordinators-bring-urgency-antalya",
+              "title": "From Islands to the Himalayas: UN Resident Coordinators Bring Urgency to Antalya",
+              "source": "United Nations Sustainable Development Group",
+              "published_at": "2026-11-20T22:27:55Z",
+              "summary": "Amid calls for stronger climate financing at COP31, UN Resident Coordinators in Cabo Verde, Nepal and Türkiye shared what implementation looks like on the ground, what their countries need most and why the promises made must translate into action.",
+              "image_url": "https://unsdg.un.org/sites/default/files/2026-11/UNICEF%20Nepal-CSKarki.jpg",
+              "section_hint": "politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "Business & Markets",
+      "stories": [
+        {
+          "section": "business",
+          "headline": "Anthropic's record IPO can't stop the broader AI sell-off",
+          "what_happened": "Anthropic went public on November 19, raising $81bn and briefly touching a $1.3tn valuation after shares closed up 17% on debut, making it one of the most valuable public companies and minting several new billionaires among its seven founders. The rally didn't last: by Friday, November 20, Anthropic's stock was sliding and dragging the broader market with it. The Nasdaq erased all its 2026 gains, closing down roughly 5% from where it started the year, while the S&P 500 fell 3.7% and both the S&P and Dow slipped into correction territory. Wall Street's VIX \"fear gauge\" hit 40, and investors rotated out of AI-linked tech and into bonds and lower-priced value stocks.",
+          "potential_implications": "The whiplash — a trillion-dollar debut followed by a market-wide correction within 48 hours — is a reminder of how much of the broader index now rides on a handful of AI names. When AI stocks carried the market up all year, as several outlets note, it was mathematically inevitable they'd carry it down too once sentiment cracked; this isn't really a story about Anthropic specifically so much as about concentration risk finally being repriced. A VIX reading of 40 signals real fear, not just a routine wobble (anything above 30 historically marks periods of genuine stress, like 2020 or 2022), but fear gauges spike and fall quickly, and corrections of 10% happen on average about once a year without turning into bear markets. The honest uncertainty here is whether this is the start of the long-predicted AI capex unwind — too much money chasing compute and models that haven't yet proven their revenue case — or just a sharp, healthy cooldown after a stock that priced in years of flawless execution met its first bad week. Watch whether the rotation into value and bonds persists past a few sessions; that's a better tell than any single day's headline move.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cj4gnpzll020o?at_medium=RSS&at_campaign=rss",
+              "text": "frames Anthropic's listing as a test case for the entire AI industry, warning that even a historic IPO may not be enough to keep a broader AI bubble from deflating."
+            },
+            {
+              "source": "Business | The Guardian",
+              "source_url": "https://www.theguardian.com/us-news/video/2026/nov/19/our-ai-future-stateside",
+              "text": "argues the IPO, recent tech outages, and Nvidia's leadership chaos are all symptoms of the same phenomenon: an industry taking on unprecedented risk to keep betting on AI's eventual payoff, regardless of the warning signs."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/03d5/live/7b6fe9b0-e4ed-11f1-8781-bf15c9202663.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "53ba164e0140f69f",
+              "url": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
+              "title": "Tech stock sell-off drags markets down as Anthropic shares slide",
+              "source": "BBC News",
+              "published_at": "2026-11-20T22:42:47Z",
+              "summary": "Pressures weighed on US markets, with the S&amp;P 500 and the Dow Jones Industrial Average pushed into correction territory.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03d5/live/7b6fe9b0-e4ed-11f1-8781-bf15c9202663.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "0d485e0dfc8d69ca",
+              "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+              "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day of trading",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-20T21:38:17Z",
+              "summary": "<p>The Nasdaq lost trillions in value, with the AI startup’s IPO failing to buoy it as investors question huge sums being poured into AI buildout</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/nov/19/who-are-anthropic-founders\">Who are Anthropic’s seven co-founders, now worth $180bn?</a></p></li></ul><p>As Anthropic’s stock dropped during its second day of trading, the wider stock market dipped with it. On Friday, the Nasdaq Composite erased all its gains for 2026 and closed down 5% from its value on 1 January. The Dow Jones Industrial Average and S&amp;P 500 closed in correction territory.</p><p>Anthropic’s <a href=\"https://www.theguardian.com/technology/2026/nov/19/anthropic-public-trading-ipo\">record-breaking IPO</a> failed to stem a global sell-off in AI-linked companies, and the tech-heavy Nasdaq erased some <a href=\"https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90?mod=WSJ_home_mediumtopper_pos_1\">$",
+              "image_url": "https://i.guim.co.uk/img/media/578833ee207aab76c1b6a542f17226703dbd735b/686_0_5336_4269/master/5336.jpg?width=140&quality=85&auto=format&fit=max&s=95af56c4e78299bd447fd1e5bd03b452",
+              "section_hint": "politics"
+            },
+            {
+              "id": "8febbadd7da71c0f",
+              "url": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_medium=RSS&at_campaign=rss",
+              "title": "Anthropic becomes one of world's most valuable public companies in stock market debut",
+              "source": "BBC News",
+              "published_at": "2026-11-19T23:33:51Z",
+              "summary": "Anthropic is the first purely AI company to be publicly listed, creating a test for the entire industry.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7d/live/94082910-e452-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "787ec3ea015eb548",
+              "url": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
+              "title": "Anthropic raises $81bn in record-breaking stock market debut",
+              "source": "BBC News",
+              "published_at": "2026-11-19T15:58:58Z",
+              "summary": "The company behind the Claude chatbot will become one of the most valuable firms in the world.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a11/live/4dfcb420-e37d-11f1-b879-03485a55c082.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "1c9f1ec88723e6c1",
+              "url": "https://www.bbc.co.uk/news/articles/cj4gnpzll020o?at_medium=RSS&at_campaign=rss",
+              "title": "Simon Jack: Can Anthropic's record-breaking IPO stop the AI bubble bursting?",
+              "source": "BBC News",
+              "published_at": "2026-11-18T21:28:08Z",
+              "summary": "Anthropic's hotly anticipated IPO is expected to put it in the top 10 most valuable US companies, but the future is uncertain.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcc1/live/0bb55690-e36d-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "068c8774918ba656",
+              "url": "https://www.bbc.co.uk/news/videos/cwg7l01vg081o?at_medium=RSS&at_campaign=rss",
+              "title": "How did Anthropic's stock market debut unfold?",
+              "source": "BBC News",
+              "published_at": "2026-11-19T23:52:25Z",
+              "summary": "The BBC's Samira Hussain breaks down the AI company's first day as a publicly traded company, as shares closed up 17%.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d424/live/6731c740-e478-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "0e74cf8e826ca907",
+              "url": "https://www.bbc.co.uk/news/videos/c6y0x84xx22wo?at_medium=RSS&at_campaign=rss",
+              "title": "Who are the investors ready to jump on Anthropic?",
+              "source": "BBC News",
+              "published_at": "2026-11-19T01:22:38Z",
+              "summary": "The BBC's Samira Hussain speaks to a retail investor eagerly waiting for the AI company's stock to go live on Thursday.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d1a/live/8e8f8740-e3b6-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "4890d4f9638ab71d",
+              "url": "https://www.bbc.co.uk/news/articles/cmd7159vlr85o?at_medium=RSS&at_campaign=rss",
+              "title": "The seven Anthropic founders who are about to become multi-billionaires",
+              "source": "BBC News",
+              "published_at": "2026-11-18T23:42:07Z",
+              "summary": "The AI company behind Claude is about to sell its shares on the US stock market - making its founders very rich.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f70c/live/7ee6d930-e346-11f1-99aa-0f40b013ad11.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "422af6f76f1e8651",
+              "url": "https://www.theguardian.com/news/video/2026/nov/20/is-claude-creator-anthropic-really-worth-15-trillion-the-latest",
+              "title": "Is Claude creator Anthropic really worth $1.3 trillion? - The Latest",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-20T18:53:50Z",
+              "summary": "<p>The AI firm and Claude chatbot maker Anthropic has made a historic stock market debut, with a peak valuation of $1.3tn on its first day of trading. It marks a remarkable ascent for a start-up launched in just 2021 by a group of ex-OpenAI staffers. Anthropic’s CEO, Dario Amodei, said the record-breaking IPO had ‘strengthened’ the company’s resolve to ‘do the right thing’. Despite the excitement, the Guardian’s head of business John Collingridge tells Lucy Hough that there are still challenges ahead for the global AI industry</p> <a href=\"https://www.theguardian.com/news/video/2026/nov/20/is-claude-creator-anthropic-really-worth-15-trillion-the-latest\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/2839cb432ed7a9109cae590901c997504e803e00/952_678_2493_1994/master/2493.jpg?width=140&quality=85&auto=format&fit=max&s=c5ba4e724214eaa8cc007909583ea93a",
+              "section_hint": "business"
+            },
+            {
+              "id": "741d1721a6c3bf7c",
+              "url": "https://www.theguardian.com/technology/2026/nov/20/anthropic-ipo-historic-stock-market-debut-key-takeaways-what-next-for-ai",
+              "title": "Anthropic’s historic stock market debut: key takeaways, and what comes next for the AI industry",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-20T03:33:45Z",
+              "summary": "<p>A record breaking IPO has raised billions for the AI frontier lab – but experts say the coming months could prove bumpy, as the industry faces a variety of challenges</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/nov/19/anthropic-public-trading-ipo\"><strong>Anthropic closes first day of public trading at $1.3tn valuation after largest-ever IPO</strong></a></p></li></ul><p>In the end, Anthropic’s much-anticipated IPO more than lived up to the hype. The market’s embrace of one of the AI industry’s most talked about companies has resulted in the maker of the Claude chatbot becoming one of the world’s most valuable firms after just one day of trading.</p><p>With many of the company’s founders, investors and employees <a href=\"https://www.theguardian.com/technology/2026/nov/19/who-are-anthropic-founders\">now worth billions of dollars</a> – and demand for the company’s stock remaining resilient – attention now turns to the stability of the wider market, and the global",
+              "image_url": "https://i.guim.co.uk/img/media/61ed24035e251e6542b667ba9186f9479f108506/240_0_4204_3363/master/4204.jpg?width=140&quality=85&auto=format&fit=max&s=035500278e5a57ed65ddb04b90dc5540",
+              "section_hint": "business"
+            },
+            {
+              "id": "ac1d25cb281f7337",
+              "url": "https://www.barrons.com/articles/stock-market-vix-fear-gauge-ai-d1012e90",
+              "title": "The Fear Gauge Hit 40. What the Market Is Worried About.",
+              "source": "Barron's",
+              "published_at": "2026-11-20T22:26:00Z",
+              "summary": "Investors no longer believe the AI bull case. They fear an unwinding is coming.",
+              "image_url": "https://images.barrons.com/im-21257679/social",
+              "section_hint": "business"
+            },
+            {
+              "id": "622bec54c27571e8",
+              "url": "https://www.reuters.com/business/finance/ai-tech-rout-prompts-us-investors-rush-into-value-stocks-2026-11-20/",
+              "title": "AI tech rout prompts US investors to rush into value stocks",
+              "source": "Reuters",
+              "published_at": "2026-11-20T22:16:35Z",
+              "summary": "Wall Street fled ​headlong on Friday from the AI boom to the relative safety of bonds and lower-priced shares outside the tech sector.",
+              "image_url": "https://www.reuters.com/resizer/v2/JF3OZNW25FKPBGROUYYWJVYHSU.jpg?auth=2bb0eb015eae09188ccc6e125e77117ce84c497eaa47cac768d07058486c77c5&height=1005&width=1920&quality=80&smart=true",
+              "section_hint": "business"
+            },
+            {
+              "id": "8dcb0172596ba459",
+              "url": "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative",
+              "title": "S&P 500 sinks 3.7% and the Nasdaq composite goes negative for the year",
+              "source": "NPR",
+              "published_at": "2026-11-20T22:11:29Z",
+              "summary": "AI stocks have hefty market values and have a much bigger impact on the market's direction. They were responsible for Wall Street's big gains this year and are now behind the big slide for the market.",
+              "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7561x4253+0+394/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F44%2Fb43d4bb943bb9b380c4b94631ed4%2Fap26321557592396.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "6525304705f2bd33",
+              "url": "https://www.theguardian.com/us-news/video/2026/nov/19/our-ai-future-stateside",
+              "title": "Outages, spies, and trillion-dollar IPOs: is this our AI future? – Stateside with Kai and Carter",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-19T11:00:26Z",
+              "summary": "<p>It has been a wild few weeks in the world of tech. First, Jensen Huang’s extramarital affairs, including with an alleged Chinese spy, forced an unimaginable leadership change at Nvidia – arguably the most consequential company in AI development. Then, chaos erupted as a rolling set of IT outages disrupted flights, banking, tech companies and the federal government. And now, Anthropic is blowing minds with a trillion-dollar IPO – one of the largest in stock market history. The Atlantic’s tech writer Charlie Warzel tells<a href=\"https://www.theguardian.com/profile/kai-wright\"> Kai Wright</a> that these events are linked: they’re all examples of the ways in which we shoulder unprecedented risk today, in order to bet on AI’s future reward. It’s a convoluted logic that keeps the AI race speeding forward, no matter how many warning signs it blows past. Charlie Warzel is also host of the Atlantic’s podcast<a href=\"https://www.theatlantic.com/podcasts/galaxy-brain/\"> Galaxy Brain</a>.</p> <",
+              "image_url": "https://i.guim.co.uk/img/media/ccbfb20cc448f83eb6c97aa4bd0d48b9bf0ada9b/0_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=50d96cc8cb925210c559b488c0b3c29a",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "California subpoenas Nvidia over whether its chips ended up in China",
+          "what_happened": "California's attorney general, Rob Bonta, issued an investigative subpoena to Nvidia seeking to determine whether advanced chips the company exported wound up in China in violation of US restrictions, and whether Nvidia misled investors about it. The probe follows the abrupt resignation of co-founder and longtime CEO Jensen Huang on November 12. Nvidia nonetheless reported strong quarterly sales this week and said it will not bring Huang back, while its board has reportedly approached Arm CEO Rene Haas as a potential successor. Separately, US lawmakers are pushing for tighter AI chip export rules as part of a broader crackdown on China-bound semiconductors.",
+          "potential_implications": "The headline risk here isn't really the export violation itself — Nvidia has navigated export-control ambiguity before — it's the investor-fraud angle, which is a different legal animal with real teeth if California can show Nvidia knew and didn't disclose it. That said, state AG subpoenas are investigative, not indictments; plenty of these wind down with settlements or nothing at all, so I wouldn't price in a guilty verdict yet. What's more interesting is that the stock-relevant signal (soaring sales, no interim CEO drama hitting the business) suggests the market is treating this as a governance scandal rather than a demand problem, which is probably the correct read for now. The bigger second-order effect is political: this is landing right as Congress is already moving to tighten remote-access rules on AI chips, so Nvidia's scandal gives export hawks a concrete case study to point to, likely accelerating rules that make compliance costlier for the whole industry, not just Nvidia.",
+          "takes": [
+            {
+              "source": "World news | The Guardian",
+              "source_url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+              "text": "reports that attorney general Rob Bonta says the scandal 'raises bright red flags' and frames the probe explicitly around whether Nvidia misled its own investors, not just regulators."
+            },
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm2kl50vkwkdo?at_medium=RSS&at_campaign=rss",
+              "text": "emphasizes that Nvidia's board is moving on decisively, posting strong sales and ruling out a Huang comeback, suggesting confidence that the business can outrun the scandal."
+            },
+            {
+              "source": "Al Jazeera",
+              "source_url": "https://www.aljazeera.com/economy/2026/11/20/us-lawmakers-push-for-tougher-ai-chip-rules-amid-china-export-crackdown",
+              "text": "situates the Nvidia case inside a wider Washington push for stricter chip export enforcement, arguing the scandal is becoming political ammunition for lawmakers who want tougher rules."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://i.guim.co.uk/img/media/d8e256cb4f13741672cadb73a1484717745e43a9/424_0_4240_3392/master/4240.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ba5ae30a51442a04ba6a938dbed986dd",
+            "attribution": "World news | The Guardian",
+            "attribution_url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china"
+          },
+          "articles": [
+            {
+              "id": "27fc5802fd1bbae9",
+              "url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+              "title": "California investigates Nvidia over whether chip exports ended up in China",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-20T09:18:30Z",
+              "summary": "<p>State attorney says scandal ‘raises bright red flags’ and aims to find out if company misled investors</p><p>California has served an investigative subpoena on Nvidia after a scandal that <a href=\"https://www.theguardian.com/technology/2026/nov/12/nvidia-ceo-jensen-huang-resigns\">prompted the departure</a> of co-founder and longtime chief executive Jensen Huang.</p><p>Rob Bonta, the US state’s attorney general, issued the subpoena as part of an investigation into whether exports of the California-based company’s advanced semiconductor chips ended up in China, contravening US restrictions.</p> <a href=\"https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/d8e256cb4f13741672cadb73a1484717745e43a9/424_0_4240_3392/master/4240.jpg?width=140&quality=85&auto=format&fit=max&s=f875503b0a0e2e369b1530c1955aa42a",
+              "section_hint": "politics"
+            },
+            {
+              "id": "a178720431e75cf7",
+              "url": "https://www.bbc.co.uk/news/articles/cqn70vxp5p4no?at_medium=RSS&at_campaign=rss",
+              "title": "California targets Nvidia in China AI chip probe",
+              "source": "BBC News",
+              "published_at": "2026-11-19T23:04:30Z",
+              "summary": "The probe by California, where the AI chipmaker has its global headquarters, follows former CEO Jensen Huang's departure.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b75/live/e227dc20-e46c-11f1-950d-9b3226707024.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "58ccec08be884d74",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kl50vkwkdo?at_medium=RSS&at_campaign=rss",
+              "title": "Nvidia says it won't reinstate Huang as it reports soaring sales",
+              "source": "BBC News",
+              "published_at": "2026-11-18T01:18:18Z",
+              "summary": "The AI chip giant reported strong quarterly earnings on Tuesday after the dramatic exit of Jensen Huang.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e48/live/58880030-e2d7-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "9194ddb079718aec",
+              "url": "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
+              "title": "How important are Nvidia and Jensen Huang to the US economy?",
+              "source": "BBC News",
+              "published_at": "2026-11-18T06:04:21Z",
+              "summary": "The former Nvidia chief executive has been at the centre of the artificial intelligence boom.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8241/live/e3e3a9c0-e2a7-11f1-8226-87dfa5049e9a.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "aaa83c2877351dc6",
+              "url": "https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas",
+              "title": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-19T11:29:01Z",
+              "summary": "<p>CEO of Cambridge-based firm viewed as leading contender to replace co-founder Jensen Huang according to reports</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/nov/19/anthropic-float-stock-market-nasdaq-raises-81bn-record-ipo-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>Nvidia’s headhunters have reportedly approached the chief executive of the Cambridge-based chip company Arm, in its search for a new leader after Jensen Huang’s dramatic exit.</p><p>Heidrick &amp; Struggles, the recruiting firm hired by the company’s board, has started contacting potential candidates, according to Bloomberg.</p> <a href=\"https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/ce0d34e7679c080109b46bd269b8671589afd5e7/319_0_3193_2556/master/3193.jpg?width=140&quality=85&auto=format&fit=max&s=96cd2fb09886a1435b10ac92e0a8d3a6",
+              "section_hint": "business"
+            },
+            {
+              "id": "26923cff77c9a451",
+              "url": "https://www.aljazeera.com/economy/2026/11/20/us-lawmakers-push-for-tougher-ai-chip-rules-amid-china-export-crackdown",
+              "title": "US lawmakers push for tougher AI chip rules amid China export crackdown",
+              "source": "Al Jazeera",
+              "published_at": "2026-11-20T22:20:29Z",
+              "summary": "Washington has new rules restricting remote access to advanced US AI chips, but lawmakers want more.",
+              "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b00920d55d3-1795199501.jpg?resize=1920%2C1440",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "UK and EU strike a trade reset, but Brussels still wants its tuition fees row settled first",
+          "what_happened": "On Friday the UK and EU agreed a reset deal covering food and drink exports, emissions trading, and a youth-mobility scheme letting up to 100,000 young people on each side live and work across the Channel for three years. PM Andy Burnham called it a \"win-win,\" but EU sources said the deals won't formally take effect until Britain resolves a dispute over charging EU students the same tuition fees as domestic ones. Foreign secretary Ed Miliband pushed back on that framing, insisting the broader deal isn't contingent on the fees issue, and separately said \"all options,\" including informal discussion of rejoining the EU, could come up in future talks between Andy Burnham and European leaders.",
+          "potential_implications": "The headline news here is less \"Brexit reversed\" than \"Brexit renegotiated at the margins,\" and the gap between those two things matters for how much credit to give the government. The food and emissions provisions should modestly help exporters and shield them from EU carbon tariffs, but as Faisal Islam's analysis notes, none of this is likely to show up as lower prices at the till — cost-cutting for businesses doesn't automatically become savings for consumers, especially in a food sector with thin margins and long supply chains. The more interesting tell is the tuition fees snag: it suggests the EU is treating this reset as a package deal with leverage points, not a one-off gesture, which implies future asks (fishing rights, free movement, financial services access) will come with similar strings attached. Miliband's ",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo?at_medium=RSS&at_campaign=rss",
+              "text": "argues the deal should boost the economy more than previous post-Brexit agreements, but cautions that cost savings for exporters are unlikely to translate into lower prices for shoppers."
+            },
+            {
+              "source": "Business | The Guardian",
+              "source_url": "https://www.theguardian.com/commentisfree/2026/nov/20/the-guardian-view-on-britain-and-europe-burnhams-reset-cannot-be-the-final-destination",
+              "text": "welcomes the reset as proof Labour has reopened doors the Conservatives shut, but warns the unresolved tuition fees dispute shows Burnham can't yet claim an unqualified diplomatic win, and that the deeper question of European integration remains unsettled."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d218/live/12a1fc40-e531-11f1-a67d-39d55c7178b0.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cm9w9p4geke8o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "8bd28aa954d3604b",
+              "url": "https://www.bbc.co.uk/news/articles/cm9w9p4geke8o?at_medium=RSS&at_campaign=rss",
+              "title": "Deal with EU not dependent on tuition fees agreement, Miliband says",
+              "source": "BBC News",
+              "published_at": "2026-11-21T09:40:55Z",
+              "summary": "Brussels sources had previously suggested the bloc might not apply the wider deal until fees were lowered for EU students in Britain.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d218/live/12a1fc40-e531-11f1-a67d-39d55c7178b0.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "fb730324063a16ca",
+              "url": "https://www.bbc.co.uk/news/videos/c90k6gl3lyxeo?at_medium=RSS&at_campaign=rss",
+              "title": "What the new UK-EU deal could mean for future post-Brexit relations",
+              "source": "BBC News",
+              "published_at": "2026-11-20T21:43:22Z",
+              "summary": "The BBC's political and Europe editors analyse the new agreements between the UK and EU.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff0d/live/4b4a48f0-e52b-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "438962f752c0a47a",
+              "url": "https://www.theguardian.com/politics/2026/nov/21/rejoining-eu-uk-trade-youth-deals-ed-miliband",
+              "title": "Rejoining EU ‘on the table’ as UK strikes deals on trade and young people",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-21T09:45:52Z",
+              "summary": "<p>All options open in future talks, says Ed Miliband, while prime minister hails ‘a good day for Britain and Europe’</p><p>The UK rejoining the EU could be on the table in informal discussions between Andy Burnham and European leaders in Brussels, Ed Miliband has said.</p><p>The foreign secretary said “all options” would be examined in the process, after the prime minister agreed deals on trade and young people with the bloc on Friday.</p> <a href=\"https://www.theguardian.com/politics/2026/nov/21/rejoining-eu-uk-trade-youth-deals-ed-miliband\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/a8ef665b3433b55dbebb6fb4abe465f1500c8ca9/367_0_2860_2288/master/2860.jpg?width=140&quality=85&auto=format&fit=max&s=b5b6c0873cfe5696645ff5b693cf79db",
+              "section_hint": "politics"
+            },
+            {
+              "id": "b489ac03011e847a",
+              "url": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
+              "title": "UK to explore even closer ties with EU after agreeing deal, says Burnham",
+              "source": "BBC News",
+              "published_at": "2026-11-20T17:49:48Z",
+              "summary": "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b92/live/7ef50e70-e511-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "50da3b38d638e680",
+              "url": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo?at_medium=RSS&at_campaign=rss",
+              "title": "Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow",
+              "source": "BBC News",
+              "published_at": "2026-11-20T16:41:52Z",
+              "summary": "The trade deal is unlikely lower food prices for shoppers, but should boost the economy more than other post-Brexit agreements.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd6d/live/fa851d90-e4fe-11f1-a8e4-b1e12a49db15.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "c24cd66ab6444d57",
+              "url": "https://www.theguardian.com/politics/2026/nov/20/what-is-in-deal-between-uk-eu-explainer",
+              "title": "What exactly is in the deal between the UK and the EU?",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-20T18:19:53Z",
+              "summary": "<p>The two sides have come to agreements on food and drink, emissions trading and the youth exchange scheme</p><ul><li><p><a href=\"https://www.theguardian.com/politics/2026/nov/20/fallout-over-tuition-fees-may-snag-burnhams-eu-deal-say-insiders\">Burnham has agreed EU reset deal with tuition fees issue unresolved, says No 10</a></p></li></ul><p>After months of on-off negotiations, leaks and late nights, the EU and UK have agreed <a href=\"https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2512\">a 12-page statement</a> setting out the next steps in their relationship. What exactly have they agreed?</p> <a href=\"https://www.theguardian.com/politics/2026/nov/20/what-is-in-deal-between-uk-eu-explainer\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/7dc3c60fa8338bc5ee1369a6d31d699690231550/148_0_2427_1942/master/2427.jpg?width=140&quality=85&auto=format&fit=max&s=408ad629bea9f26f5474edd3bed42498",
+              "section_hint": "business"
+            },
+            {
+              "id": "1c827de4598daef2",
+              "url": "https://www.theguardian.com/commentisfree/2026/nov/20/the-guardian-view-on-britain-and-europe-burnhams-reset-cannot-be-the-final-destination",
+              "title": "The Guardian view on Britain and Europe: Burnham’s reset cannot be the final destination | Editorial",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-20T18:13:24Z",
+              "summary": "<p>It’s welcome news that Labour has reopened doors that the Conservatives slammed shut. But the fundamental dilemma over European integration remains</p><p>Andy Burnham on Friday announced a long-awaited deal to ease some of Brexit’s barriers. But EU sources say the agreements, or at least some of them, won’t take effect until Britain has <a href=\"https://www.theguardian.com/politics/2026/nov/20/fallout-over-tuition-fees-may-snag-burnhams-eu-deal-say-insiders\">resolved</a> a dispute over its demand for European students to pay the same university tuition fees as British ones. The prime minister had hoped to turn the page on Brexit’s endless haggling. Instead, he was reminded that closer ties come at a price. This does not negate his achievement. The deals ease trade barriers on food, shield British exporters from&nbsp;EU carbon tariffs and let up to 100,000 young people on each side live and work across the Channel for three years. But Mr Burnham cannot claim an unqualified diplomatic",
+              "image_url": "https://i.guim.co.uk/img/media/d91005f7883108c0ca8f41e1f10cc43261e75525/529_0_6508_5206/master/6508.jpg?width=140&quality=85&auto=format&fit=max&s=a3d66c469dfdcd5b1a2d22967faf4ae7",
+              "section_hint": "business"
+            },
+            {
+              "id": "5ebce6e0e150aa02",
+              "url": "https://www.theguardian.com/business/2026/nov/20/what-impact-brexit-uk-eu-economies",
+              "title": "What impact has Brexit had on the UK and EU economies?",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-20T07:00:26Z",
+              "summary": "<p>As talks are held in Brussels over closer relations, we examine the economic context and the challenges ahead</p><p>The UK and EU will hold the second summit since Brexit on Friday against a volatile economic backdrop.</p><p>Taking place in Brussels as the war in the Middle East hits the global economy, the prime minister, Andy Burnham, will meet the head of the European Commission, <a href=\"https://www.theguardian.com/world/ursula-von-der-leyen\">Ursula von der Leyen</a>, and the president of the European Council, António Costa.</p> <a href=\"https://www.theguardian.com/business/2026/nov/20/what-impact-brexit-uk-eu-economies\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/262689907bb3a962b8ff4c1ec998672008bc17cc/1037_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=7211935cbb241db32158355594f03df7",
+              "section_hint": "business"
+            },
+            {
+              "id": "8a185a8902128ca6",
+              "url": "https://www.theguardian.com/politics/video/2026/nov/20/andy-burnham-and-eu-leaders-call-uk-eu-reset-deal-a-win-win-video",
+              "title": "Andy Burnham and EU leaders call UK-EU reset deal a 'win-win' – video",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-20T15:54:50Z",
+              "summary": "<p>The UK prime minister called the newly agreed post-Brexit reset deal a 'win-win' for the UK and the EU, although the level of tuition fees EU students will pay to study at UK universities remains unresolved. The prime minister met Ursula von der Leyen, the European Commission president, and António Costa, the European Council president, at the EU-UK summit in Brussels.</p><p></p><p>The reset means there is agreement on three deals – food and drink, emissions trading, and a youth-mobility scheme – but EU sources say these deals will not enter into force unless the UK reaches a settlement with the bloc over tuition fee rates for European students</p><ul><li><p> <a href=\"https://www.theguardian.com/world/live/2026/nov/20/uk-eu-european-union-brexit-deal-andy-burnham-latest-news-updates\">UK-EU summit live – latest news updates</a></p></li><li><p><a href=\"https://www.theguardian.com/politics/2026/nov/20/fallout-over-tuition-fees-may-snag-burnhams-eu-deal-say-insiders\">Burnham has agreed ",
+              "image_url": "https://i.guim.co.uk/img/media/24792bbb169377a03e62bf9810fbd085e0f9ad4d/427_0_4297_3440/master/4297.jpg?width=140&quality=85&auto=format&fit=max&s=d90e9b1246649da2248f03b0e43c9992",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "UK energy bills set to jump 26% in January as inflation ticks back up",
+          "what_happened": "UK inflation hit its highest rate in a year, driven largely by energy costs, with the typical household energy bill forecast to rise by £443 (26%) from January to about £2,166, according to forecaster Cornwall Insight. The jump, one of the biggest quarterly rises on record, is being driven by higher gas prices linked to the Middle East conflict. Separately, EDF is buying pay-as-you-go supplier Utilita, taking its customer base past 6 million accounts.",
+          "potential_implications": "A 26% jump in a single bill category is the kind of thing that moves headline inflation on its own, and it arrives just as households were starting to feel like the worst of the cost-of-living squeeze was behind them. The practical question for most readers is less 'how bad is inflation' and more 'what do I do about it' — switching tariffs now, before the price cap rise takes effect, can lock in savings of up to £407 versus waiting, and inflation-protected savings vehicles matter more when cash is quietly losing 3-4% of its purchasing power a year. There's also a slower-moving story underneath: as smaller suppliers get absorbed (EDF/Utilita being the latest), the switching market that's supposed to discipline prices gets thinner, which could mean less competitive pressure on tariffs over time even as regulators keep encouraging consumers to shop around. Worth watching whether the Bank of England treats this as a one-off energy shock or lets it bleed into wage and rate expectations — that's the difference between a rough winter and a longer inflationary cycle.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/ckq6eg55n221o?at_medium=RSS&at_campaign=rss",
+              "text": "breaks down the inflation print item by item — heating, chocolate, cat food — to show how a single energy shock ripples into everyday grocery costs that feel more immediate to households than the headline CPI number."
+            },
+            {
+              "source": "Business | The Guardian",
+              "source_url": "https://www.theguardian.com/money/2026/nov/21/ways-to-shield-savings-pensions-from-uk-inflation-cost-of-living",
+              "text": "frames inflation as an 'invisible stealth tax' on cash savings and pensions, and argues households should actively reposition their money rather than assume rates alone will keep pace."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a59/live/128bd8c0-e35b-11f1-99b6-a35a62fa4264.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "68393aec55556476",
+              "url": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo?at_medium=RSS&at_campaign=rss",
+              "title": "Typical energy bill forecast to go up by £443 a year from January as inflation rate rises again",
+              "source": "BBC News",
+              "published_at": "2026-11-18T13:17:06Z",
+              "summary": "Energy bills are expected to jump by 26% a year for a typical household as UK inflation hits its highest rate for a year.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a59/live/128bd8c0-e35b-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "0108746f3e45d6f1",
+              "url": "https://www.bbc.co.uk/news/articles/ckq6eg55n221o?at_medium=RSS&at_campaign=rss",
+              "title": "Heating bills, chocolate and cat food: What the inflation figures mean for you",
+              "source": "BBC News",
+              "published_at": "2026-11-18T13:10:01Z",
+              "summary": "Prices are rising at their fastest pace for a year in the UK, and higher energy costs are on the way.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f6a/live/8100d500-e345-11f1-99aa-0f40b013ad11.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "c4e08e6093455585",
+              "url": "https://www.theguardian.com/money/2026/nov/21/ways-to-shield-savings-pensions-from-uk-inflation-cost-of-living",
+              "title": "‘Like an invisible stealth tax’: ways to shield your cash from UK inflation",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-21T07:00:52Z",
+              "summary": "<p>With living costs set to rise higher in 2027, here’s how you can help your savings and pension keep up with soaring prices</p><p>For many of us, it is when we go to the supermarket that we really notice the impact of inflation. The trolley-load of <a href=\"https://www.theguardian.com/money/2025/oct/25/rising-food-prices-uk-supermarkets-shock-readers\">groceries that used to cost £80 has broken the £100 barrier</a>, and some of the packets look smaller than they were.</p><p>But inflation also acts as an invisible stealth tax on savings cash, silently taking a bite out of many people’s nest-eggs. When it is running high, the odds are that your savings are being eroded.</p> <a href=\"https://www.theguardian.com/money/2026/nov/21/ways-to-shield-savings-pensions-from-uk-inflation-cost-of-living\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/82cfe5e0083258e2f7e7f5933e3e43f10c57954b/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=65d04dd6c6bae9b35ae59a1c2e40c7f4",
+              "section_hint": "business"
+            },
+            {
+              "id": "d0d00b26f46aae3c",
+              "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+              "title": "Energy price cap rise: how to switch providers",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-18T12:52:05Z",
+              "summary": "<p>It is possible to switch to a better tariff and save money despite the forecast rise next year</p><ul><li><p><a href=\"https://www.theguardian.com/money/2026/nov/18/energy-bills-great-britain-forecast-rise\">Average energy bill in Great Britain predicted to rise to £2,166</a></p></li></ul><p>The energy price cap in Great Britain looks likely to <a href=\"https://www.theguardian.com/money/2026/nov/18/energy-bills-great-britain-forecast-rise\">go up by 26% in January</a>. But your bills might not have to rise by the same amount. If you are paying a tariff that matches the price cap you could save by switching to something lower. And if you do it now, you could make a substantial saving.</p><p>Providers are offering fixed tariffs that work out up to £407 below the estimated price cap, according to price comparison website uSwitch. It’s worth noting that it’s the price of the energy you use that is fixed, not your bill – so you will still be charged according to what you use.</p> <a href=\"h",
+              "image_url": "https://i.guim.co.uk/img/media/418a09fb88cb2accf037a1de2d48ca13618da2ea/117_0_1768_1414/master/1768.jpg?width=140&quality=85&auto=format&fit=max&s=51bb8d5d85e55244bfce31c3e3910b58",
+              "section_hint": "business"
+            },
+            {
+              "id": "8cbed425a5e7934e",
+              "url": "https://www.theguardian.com/money/2026/nov/18/uk-energy-bills-are-rising-tell-us-are-you-shopping-around-for-a-better-deal",
+              "title": "UK energy bills are rising. Tell us: are you shopping around for a better deal?",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-18T14:03:49Z",
+              "summary": "<p>We’d like to hear from UK households about whether they’re switching energy suppliers to save money or finding that deals are too similar to make it worthwhile</p><p>Energy bills in Great Britain are <a href=\"https://www.theguardian.com/money/2026/nov/18/energy-bills-great-britain-forecast-rise\">forecast to rise by 26%</a> from January, adding £443 to the typical household’s annual bill. The increase, driven by rising gas prices amid the Middle East conflict, would be one of the biggest quarterly rises on record, according to forecaster Cornwall Insight.</p><p>Are you shopping around for a better gas or electricity deal or have you decided to stay with your current supplier? What has influenced your decision?</p> <a href=\"https://www.theguardian.com/money/2026/nov/18/uk-energy-bills-are-rising-tell-us-are-you-shopping-around-for-a-better-deal\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/13a2f7044d8f2b94b23df3cb4fa02ab169a6f800/300_0_3418_2736/master/3418.jpg?width=140&quality=85&auto=format&fit=max&s=da1145bd628bb0a762e6baefae3bdc55",
+              "section_hint": "business"
+            },
+            {
+              "id": "726cb4361c7b9d5d",
+              "url": "https://www.theguardian.com/business/2026/nov/19/edf-takeover-utilita-energy-suppliers-energy-bills",
+              "title": "EDF snaps up 1.3m more customers after Utilita takeover",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-19T09:44:32Z",
+              "summary": "<p>Great Britain’s fourth-largest energy supplier brings account base up to 6m after purchase of pay-as-you-go supplier</p><p>EDF Energy will grow its share of the UK’s household energy market to more than 6m customer accounts after snapping up the pay-as-you-go supplier Utilita.</p><p>Great Britain’s fourth-largest energy supplier expects to complete the takeover early next year, adding 1.3m accounts to its customer base and taking on Utilita’s 1,500 staff. The price of the deal was undisclosed.</p> <a href=\"https://www.theguardian.com/business/2026/nov/19/edf-takeover-utilita-energy-suppliers-energy-bills\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/03c7b4e8266ffee353f56b44d455be3f3a87bc62/333_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=5cde5619160f79a5b58c8d7bfa53f3e9",
+              "section_hint": "business"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scitech",
+      "title": "Science & Technology",
+      "stories": [
+        {
+          "section": "scitech",
+          "headline": "Anthropic mathematician says he and Claude may have cracked the Riemann hypothesis",
+          "what_happened": "Levent Alpöge, a mathematician at Anthropic, says he produced a proof of the Riemann hypothesis with Claude's assistance, tackling a problem that has resisted some of the best mathematicians since 1859. The claim has not yet been independently verified, and both outlets note that confirmation could take considerable time. If correct, it would resolve one of the seven Millennium Prize problems, which carries a $1 million award from the Clay Mathematics Institute.",
+          "potential_implications": "The base rate here matters a lot: claimed proofs of the Riemann hypothesis surface every few years, almost all from amateurs, and essentially none have survived scrutiny. What's different this time is the source — a credentialed mathematician working at a major AI lab, using a frontier model as a collaborator rather than the whole show. Prediction markets clearly think this one is worth taking seriously: odds that RH gets resolved before 2027 jumped 65 points in a day to 66%, and a longer-horizon market (resolved before 2045) jumped 85 points to 89%. That's not confirmation, but it's a signal that informed traders see a real chance this holds up, not just media noise. If it does verify, the implications go beyond one famous problem: it would be the first Millennium Prize-tier result attributable in part to an AI system, and would likely accelerate both mathematicians' willingness to use models like Claude as genuine collaborators and labs' incentives to market such wins aggressively. If it doesn't verify, expect a quieter but useful lesson about how much weight to give confident-sounding math claims that come bundled with a company's PR interest in AI capability narratives. The honest position right now is to wait for peer review or a formal proof-checker to weigh in before updating much further.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
+              "text": "frames this as a landmark 'if verified' moment in a year already full of AI mathematics breakthroughs, while being careful to stress that confirmation is still pending."
+            },
+            {
+              "source": "The Verge",
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
+              "text": "situates the claim within the broader upheaval AI is causing in mathematics, calling it potentially 'yet another seismic achievement' for AI-assisted proof work if it holds up."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will the Riemann Hypothesis be resolved before 2027?",
+              "probability": 0.66,
+              "delta_pp": 65.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxriemannres"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Will Riemann be solved next before 2045?",
+              "probability": 0.89,
+              "delta_pp": 85.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxmillenniumnext"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/78a0/live/a0688a80-e531-11f1-99b6-a35a62fa4264.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "f1bb42fd1c541aea",
+              "url": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
+              "title": "In a year of AI solving maths problems, Anthropic may have just solved the biggest",
+              "source": "BBC News",
+              "published_at": "2026-11-20T23:08:57Z",
+              "summary": "A mathematician at Anthropic says he used an AI to prove the famed Riemann hypothesis, though verification will take some time.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78a0/live/a0688a80-e531-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "675650dffca0c9d4",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
+              "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
+              "source": "The Verge",
+              "published_at": "2026-11-20T16:34:13Z",
+              "summary": "Anthropic mathematician Levent Alp&#246;ge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's best mathematicians for decades. If verified, it would mark yet another seismic achievement for AI in mathematics and add to the upheaval [&#8230;]",
+              "image_url": null,
+              "section_hint": "scitech"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "YouTube reportedly nearing $3 billion settlement over claims its algorithm hooked kids",
+          "what_happened": "Bloomberg reports, via The Verge, that YouTube has reached an agreement \"in principle\" to pay roughly $3 billion to thousands of U.S. school districts that sued over claims its \"addictive design\" harmed children. The settlement would reportedly also require new safeguards for teen users. The deal would let Google avoid a trial over the allegations, though terms haven't been finalized or confirmed publicly by Google.",
+          "potential_implications": "No prediction markets are tracking this one, so this is mostly pattern-matching: large tech settlements of this kind (think opioid-litigation-style mass tort deals) tend to get announced \"in principle\" well before they're signed, and a meaningful fraction either shrink, stall, or get renegotiated before final approval — so treat $3 billion as a ceiling estimate rather than a fact. If it does hold, it sets a concrete price tag on \"addictive design\" liability that plaintiffs' lawyers will cite against TikTok, Meta, and Snap, all of which face similar school-district suits; expect those negotiations to accelerate now that there's a number on the table. The more interesting long-run effect might be on product design rather than the money itself — \"new safeguards for teens\" clauses in settlements have a way of becoming de facto industry standards even for companies that weren't sued, the way COPPA-era defaults spread beyond the platforms actually targeted by regulators. The bigger open question is whether this is Google buying certainty and moving on, or the first domino in a wave of multi-billion-dollar youth-harm settlements across the industry — my prior leans toward the former being likelier than the latter being fast, but both are plausible within 2-3 years.",
+          "takes": [
+            {
+              "source": "The Verge",
+              "source_url": "https://www.theverge.com/streaming/1039096/youtube-social-media-addiction-school-districts-settlement",
+              "text": "frames the deal as a calculated move by Google to sidestep a public trial over its design choices, noting the agreement bundles financial payout with mandated changes to teen safety features rather than any admission of wrongdoing."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS526_SOCIAL_MEDIA_TRIAL_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+            "attribution": "The Verge",
+            "attribution_url": "https://www.theverge.com/streaming/1039096/youtube-social-media-addiction-school-districts-settlement"
+          },
+          "articles": [
+            {
+              "id": "28a72b175fa002be",
+              "url": "https://www.theverge.com/streaming/1039096/youtube-social-media-addiction-school-districts-settlement",
+              "title": "YouTube is reportedly preparing to settle social media addiction claims for $3 billion",
+              "source": "The Verge",
+              "published_at": "2026-11-20T20:43:52Z",
+              "summary": "YouTube is preparing to pay $3 billion to thousands of school districts to settle claims that its \"addictive design\" harmed kids, according to Bloomberg. Sources tell the publication that YouTube reached the agreement \"in principle,\" and that the deal would also include new safeguards for teens. The settlement would allow Google to avoid a wave [&#8230;]",
+              "image_url": null,
+              "section_hint": "scitech"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "Meta hints it may quietly drop its 2030 net-zero pledge as AI data centers blow through its emissions budget",
+          "what_happened": "Meta told reporters it is \"re-evaluating\" its goal of reaching net-zero emissions by 2030, a target the company set in 2020. The company's emissions have hit record highs, driven by the buildout of data centers to train and run AI models. Meta has not said whether it will push back the deadline, loosen the definition of net-zero, or abandon the goal outright.",
+          "potential_implications": "Corporate climate pledges have always had a soft underbelly — they're easy to announce in a low-growth year and hard to keep when the business model suddenly requires 10x the compute. Meta's 2020 target predates the current AI buildout by years, so this isn't really a broken promise so much as a promise made to a company that no longer exists. The bigger question is whether Meta is the first domino: Google, Microsoft, and Amazon have similar 2030 pledges and nearly identical AI-driven power demand, so if Meta's walk-back draws little backlash, expect quieter versions of the same announcement from its peers over the next year or two. Watch for two tells — whether Meta reaches for offsets and renewable energy credits to paper over the gap (cheap, common, and widely considered a fig leaf) versus actually slowing data center construction (expensive, and basically unthinkable given the AI arms race). My prior is on the former; nothing about the current competitive environment rewards companies for building AI infrastructure more slowly for climate reasons.",
+          "takes": [
+            {
+              "source": "Ars Technica",
+              "source_url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
+              "text": "frames Meta's move as a potential bellwether, asking whether other tech giants with similar 2030 commitments and comparable AI-driven power demand will follow with their own quiet retreats."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Meta-El-Paso-data-center-2560x1440.jpg",
+            "attribution": "Ars Technica",
+            "attribution_url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/"
+          },
+          "articles": [
+            {
+              "id": "66eae4612900f2e7",
+              "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
+              "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
+              "source": "Ars Technica",
+              "published_at": "2026-11-20T21:47:10Z",
+              "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Meta-El-Paso-data-center-500x500.jpg",
+              "section_hint": "scitech"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "Google will retire Assistant on smart speakers and kill the Nest app next year",
+          "what_happened": "Google announced it will shut down the standalone Nest app on January 25th, 2027, folding its functionality into the Google Home app. The company also confirmed it will retire Google Assistant on its smart home speakers and displays sometime next year, part of a broader push to move smart home control to a single app and, presumably, to its newer Gemini-based assistant. Existing Nest device owners will need to manage their hardware through Google Home going forward.",
+          "potential_implications": "This is less a surprise than a formality — Google has been quietly consolidating its assistant and home products for a couple of years, and anyone who bought a Nest speaker in 2018 should by now expect occasional software mortality. The real question is what replaces Assistant functionally: if it's Gemini, as seems likely, this is really a forced migration of millions of ambient microphones onto a new model with different privacy and reliability characteristics, which users didn't exactly opt into. The bigger pattern worth tracking is how often 'smart' hardware companies sunset the software that made the hardware smart in the first place — a recurring tax on anyone who buys connected devices, and a reason enterprise buyers increasingly discount hardware that depends on a vendor's continued goodwill. For Google specifically, this also tests how much goodwill they've built with the migration being 'seamless' versus how much friction and support-forum rage actually materializes in January 2027.",
+          "takes": [
+            {
+              "source": "The Verge",
+              "source_url": "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down",
+              "text": "frames this as a significant restructuring of Google's smart home stack, with Assistant's retirement on speakers reading as the clearest signal yet that Gemini is taking over ambient voice control."
+            },
+            {
+              "source": "CNET",
+              "source_url": "https://www.cnet.com/home/smart-home/nest-app-google-assistant-sunset/",
+              "text": "takes a reassuring tone, telling users not to panic since devices and settings should transfer to Google Home without much manual work."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/21935903/dseifert-nest-audio-4225-1.0.jpeg?quality=90&amp;strip=all&amp;crop=0%2C17.255102056085%2C100%2C78.526549844458&amp;w=1200",
+            "attribution": "The Verge",
+            "attribution_url": "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down"
+          },
+          "articles": [
+            {
+              "id": "06eb602957541aac",
+              "url": "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down",
+              "title": "Google says it’s going to shut off Google Assistant on smart speakers next year",
+              "source": "The Verge",
+              "published_at": "2026-11-20T18:00:00Z",
+              "summary": "Google is announcing some significant changes to its smart home software. Starting next year, the company will shut down the Nest app in favor of the Google Home app and retire Google Assistant on its smart home devices. The Nest app shutdown takes place on January 25th, 2027, meaning you'll have to manage your Nest [&#8230;]",
+              "image_url": null,
+              "section_hint": "scitech"
+            },
+            {
+              "id": "1982221050f4b07c",
+              "url": "https://www.cnet.com/home/smart-home/nest-app-google-assistant-sunset/",
+              "title": "Google Is Killing the Nest App. Here's What Comes Next",
+              "source": "CNET",
+              "published_at": "2026-11-20T22:27:08Z",
+              "summary": "Don't panic: All your devices should transfer over to Google Home fairly seamlessly.",
+              "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/aafd7716-1c2d-4e97-8b9e-1e5f6e0bc1e3.jpg",
+              "section_hint": "scitech"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "custom",
+      "title": "On the Radar: Wearables & Behavioral Health",
+      "stories": [
+        {
+          "section": "custom",
+          "headline": "AliveCor and PulseAI team up to add FDA-cleared PVC detection to smartwatches",
+          "what_happened": "AliveCor and PulseAI announced a partnership to integrate PulseAI's FDA-cleared SmartWatch analysis platform into major consumer wearables, beginning with Apple Watch. The addition brings detection of Premature Ventricular Contractions (PVCs) alongside existing arrhythmia monitoring capabilities. The companies say the integration cuts inconclusive ECG readings by 92%, which they frame as reducing the clinical review burden on doctors who interpret wearable-generated heart data.",
+          "potential_implications": "The interesting number here isn't PVC detection itself — plenty of algorithms claim to spot irregular heartbeats — it's the 92% drop in inconclusive readings, because that's the metric that actually determines whether wearable cardiac monitoring is useful at scale or just generates noise for doctors to sift through. If a clinician has to manually review a flagged ECG anyway, the whole promise of democratized heart monitoring stalls at the review bottleneck, not the detection step. That said, this is a company press release, not a peer-reviewed study, so the 92% figure deserves the same skepticism you'd apply to any vendor-reported benchmark until it's validated independently or shows up in outcomes data. There's also a less flattering possibility worth sitting with: PVCs are often benign and extremely common, so a tool that's very good at finding them might just drive more worried-well visits to cardiologists rather than fewer unnecessary ones. Whether this becomes meaningful depends less on the technology and more on whether Apple (or another major wearable maker) actually ships it broadly, since the cardiac-AI-for-wearables space has no shortage of FDA-cleared algorithms competing for the same real estate on your wrist.",
+          "takes": [
+            {
+              "source": "The Manila Times",
+              "source_url": "https://www.manilatimes.net/2026/11/16/tmt-newswire/globenewswire/alivecor-and-pulseai-partner-to-bring-advanced-cardiac-ai-determinations-and-clinical-care-platform-to-major-consumer-wearables/2471038",
+              "text": "reports the partnership as a straightforward clinical win, emphasizing the FDA clearance and the 92% reduction in inconclusive ECG readings as evidence the platform will ease the burden on doctors reviewing wearable heart data."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://manilatimes.net/manilatimes/uploads/images/2026/11/16/1310192.png",
+            "attribution": "The Manila Times",
+            "attribution_url": "https://www.manilatimes.net/2026/11/16/tmt-newswire/globenewswire/alivecor-and-pulseai-partner-to-bring-advanced-cardiac-ai-determinations-and-clinical-care-platform-to-major-consumer-wearables/2471038"
+          },
+          "articles": [
+            {
+              "id": "3f9f76d2fb932e4a",
+              "url": "https://www.manilatimes.net/2026/11/16/tmt-newswire/globenewswire/alivecor-and-pulseai-partner-to-bring-advanced-cardiac-ai-determinations-and-clinical-care-platform-to-major-consumer-wearables/2471038",
+              "title": "AliveCor and PulseAI Partner to Bring Advanced Cardiac AI Determinations and Clinical Care Platform to Major Consumer Wearables",
+              "source": "The Manila Times",
+              "published_at": "2026-11-16T14:02:24Z",
+              "summary": "FDA-cleared PulseAPI SmartWatch integration adds Premature Ventricular Contraction (PVC) detection to Apple Watch and cuts inconclusive ECG readings by 92%, easing clinical review burden",
+              "image_url": "https://manilatimes.net/manilatimes/uploads/images/2026/11/16/1310192.png",
+              "section_hint": "custom"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "markets_moved": [
+    {
+      "platform": "kalshi",
+      "question": "Will Riemann be solved next before 2045?",
+      "probability": 0.89,
+      "delta_pp": 85.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxmillenniumnext"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will the Riemann Hypothesis be resolved before 2028?",
+      "probability": 0.92,
+      "delta_pp": 83.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxriemannres"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will the Riemann Hypothesis be resolved before 2029?",
+      "probability": 0.9,
+      "delta_pp": 81.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxriemannres"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will the Riemann Hypothesis be resolved before 2030?",
+      "probability": 0.92,
+      "delta_pp": 76.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxriemannres"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will the Riemann Hypothesis be resolved before 2027?",
+      "probability": 0.66,
+      "delta_pp": 65.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxriemannres"
+    }
+  ],
+  "human_story": {
+    "headline": "She Checked on a 'Loud' Upstairs Neighbor, and a Community Followed Her Lead",
+    "text": "For years, 87-year-old Carole lived alone upstairs, dealing with Parkinson's disease and cut off from family. A neighbor, annoyed by noise from her apartment, decided to knock and check on her instead of complaining — and found an isolated woman who needed far more than quiet. That single visit set off a chain reaction: the neighbor told others, word spread, and strangers who had never met Carole began showing up to help and donating money. In the end, more than $109,000 poured in from people who simply wanted her to know she wasn't as alone as she thought.",
+    "source": "Good News Network",
+    "source_url": "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
+    "image": {
+      "kind": "og",
+      "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/IMG_8105-2-e1795163509463.jpg",
+      "attribution": "Good News Network",
+      "attribution_url": "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/"
+    }
+  },
+  "photo": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Starburst_in_NGC_4449_%28captured_by_the_Hubble_Space_Telescope%29.jpg/960px-Starburst_in_NGC_4449_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Starburst in NGC 4449 (captured by the Hubble Space Telescope).jpg",
+    "description": "Hundreds of thousands of vibrant blue and red stars blaze in this image of the Magellanic spiral starburst galaxy NGC 4449 taken by NASA's Hubble Space Telescope. Hot bluish-white clusters of massive stars are scattered throughout the galaxy, interspersed with numerous dustier, reddish regions of cu",
+    "attribution": "NASA, ESA, A. Aloisi (STScI/ESA), and The Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration (Public domain)",
+    "link": "https://commons.wikimedia.org/wiki/File:Starburst_in_NGC_4449_(captured_by_the_Hubble_Space_Telescope).jpg"
+  }
+}
