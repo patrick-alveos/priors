@@ -1,0 +1,818 @@
+{
+  "week": "2026-W48",
+  "period_start": "2026-11-21",
+  "period_end": "2026-11-28",
+  "digest_name": "Priors",
+  "tagline": "Update your priors, weekly.",
+  "accent_color": "#3E5C48",
+  "sections": [
+    {
+      "key": "politics",
+      "title": "Politics & Geopolitics",
+      "stories": [
+        {
+          "section": "politics",
+          "headline": "A week of Gaza strikes, a torture report, and a tribunal ruling that all tell the same story",
+          "what_happened": "An Israeli strike on a Gaza medical clinic killed two staff members, according to Médecins Sans Frontières; the Israeli military said it was targeting \"Hamas terrorists,\" and the WHO condemned the attack. Separately, Gaza's education ministry says at least 16 schoolchildren have been killed by Israeli strikes since the start of November, including two sisters aged 13 and 15 killed in a strike on a residential building. A new report from the Public Committee Against Torture in Israel concludes that Israel has institutionalized torture to extract confessions from Palestinian prisoners, sometimes with advance approval for \"special measures.\" And a UN tribunal ruled that UNRWA's 2024 dismissal of Palestinian staff relied \"almost entirely\" on unproven Israeli allegations, damaging humanitarian operations in Gaza.",
+          "potential_implications": "None of these stories are shocking in isolation — strikes on Gaza facilities, civilian casualties, and disputes over Israeli intelligence claims have been recurring features of this conflict for two years. What's notable is how they compound: the same week brings a tribunal finding that Israeli allegations against aid workers didn't hold up, and a torture report alleging that confessions (often the evidentiary backbone of claims about who is or isn't a militant) are being extracted under duress. If you've been inclined to take Israeli targeting justifications at face value — as in the clinic strike, where the IDF says it hit \"Hamas terrorists\" — these two reports should modestly lower your prior that such claims are reliable without independent verification, though they don't tell you anything about this specific strike. For humanitarian organizations and UN agencies, the tribunal ruling is the more structurally important story: it reopens the question of whether UNRWA's mass firings, which reshaped aid delivery in Gaza for over a year, were justified, and could strengthen the case for donor countries to restore funding they cut in 2024. The schoolchildren death toll, grim as it is, mostly confirms a trend rather than revealing a new one — Gaza's pediatric casualty rate has stayed roughly flat at a high level for months, and 16 in a month is consistent with that baseline rather than a spike.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+              "text": "reports the clinic strike largely through the lens of competing official statements, noting the Israeli military's claim of targeting Hamas fighters alongside the WHO's condemnation, without adjudicating between them."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b215/live/7a8dcfc0-eacf-11f1-b107-c5fb3c6f82eb.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "f3d70f2740f257b6",
+              "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+              "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+              "source": "BBC News",
+              "published_at": "2026-11-28T10:34:58Z",
+              "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b215/live/7a8dcfc0-eacf-11f1-b107-c5fb3c6f82eb.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "bb1d47b33428c7af",
+              "url": "https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes",
+              "title": "Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-26T20:33:07Z",
+              "summary": "<p>Statement follows death of sisters, aged 15 and 13, in airstrike on residential apartment in Gaza City</p><p>Israeli strikes have killed at least 16 schoolchildren in Gaza since the start of November, as young people across the territory face intensifying bombardment and a struggle to find food, clean water and shelter.</p><p>On Wednesday, Gaza’s ministry of education said: “Palestinian students had been targeted for the third time in less than 24 hours, in an escalation reflecting the continued Israeli violations against children in the Gaza Strip. The number of schoolchildren killed since the beginning of November has now risen to 16.”</p> <a href=\"https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/fb6f93363b44e1d9e8b27377c45da23d0f007ce4/215_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=c5008fad4f7aa165fff5115f0adb772f",
+              "section_hint": "politics"
+            },
+            {
+              "id": "1339e65df707c6f7",
+              "url": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report",
+              "title": "Israel ‘officially sanctions’ torture of Palestinian prisoners to extract confessions, report concludes",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-26T10:00:52Z",
+              "summary": "<p>Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade</p><p>Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners, sometimes documenting abuse in official records or granting advanced approval for “special measures” in interrogation, according to a report from the Public Committee Against Torture in Israel (PCATI).</p><p>This dangerous practice risked leading to irreversible miscarriages of justice, as Israel moved to implement a racist new <a href=\"https://www.theguardian.com/world/2026/mar/30/israel-passes-law-death-penalty-palestinian-convicted-terrorists\">death penalty law</a> that targets Palestinians, the report said.</p> <a href=\"https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/ec01d02a45dadf8945fff6e28597dcdf88dadec1/31_0_1932_1545/master/1932.jpg?width=140&quality=85&auto=format&fit=max&s=7a7e2fdcc88d332a5722cbe9a7230ba9",
+              "section_hint": "politics"
+            },
+            {
+              "id": "6cb00d1a6c742483",
+              "url": "https://www.theguardian.com/world/2026/nov/25/un-sacked-palestinian-staff-on-back-of-unproven-israel-allegations",
+              "title": "UN sacked Palestinian staff on back of unproven Israeli allegations, tribunal rules",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-26T00:05:50Z",
+              "summary": "<p>Judgment casts doubt on evidence linking aid workers to Hamas and says humanitarian efforts in Gaza were damaged</p><p>A UN tribunal has cast doubt on the evidence used to justify the sacking of Palestinian UN aid workers in 2024, saying it was based “almost entirely” on unproven assertions from the Israeli government and had damaged humanitarian operations in Gaza.</p><p>The judgment, seen by the Guardian, raises fresh questions about the decision by the UN Relief and Works Agency (Unrwa), the main humanitarian organisation working in Gaza, to sack members of staff. It was taken on the basis of Israeli allegations of involvement in the Hamas-led attacks of 7 October 2023.</p> <a href=\"https://www.theguardian.com/world/2026/nov/25/un-sacked-palestinian-staff-on-back-of-unproven-israel-allegations\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/65d32fbb43f0e7ee1a67c12068fb35f5cd6d3afb/780_0_6250_5000/master/6250.jpg?width=140&quality=85&auto=format&fit=max&s=b274c1d56c0497a8ae693e8ba87186da",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Zelensky says Trump's rapport with Putin is 'strange' as Ukraine girds for a third grinding winter",
+          "what_happened": "In a BBC interview, Ukrainian President Volodymyr Zelensky said he finds it odd that President Trump has cultivated a friendly rapport with Vladimir Putin, and argued the US is not pressuring Russia hard enough to end the war. He said Putin should not be treated as a friend by Washington. Separately, BBC reporting from Kyiv describes a population worn down by nearly three years of war but still unwilling to accept a settlement on Moscow's terms as another winter of attacks on the energy grid begins.",
+          "potential_implications": "The gap between Zelensky's rhetoric and Washington's posture is the real story here: when your main military backer's president is publicly chummy with your main adversary, you say so carefully and in English, on the BBC, which is itself a form of diplomacy. Don't read this as Zelensky burning bridges with Trump — it's closer to a pointed nudge, the kind leaders make when private channels aren't moving fast enough. Prediction markets put the odds of a Ukrainian presidential election before 2027 at just 4%, unchanged this week, which tells you two things: nobody expects martial law to lift soon, and nobody expects the war to end cleanly enough to justify a vote in the near term either. That's consistent with the ground-level reporting — a country settling into a long winter rather than negotiating its way out of one. The bigger uncertainty is whether 'strange friendship' commentary nudges Trump toward tougher terms on Russia, or whether it reads in Washington as ingratitude from an ally dependent on US weapons and money. Either reaction is plausible, and we won't know which until the next funding or sanctions decision.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+              "text": "frames the story less around Zelensky's complaints and more around the resilience and exhaustion of Ukrainians facing a third winter of attacks on heat, power, and water with no end to the war in sight."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will Ukraine hold a presidential election before Jan 1, 2027?",
+              "probability": 0.04,
+              "delta_pp": 0.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxelectukraine"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "2eccc11da40e85e3",
+              "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+              "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+              "source": "BBC News",
+              "published_at": "2026-11-27T18:00:40Z",
+              "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "84c0a249884bc4ed",
+              "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
+              "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
+              "source": "BBC News",
+              "published_at": "2026-11-26T22:06:20Z",
+              "summary": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e73/live/90642570-ea33-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "1eab93bf7e54c93e",
+              "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+              "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+              "source": "BBC News",
+              "published_at": "2026-11-27T18:42:50Z",
+              "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fca/live/2dd32240-e9b5-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Spain votes Sunday in an election that could bring the far right into government for the first time since Franco",
+          "what_happened": "Spaniards go to the polls on Sunday in a snap general election called by Socialist PM Pedro Sánchez after three rightwing and far-right parties blocked his emergency housing legislation in October. Sánchez and his rivals held final campaign rallies, trading accusations of dishonesty and \"betrayal.\" Polls suggest a real possibility that Vox could enter national government as part of a rightwing coalition, which would be unprecedented since Spain's return to democracy in 1975. Housing costs, especially for young people in cities like Valencia, have been a central issue in the campaign.",
+          "potential_implications": "If Vox ends up in a governing coalition, Spain would join a growing list of European countries — Italy, the Netherlands, parts of Scandinavia — where far-right parties have moved from protest votes to actual governance, which is worth noting less as a shock and more as a continuation of a trend that's been building for a decade. The proximate cause here is telling: this snap election exists because a center-left government tried to pass housing relief and got blocked by the right, then gambled on an election rather than governing without a majority. That's a specific and somewhat unusual failure mode — a policy fight over rents and affordability, not immigration or culture war framing, triggering the realignment. Watch whether a Vox-inclusive government actually moves on housing supply, since the voters most alienated by the status quo are young renters who may or may not find much comfort in who replaces Sánchez. The honest uncertainty: polling in multi-party systems with several viable coalitions is less reliable than head-to-head race-callers, so \"could put far right in power\" is doing a lot of work that might collapse into a narrower, more conventional coalition outcome.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
+              "text": "emphasizes the closing campaign's bitterness, with Sánchez's rivals accusing him of dishonesty and betrayal as he tries to defy unfavorable polling."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "65e067513a05324a",
+              "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
+              "title": "Spanish PM and rivals rally supporters in final pitch for votes",
+              "source": "BBC News",
+              "published_at": "2026-11-27T21:55:53Z",
+              "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "c5e1d62c5803183c",
+              "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
+              "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
+              "source": "BBC News",
+              "published_at": "2026-11-27T06:09:31Z",
+              "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4834/live/cb627900-ea8e-11f1-99b6-a35a62fa4264.png",
+              "section_hint": "politics"
+            },
+            {
+              "id": "b40213c8f5805349",
+              "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+              "title": "Spain to vote in election that could put far right in power for first time since Franco",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-28T11:00:39Z",
+              "summary": "<p>Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox</p><p>Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco<em><strong> </strong></em>Franco in 1975.</p><p>Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had proposed to address the <a href=\"https://www.theguardian.com/world/2026/sep/30/how-europes-housing-crisis-is-fuelling-a-new-movement\">country’s housing crisis</a>.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Victoria ends 12 years of Labor rule, hands Jess Wilson the premiership",
+          "what_happened": "Victorian Labor lost government on Saturday after 12 years in power, with leader Ben Carroll conceding defeat and projected to lose his own seat. Liberal leader Jess Wilson, 36, will become the state's youngest premier since federation and its first popularly elected female premier. The Coalition won a majority, One Nation picked up significant ground from disaffected Labor voters, and the Greens secured a record number of seats.",
+          "potential_implications": "A 12-year government losing by this margin, with the sitting premier losing his own seat, is the kind of result that usually gets explained afterward as inevitable — rising cost of living, infrastructure debt, scandal fatigue — even though pre-election commentary (one former ALP strategist warned of a 30+ seat wipeout) suggests this was visible well in advance. The more interesting signal is where the votes went: not just to the Coalition but to One Nation, which echoes a broader pattern across Anglophone democracies where incumbent-fatigue votes are splitting between center-right and populist-right options rather than consolidating. For Wilson, the honeymoon will be short — she inherits a state with one of the highest debt loads in the country, and her signature infrastructure financing idea (part-privatizing Melbourne's sewage treatment plants) is already drawing skepticism from water-sector academics who call the ",
+          "takes": [],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "f75cb2f04dd4ef57",
+              "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+              "title": "Victorian election 2026 live results: Jess Wilson vows to ‘bring back hope’ to Victoria after historic victory over Labor",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-28T11:03:59Z",
+              "summary": "<p>Follow live updates and results tonight as Jess Wilson becomes state’s 51st premier, with Labor leader Ben Carroll projected to lose seat</p><ul><li><p>Full report:<a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\"> Ben Carroll concedes Victorian election to Jess Wilson, ending 12 years of Labor government</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victoria election live results: votes tracker, map and seat counts</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb\">Victorian election 2026 guide: what you need to know</a></p></li><li><p><a href=\"https://www.",
+              "image_url": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=033aba6c79bd77cdb16e282fc8422b86",
+              "section_hint": "politics"
+            },
+            {
+              "id": "3da97a0727a3bad3",
+              "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+              "title": "Victorian election 2026: Ben Carroll concedes to Jess Wilson, ending 12 years of Labor government",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-28T10:29:43Z",
+              "summary": "<p>Jess Wilson to become state’s first popularly elected female premier as Ben Carroll projected to lose seat</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victoria election live results: votes tracker, map and seat counts</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb\">Live blog: Victorian election 2026 – latest news and results</a></p></li></ul><p>Victorian Labor has suffered an historic defeat ending 12 years of government with the Coalition winning majority government and the Greens securing a record number of seats.</p><p>At 36, Wilson will become Victoria’s youngest leader since federation and the first woman to be popularly elected as the sta",
+              "image_url": "https://i.guim.co.uk/img/media/1b93983680d0a1dc4de11aa15c776cd06740ab16/247_0_3996_3197/master/3996.jpg?width=140&quality=85&auto=format&fit=max&s=d1026482a1e9daba2cdead90e35d366f",
+              "section_hint": "politics"
+            },
+            {
+              "id": "1a58528ae82e3b8d",
+              "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands",
+              "title": "Jess Wilson’s plan for Melbourne sewage plants risks water and wetlands without bringing debt down, experts say",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-27T14:00:14Z",
+              "summary": "<p>Academic says Victorian Liberal proposal to privatise treatment plants and generate profit with no compromise of services ‘a total furphy’</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb\">Live: Victorian election 2026 – latest news</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb\">Victorian election 2026 guide: what you need to know</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-who-to-vote-for-should-policies-summary-state-victorian-vic-labor-liberal-greens-one-nation-ntwnfb\">Confused about who to vote for? Check the parties’ key promises and policies</a></p></li><li><p>Get our <a href=\"https://www.theguardian.c",
+              "image_url": "https://i.guim.co.uk/img/media/e1f8c9fea997a7f03a616a66cf75f85ff0ef0cf7/711_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5c78891ce3ec9949d7ab02ff02dbf1d2",
+              "section_hint": "politics"
+            },
+            {
+              "id": "804f9fb3f3e534d5",
+              "url": "https://www.theguardian.com/australia-news/2026/nov/28/vic-election-labor-faces-electoral-wipeout-as-voters-turn-to-liberals-and-one-nation-ntwnfb",
+              "title": "Labor faces prospect of electoral wipeout in Victoria as voters turn to Liberals and One Nation",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-27T14:00:13Z",
+              "summary": "<p>Former ALP strategist says Ben Carroll government at risk of losing more than 30 seats in Saturday’s election, to fall behind Pauline Hanson’s party</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victoria election live results: votes tracker, map and seat counts</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb\">Live: Victorian election 2026 – latest news</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb\">Victorian election 2026 guide: what you need to know</a></p></li><li><p>Get our <a href=\"https://www.",
+              "image_url": "https://i.guim.co.uk/img/media/47e77ac319eb21186bb06a159b87706fb9279cf8/411_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e467b46e06c86342a0ef16a8fe1d5369",
+              "section_hint": "politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "Business & Markets",
+      "stories": [
+        {
+          "section": "business",
+          "headline": "Poundland collapses into administration, 11,000 jobs on the line",
+          "what_happened": "Poundland, the UK discount chain with roughly 600 stores and the Dealz brand in Ireland, has fallen into administration after its US owner, Gordon Brothers, failed to find a buyer and reportedly rejected at least two solvent bids. AlixPartners was appointed administrator on Wednesday and is now sifting through bids for parts or all of the group. About 11,000 staff and roughly 2,000 suppliers face uncertainty heading into Christmas, with some stores likely to close and others possibly sold off piecemeal.",
+          "potential_implications": "The immediate question is whether this is a genuine failure of a business model — cheap, low-margin retail squeezed by rising costs and online competition — or a financial-engineering story where a private equity-style owner ran out the clock, rejected workable offers, and is now letting insolvency do the restructuring for it. Those two stories imply very different lessons: one says 'discount retail on the high street is structurally hard,' the other says 'don't let distressed-asset specialists buy chains you actually want to survive.' Watch who ends up buying the stores and at what price — if Gordon Brothers or affiliated parties end up with cheap real estate or stock after walking away from solvent bids, that's a strong tell for the second story. For the 2,000 suppliers, this is a reminder that retail collapses cascade: unsecured creditors in administration typically recover pennies on the pound, and some smaller suppliers may themselves be pushed toward distress. The wider base rate here is sobering — UK high street discount and value retail has seen a string of insolvencies and pre-pack sales over the past decade (Wilko, Carpetright, et al.), and each one tends to accelerate consolidation among surviving chains (B&M, Home Bargains) who can absorb footfall and some store leases. Expect a chunk of the 600 sites to reopen under other fascias within 12-18 months, but the job losses and supplier write-offs are mostly permanent.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
+              "text": "frames this as a genuine dispute over blame, noting Gordon Brothers' counter-argument that without its backing Poundland would have collapsed a year earlier than it did."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ab/live/16b33890-ea30-11f1-b33b-b39c81e690e4.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "6b097e37f9530237",
+              "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
+              "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
+              "source": "BBC News",
+              "published_at": "2026-11-26T13:40:46Z",
+              "summary": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ab/live/16b33890-ea30-11f1-b33b-b39c81e690e4.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "2fbc6d410457e6b8",
+              "url": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
+              "title": "When will Poundland shops close? Five key questions answered",
+              "source": "BBC News",
+              "published_at": "2026-11-26T17:21:21Z",
+              "summary": "Why is Poundland closing down, and what will happen to staff and suppliers?",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b760/live/084c3aa0-e9b2-11f1-859a-37130cd3a1d7.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "fcba5c9d7e3f7593",
+              "url": "https://www.bbc.co.uk/news/articles/cm3vgdn037z4o?at_medium=RSS&at_campaign=rss",
+              "title": "Poundland collapses putting 11,000 jobs at risk",
+              "source": "BBC News",
+              "published_at": "2026-11-26T08:24:29Z",
+              "summary": "The discount chain has fallen into administration after its owners failed to find a buyer.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/c7a2f690-e8fa-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "8b1572b79a8c7c3b",
+              "url": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
+              "title": "What's gone wrong at Poundland?",
+              "source": "BBC News",
+              "published_at": "2026-11-26T10:15:47Z",
+              "summary": "Poundland has collapse into administration. Why?",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d4/live/d044d390-e990-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "b082f9b68f6757af",
+              "url": "https://www.theguardian.com/commentisfree/2026/nov/26/poundland-staff-christmas-workers-future-high-streets-taxpayer",
+              "title": "Poundland staff fear they’ll be left out in the cold for Christmas. When will workers have a say in their future? | Polly Toynbee",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-26T17:48:25Z",
+              "summary": "<p>High streets and ultimately the taxpayer will suffer from the chain’s liquidation. Who will benefit? The company that snapped up this institution for just £1</p><p>When the bad news came through on his mobile on Wednesday afternoon, the manager of Poundland’s store in Camden, north London, Aboud, summoned all his staff. “One lad, been here 11 years, was in tears and ran out of the store, he was so upset. This is home and family for many of them.”</p><p>They are among 11,000 staff whose jobs are now at risk, but some shops might get bought by other chains. “Do you know,” Aboud asks me, “can we find out if this store might be saved?” I can’t, and the liquidators are only just starting work. He can no longer get through to his senior regional manager: “He doesn’t pick up now.”</p> <a href=\"https://www.theguardian.com/commentisfree/2026/nov/26/poundland-staff-christmas-workers-future-high-streets-taxpayer\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/e0716a1fbaf9927a6704ef428437071176ce014f/0_0_2637_2110/master/2637.jpg?width=140&quality=85&auto=format&fit=max&s=e8f7f8b18fa92e622f7756672fc8fd05",
+              "section_hint": "business"
+            },
+            {
+              "id": "42bd33436ce02c28",
+              "url": "https://www.theguardian.com/business/2026/nov/27/poundland-staff-administration-closures-job-losses-suppliers",
+              "title": "‘Punched in the guts’: Poundland staff left reeling as it goes into administration",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-27T15:00:13Z",
+              "summary": "<p>Workers are sad but unsurprised as closures and job losses loom, while 2,000 suppliers will take a big hit</p><ul><li><p><a href=\"https://www.theguardian.com/commentisfree/2026/nov/26/poundland-staff-christmas-workers-future-high-streets-taxpayer\">Poundland staff fear they’ll be left out in the cold for Christmas. When will workers have a say in their future?</a></p></li></ul><p>“I feel Gordon Brothers punched us in the guts and took us down,” says Kelvin Blake, one of thousands of Poundland workers at risk of redundancy after the budget retailer’s US-based owners rejected at least two solvent bids for it.</p><p>While administrators at AlixPartners, who were appointed on Wednesday, continue to consider bids for the whole group, which has 600 stores in the UK and Ireland including the Dealz chain, more than 10,000 staff and thousands of suppliers face a grim Christmas of uncertainty.</p> <a href=\"https://www.theguardian.com/business/2026/nov/27/poundland-staff-administration-closures",
+              "image_url": "https://i.guim.co.uk/img/media/d966b57737dece43e5890f33051b6b0f6163400c/817_554_5748_4598/master/5748.jpg?width=140&quality=85&auto=format&fit=max&s=73b11a33f7fa808082972244add6c476",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "Trump rolls out new round of tariffs on 14 countries; China, Brazil push back",
+          "what_happened": "Over Thanksgiving, the Trump administration proposed new tariffs on goods from 14 major trading partners, including China and the EU. China faces the steepest capped rate at 20%, which in some cases stacks on existing duties for an effective rate up to 45%. Beijing called the move \"political manipulation\" and said it reserves the right to take \"necessary measures\" in response, while Brazil said it would not yield to the threat.",
+          "potential_implications": "We've been here before, twice now, and the reactions are getting more rote each time — Beijing's statement reads like a template with the percentages swapped in. The more interesting question is whether this round actually changes anyone's behavior or just adds another data point to the pattern where countries route around US tariffs rather than negotiate under them. The relevant prediction markets haven't moved at all this week (China overtaking US GDP by 2030 sits at 16%, Trump reshoring manufacturing at 14%, both flat), which is a useful sanity check: traders don't think this tariff round changes the structural trajectory of either economy, even though the headline rate (45% stacked) sounds dramatic. That's consistent with a world where tariffs are mostly a bargaining and signaling tool rather than a lever that actually relocates factories or GDP growth — if markets believed otherwise, you'd expect at least a few points of movement on the manufacturing question. The bigger tell is that trading partners are reportedly already planning for a post-Trump trade landscape, which, if true, tells you more about the credibility of US trade policy than about this specific tariff list.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+              "text": "argues the new tariffs carry less bite than they appear to, because trading partners already rerouted supply chains after Trump's first tariff wave and are now planning around his eventual exit from office rather than around the tariffs themselves."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will China overtake US GDP by 2030?",
+              "probability": 0.16,
+              "delta_pp": 0.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxchinausgdp"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Will Trump bring back manufacturing?",
+              "probability": 0.139,
+              "delta_pp": 0.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxgdpsharemanu"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "be54e905a796b4ce",
+              "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+              "title": "US announces new tariffs on host of countries including China",
+              "source": "BBC News",
+              "published_at": "2026-11-26T04:10:58Z",
+              "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "bc108d345915abe2",
+              "url": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo?at_medium=RSS&at_campaign=rss",
+              "title": "What we know about Trump's Thanksgiving tariffs",
+              "source": "BBC News",
+              "published_at": "2026-11-25T19:38:05Z",
+              "summary": "Donald Trump is targeting China, the European Union and 12 other jurisdictions in a new round of tariffs.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9742/live/bc650a50-e906-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "a77b5085c9245e54",
+              "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+              "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-26T12:00:22Z",
+              "summary": "<p>Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe\">Trump proposing new tariffs on 14 partners including China and EU</a></p></li></ul><p>Beijing has said it reserves the right to take “necessary measures” after Donald Trump’s administration proposed new tariffs on goods from China and other major trading partners, triggering a global backlash.</p><p>Among the suggested levies on 14 major trading partners announced on Wednesday, China is potentially facing one of the biggest hits. It would face the highest capped rate of 20%, which in some cases will be stacked on top of other import taxes for a total rate of 45%.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/2368ea981f5660064edcacf6ff595f03bb38028d/139_0_1390_1112/master/1390.jpg?width=140&quality=85&auto=format&fit=max&s=c5009ff0d9a4d9543a2d563cd741a6ad",
+              "section_hint": "politics"
+            },
+            {
+              "id": "77ed0ea9783dbc60",
+              "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+              "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+              "source": "BBC News",
+              "published_at": "2026-11-26T19:55:58Z",
+              "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a44e/live/be7b3450-e9af-11f1-859a-37130cd3a1d7.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "Jensen Huang's surprise return to Nvidia's helm sends AI stocks into a tailspin",
+          "what_happened": "Nvidia's Jensen Huang made an unexpected return as CEO this week, a moment one widely shared post dubbed the \"return of the king.\" The news triggered a sharp selloff across Asian and US markets, with the Nasdaq falling almost 4% in a single session. Tech industry reaction split sharply: Elon Musk and Sam Altman publicly celebrated, while the chiefs of Google, Meta and Apple stayed conspicuously silent. Meanwhile AI workers in San Francisco, the industry's epicenter, are increasingly voicing worry that the sector has overheated.",
+          "potential_implications": "A CEO shake-up at a single company moving markets this violently is itself a tell: Nvidia has become a proxy for the entire AI trade, so any wobble in its leadership gets read as a referendum on whether the boom is real. The muted response from Google, Meta and Apple is worth noting too — companies that depend on Nvidia's chips but compete with it for AI supremacy have obvious reasons to stay quiet rather than hand Huang a win or a loss. The one prediction market in this mix, on whether China develops a working EUV lithography machine by 2029, sits steady at 58% and hasn't moved despite the week's drama — a reminder that the structural chip-supply story (can China build its own cutting-edge fabs, and does that eventually blunt Nvidia's chokehold) runs on a much slower clock than the stock market's mood swings. If Huang's return proves to be a non-event operationally, this week looks like a volatility blip; if it signals deeper strategic uncertainty at Nvidia, the selloff may be an early tremor rather than an overreaction. Worth watching whether San Francisco's rank-and-file unease — people closest to the product, not just the stock price — turns out to be the more reliable leading indicator than either the market or the celebrity tweets.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+              "text": "reports that even AI employees in San Francisco, the industry's own epicenter, are starting to worry openly that the sector is overheated, suggesting the unease isn't purely a Wall Street phenomenon."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will China obtains or develops a functional extreme ultraviolet (EUV) lithography machine that is capable of patterning semiconductor wafers in a fabrication facility be confirmed before Jan 1, 2029?",
+              "probability": 0.58,
+              "delta_pp": 0.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxchinaeuv"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c76/live/9f54a560-e956-11f1-a629-63e812fa871f.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "1319dbd59774efca",
+              "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+              "title": "Asia made a big AI bet on Nvidia. What happens now?",
+              "source": "BBC News",
+              "published_at": "2026-11-26T23:08:12Z",
+              "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c76/live/9f54a560-e956-11f1-a629-63e812fa871f.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "42b954009353f086",
+              "url": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
+              "title": "US stocks fall further as fears over AI intensify",
+              "source": "BBC News",
+              "published_at": "2026-11-25T21:43:18Z",
+              "summary": "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f2e/live/6940e8e0-e8f1-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "6352bd0d59b48f2b",
+              "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+              "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
+              "source": "BBC News",
+              "published_at": "2026-11-23T00:08:00Z",
+              "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06d6/live/b3d40440-e712-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "c2cda04dc49edbd4",
+              "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
+              "title": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-26T10:00:52Z",
+              "summary": "<p>Elon Musk and Sam Altman among those rejoicing but Google, Meta and Apple chiefs have declined to weigh in</p><p>The phrase “return of the king” rippled across social media on Monday. A vocal subsection of the tech industry was celebrating the resurrection of Jensen Huang as Nvidia’s CEO. Some called him the “imperial and royal majesty”, others anointed him as “our Jesus” and several simply posted a crown emoji.</p><p>“The mistake has been corrected,” <a href=\"https://x.com/elonmusk/status/2124875939133751684\">said</a> Elon Musk. “Jensen!” <a href=\"https://x.com/sama/status/2124887162206495228\">exclaimed</a> OpenAI’s Sam Altman.</p> <a href=\"https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/1c86eb468485514265ee27c663d10f3cb3fb8fb0/335_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=994ad9b859c6d63dafa86aaf9b3936c3",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "UK energy bills set to jump 26% in January after gas prices spike from Iran conflict",
+          "what_happened": "Ofgem's new price cap will push typical UK household energy bills up by 26% starting in January, driven by a surge in wholesale gas prices tied to the Iran war. BBC reporting captured households, including in Scotland, saying they are now scared to turn on their heating given the scale of the increase. The Guardian reports that many billpayers are weighing whether to lock in fixed-rate deals that undercut the new cap, even though for some the savings may not outweigh the risk of switching.",
+          "potential_implications": "A 26% jump in a single quarter is large even by the standards of the 2022 energy crisis, and it's a reminder that European energy markets remain hostage to Middle East geopolitics despite years of diversification efforts since the Ukraine war. The people most exposed are oddly the ones who did the 'right' thing on climate policy — the Guardian's example of someone with an EV and an air-source heat pump is facing a bigger hit than someone still on gas, because off-peak electricity rates are rising faster. Expect this to sharpen the political debate in the UK over decoupling electricity prices from gas, a reform that's been discussed for years but never delivered. The fixed-deal dilemma described by billpayers is a classic case of loss aversion versus expected value: locking in now protects against further cap increases, but switching providers carries its own friction and risk if gas prices ease by spring. If the Iran situation worsens, this 26% could look like the opening move rather than the full adjustment; if it stabilizes, some of this winter's fixed deals may end up looking like overpayment in hindsight. Either way, fuel poverty charities and MPs will likely push for targeted support, and the government faces pressure to extend or expand winter fuel payments before January bills land.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss",
+              "text": "foregrounds the human cost, with households describing genuine fear about affording heating this winter rather than treating the increase as an abstract percentage."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2e16/live/61435b70-ea7a-11f1-99b6-a35a62fa4264.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "79656fdd26d2e6ca",
+              "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
+              "title": "Will new energy fixes cost more in January?",
+              "source": "BBC News",
+              "published_at": "2026-11-27T16:05:32Z",
+              "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e16/live/61435b70-ea7a-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "a0408bf03b3e3651",
+              "url": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss",
+              "title": "'We're scared to turn our heating on'",
+              "source": "BBC News",
+              "published_at": "2026-11-27T08:47:00Z",
+              "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f07/live/17f8a980-ea33-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "c6bd6b20c1c71520",
+              "url": "https://www.bbc.co.uk/news/videos/cmqlq07d71yko?at_medium=RSS&at_campaign=rss",
+              "title": "Scots react to news of rising energy prices",
+              "source": "BBC News",
+              "published_at": "2026-11-25T16:56:47Z",
+              "summary": "Scots describe how an increase in energy bills will affect them.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ded6/live/4c913ad0-e8ef-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "f3562558f86ab8d4",
+              "url": "https://www.theguardian.com/money/2026/nov/25/heating-uk-householders-grapple-with-energy-bills",
+              "title": "Stick or switch? UK billpayers weigh up how to beat January energy jump",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-25T15:23:59Z",
+              "summary": "<p>Despite dozens of fixed deals lower than next Ofgem price cap, many customers argue savings do not justify the risk</p><ul><li><p><a href=\"https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap\">Energy bills in Great Britain to rise 26% in January</a></p></li></ul><p>“I’m looking at the off-peak rate more than doubling, peak increasing considerably as well as the standing charge,” says Andy, who lives on Scotland’s west coast.</p><p>“I have an electric vehicle and an air-source heat pump and use a lot of off-peak energy. I’d like to stay with Octopus Energy … but there are better-looking deals out there.”</p> <a href=\"https://www.theguardian.com/money/2026/nov/25/heating-uk-householders-grapple-with-energy-bills\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/70fd69b09a58c63af2cc9afa0416f2a5dbd2bdba/738_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=6ed62910b9438a1db2762dfc55483e51",
+              "section_hint": "business"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scitech",
+      "title": "Science & Technology",
+      "stories": [
+        {
+          "section": "scitech",
+          "headline": "FCC approves SpaceX plan for a million satellites, pitched as AI data centers in orbit",
+          "what_happened": "The FCC has authorized SpaceX to deploy up to one million satellites under a constellation called Starmind, intended to process AI workloads in space rather than in ground-based data centers. Ars Technica notes this would increase the total number of satellites currently in orbit by roughly 50-fold. SpaceX and supporters frame the project as a more energy- and cost-efficient way to meet surging demand for AI compute, since space offers free cooling and, in some orbits, near-continuous solar power. The approval came from the Trump administration's FCC.",
+          "potential_implications": "No prediction markets are attached to this one, so the update has to be qualitative, and the honest answer is 'very uncertain, leaning skeptical on near-term execution, genuinely interesting on the merits.' The physics argument isn't crazy — vacuum is a good heat sink and solar panels in orbit don't deal with weather or night — but the engineering gap between 'approved by regulators' and 'a million functioning, serviceable, radiation-hardened compute satellites in orbit' is enormous, probably a decade-plus even at SpaceX's launch cadence, and previous Musk timelines (Full Self-Driving, Mars colonization dates) should discount your expectations accordingly. The regulatory approval itself matters more as signal than substance: it tells you the FCC is now willing to wave through space-based AI infrastructure at a scale that would meaningfully change the orbital environment, which raises real questions about debris risk, astronomy (ground telescopes already complain about Starlink trails), and whether any other company gets a comparably permissive license. If this works even partially, it could also shift the AI-infrastructure bottleneck conversation away from land, water, and grid capacity — the current constraints everyone's building nuclear plants and natural-gas peakers to solve — toward launch capacity and orbital slot allocation instead, which is a very different kind of scarcity. If it doesn't work, it's a very expensive and very photogenic way to generate debris.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+              "text": "frames Starmind primarily through SpaceX's own pitch, emphasizing the claim that orbital data centers could be the most cost- and energy-efficient way to meet AI's growing compute demand."
+            },
+            {
+              "source": "Ars Technica",
+              "source_url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+              "text": "leads with the sheer scale of the authorization, stressing that a million satellites would be a roughly 50-fold jump from the current orbital population and treating that number itself as the real story."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5383/live/4c315c90-e968-11f1-a094-5fdc692f3e33.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "29f2b2d83a49bfb7",
+              "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+              "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+              "source": "BBC News",
+              "published_at": "2026-11-26T09:27:44Z",
+              "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5383/live/4c315c90-e968-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "7aa5d035f1a50c69",
+              "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+              "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
+              "source": "Ars Technica",
+              "published_at": "2026-11-25T18:22:38Z",
+              "summary": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starmind-500x500.jpeg",
+              "section_hint": "scitech"
+            },
+            {
+              "id": "05dae1fff14a0363",
+              "url": "https://www.theguardian.com/news/video/2026/nov/26/can-elon-musk-really-put-ai-datacentres-in-space-the-latest",
+              "title": "Can Elon Musk really put AI datacentres in space? - The Latest",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-26T18:34:17Z",
+              "summary": "<p>The Trump administration has approved Elon Musk’s plan to create datacentres in space. US federal regulators have authorised the launch of one million Starmind orbital satellites, which are built by Musk’s SpaceX, to process data in space. Supporters argue the project will be more energy-efficient and reduce the environmental impact of datacentres on Earth as the AI industry grows. But how realistic is the plan and what could the consequences be? Michael Safi speaks to Guardian global technology editor Dan Milmo</p> <a href=\"https://www.theguardian.com/news/video/2026/nov/26/can-elon-musk-really-put-ai-datacentres-in-space-the-latest\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/7da230064c1eaf9ac951b3f7766a1a4a840051b7/933_0_4663_3731/master/4663.jpg?width=140&quality=85&auto=format&fit=max&s=69727c1464ec8fefc0c01d72e509c049",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "Scott Aaronson says AI firms may be sitting on encryption-breaking math, and nobody will confirm it",
+          "what_happened": "Theoretical computer scientist Scott Aaronson told the Guardian there are credible but unconfirmed rumors that frontier AI models have made real progress on decades-old number-theory problems underlying modern encryption. The claims follow a separate, apparently verified result: Anthropic mathematician Levent Alpöge said an unreleased version of Claude helped him produce a proof of the Riemann hypothesis, a problem open since 1859. The Bank of England's governor has also publicly flagged the possibility that AI labs are holding back a discovery with major implications for how banks and governments protect secret information.",
+          "potential_implications": "The honest answer here is that nobody outside a handful of labs knows what's actually been found, and rumors about imminent crypto-apocalypse have a long, mostly embarrassing track record (ask anyone who panicked about quantum computing circa 2019). But prediction markets did move on this news, and the direction is informative even if the magnitude isn't dramatic: the odds that RSA-2048 gets factored before 2028 jumped 9 points to 16% day-over-day, and a polynomial-time classical factoring algorithm before 2028 rose 6 points to 54%. That's traders saying 'this is more plausible than I thought yesterday,' not 'encryption is dead' — 16% is still a minority outcome, and most practical attacks on RSA require either a broken algorithm or a working quantum computer, not just faster math. The more interesting tell is the 54% on a classical polynomial-time algorithm, which would be a bigger deal than quantum computing ever promised, since it needs no exotic hardware. If AI really is accelerating pure math research at this pace, the sensible move for anyone handling sensitive data isn't panic — it's pricing in that the timeline for post-quantum/post-classical-breakthrough migration might compress from 'sometime in the 2030s' to 'maybe next year,' which is exactly the kind of tail risk institutions are bad at budgeting for until it's too late.",
+          "takes": [],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will the RSA-2048 challenge number be factored before 2028?",
+              "probability": 0.16,
+              "delta_pp": 9.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxrsa2048"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Will a polynomial-time classical factoring algorithm be found before 2028?",
+              "probability": 0.54,
+              "delta_pp": 6.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxfactorp"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "bd0ed2699aaa4269",
+              "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+              "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-28T05:00:30Z",
+              "summary": "<p>Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies</p><p>AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.</p><p>Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information.</p> <a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/f08944d0a359b09c93c14ea8aeeac1ec4a540ba1/1397_0_5399_4320/master/5399.jpg?width=140&quality=85&auto=format&fit=max&s=471d54a8ec6343f8bb2eeba54c218081",
+              "section_hint": "business"
+            },
+            {
+              "id": "18efd8547a8dca89",
+              "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+              "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-28T05:00:30Z",
+              "summary": "<p>Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information</p><p>Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a “bombshell” revelation about encryption. Depending on what it is, it could have major consequences for the world’s secret information, and the banks and governments that hold and transmit it.</p><p>This is because of recent, startling mathematical advances made by AI models, which are still being understood.</p> <a href=\"https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/7b3c245cf23380f751f0177a251f8961f4cecd5a/0_0_2502_2003/master/2502.jpg?width=140&quality=85&auto=format&fit=max&s=1f74c586765dac1ab1ac3885371cc851",
+              "section_hint": "business"
+            },
+            {
+              "id": "7b08811f046f622d",
+              "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy",
+              "title": "The Guardian view on AI and the Riemann hypothesis: a triumph of intelligence, a test of democracy | Editorial",
+              "source": "Business | The Guardian",
+              "published_at": "2026-11-27T18:07:43Z",
+              "summary": "<p>Machines are solving problems that have been beyond the reach of human ingenuity. Their growing power must not become the sole preserve of billionaires</p><p>For the average person, the news that AI has helped <a href=\"https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai\">crack</a> a problem that has defied mathematicians since 1859 might elicit momentary awe. What ought to worry everyone is not the discovery per se, but what it says about the power of the machines making it. The pace of scientific discovery looks like it is outrunning the ability of humanity – and its institutions – to understand, let alone regulate, AI’s advances.</p><p>Last Friday <a href=\"https://www.bbc.co.uk/news/articles/c6pqr2g7w059o\">Levent Alpöge</a>, a mathematician at Anthropic, said that he, with the assistance of an unreleased version of the company’s Claude chatbot, had produced what many mathematicians see as the holy grail: a proof for the <a href=\"https:/",
+              "image_url": "https://i.guim.co.uk/img/media/bd8b97989478ecff9f2fcd62d27b70788c8ca338/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c71d85ae6645aec9f8cba961265feeeb",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "OpenAI countersues Apple, says it's the real trade-secret thief",
+          "what_happened": "OpenAI filed suit against Apple on Friday in a northern California federal court, accusing the company of stealing its trade secrets and pressuring hardware suppliers not to work on future OpenAI devices. The countersuit follows Apple's own lawsuit against OpenAI filed in July 2026, which alleged OpenAI poached Apple employees specifically to gain access to its technology. The two cases are now proceeding in parallel, each company accusing the other of the same basic sin: using insiders and leverage to get at the other's secrets.",
+          "potential_implications": "This is the kind of dispute that reads less like a clean legal question and more like two companies who both want to build the next pocket-sized AI device and are discovering they need the same scarce suppliers and the same scarce engineers to do it. Expect this to run for years and settle quietly, as most trade-secret fights between companies that still need each other's goodwill eventually do — Apple's App Store still carries ChatGPT, after all. The unrelated DOJ antitrust case against Apple sits at 25% odds of a DOJ win, essentially flat this week, which is a reminder that Apple's bigger legal exposure is elsewhere; this OpenAI spat is more a fight over who gets to build the next hardware category than an existential threat to either company. Worth watching whether discovery in either suit surfaces anything about Apple's own in-house AI hardware roadmap, which is probably the real thing being protected here.",
+          "takes": [],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "DOJ wins their anti-trust case against Apple?",
+              "probability": 0.25,
+              "delta_pp": 0.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxappleus"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "2a895774aad5a36d",
+              "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+              "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+              "source": "World news | The Guardian",
+              "published_at": "2026-11-27T23:28:50Z",
+              "summary": "<p>Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees</p><p><a href=\"https://www.theguardian.com/technology/openai\">OpenAI</a> sued <a href=\"https://www.theguardian.com/technology/apple\">Apple</a> on Friday, accusing the company of ⁠stealing its trade secrets ​and discouraging hardware suppliers from working on future OpenAI devices.</p><p>The suit, filed in northern California federal court, comes after <a href=\"https://www.theguardian.com/technology/2026/jul/10/apple-sues-openai-trade-secrets\">Apple sued OpenAI </a>for allegedly poaching its employees to gain access to its technology.</p> <a href=\"https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/548f2774750f067b58b8293df2904e3bc1888919/833_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=d56b4209239ea3f6c6aab8f0f336e974",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "Microsoft's cloud outage post-mortem reveals a scramble, not a plan",
+          "what_happened": "Ars Technica reports that internal Microsoft memos describe the recent historic Azure outage as creating a genuine \"fog of war\" among engineers trying to diagnose and fix it in real time. The documents reportedly show Microsoft now pursuing a \"Code Red\" internal overhaul of its incident-response processes. Leadership has apparently set an ambitious goal of restoring major services within one hour during future incidents, a target the outage itself suggests they were nowhere close to hitting. The piece frames this as Microsoft's own candid admission that its existing playbook failed under real pressure.",
+          "potential_implications": "The interesting thing about a \"fog of war\" admission is that it's rare for a hyperscaler to let that kind of internal language leak, which suggests either a genuine culture shift toward transparency or a recognition that enterprise customers increasingly demand proof of remediation, not just apologies. A one-hour recovery target is the kind of number that sounds reassuring in a press release and terrifying in an engineering review — most postmortems I've seen from similar outages (AWS 2021, Fastly 2021) set softer, less falsifiable goals precisely because hard SLAs invite future embarrassment when they're missed. If Microsoft actually hits this target in the next major incident, it's meaningful evidence their incident response matured; if they miss it, expect the number to quietly disappear from future communications the way many ambitious internal deadlines do. For enterprise customers and competitors, the real signal to watch isn't the promise but whether Microsoft publishes a public postmortem with specifics — companies that are confident in their fixes tend to show their work, and companies that aren't tend to stick to internal memos that happen to leak.",
+          "takes": [
+            {
+              "source": "Ars Technica",
+              "source_url": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/",
+              "text": "frames the leaked memos as evidence that Microsoft's engineers were genuinely improvising during the outage rather than following a tested recovery plan, and treats the subsequent \"Code Red\" overhaul as an implicit admission that existing incident-response tooling wasn't adequate for an outage of this scale."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Microsoft_CDOC_featured-1152x648.jpg",
+            "attribution": "Ars Technica",
+            "attribution_url": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/"
+          },
+          "articles": [
+            {
+              "id": "76aca383ca5b948c",
+              "url": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/",
+              "title": "Microsoft's historic cloud outage exposed an engineering “fog of war”",
+              "source": "Ars Technica",
+              "published_at": "2026-11-24T22:36:28Z",
+              "summary": "Internal memos reveal a “Code Red” overhaul and ambitious one-hour recovery goals.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Microsoft_CDOC_featured-500x500.jpg",
+              "section_hint": "scitech"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "custom",
+      "title": "On the Radar: Wearables & Behavioral Health",
+      "stories": []
+    }
+  ],
+  "markets_moved": [
+    {
+      "platform": "kalshi",
+      "question": "Will the federal minimum wage be raised before 2030?",
+      "probability": 0.31,
+      "delta_pp": -52.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxminwage"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will the compound annual growth rate in U.S. nonfarm business labor productivity between the annual observations for 2026 and 2031 be above 2.0% per year?",
+      "probability": 0.62,
+      "delta_pp": -20.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxprodcagr"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will a polynomial-time classical factoring algorithm be found before Jan 1, 2027?",
+      "probability": 0.06,
+      "delta_pp": -13.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxfactorp"
+    },
+    {
+      "platform": "kalshi",
+      "question": "When will nuclear fusion be achieved?",
+      "probability": 0.659,
+      "delta_pp": 11.9,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxfusion"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will the US government take control of any AI company or project before 2030?",
+      "probability": 0.47,
+      "delta_pp": 10.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxustakeover"
+    }
+  ],
+  "human_story": {
+    "headline": "A Grandfather's Answer in the Desert Night",
+    "text": "When a toddler went missing in the cold Arizona desert, Jay Stewart joined the search alongside sheriff's deputies and volunteers, walking through the dark not knowing the child or her family. He found her alive, and later brushed off the praise that followed, saying simply, \"she may not be our child, but she could be.\" The sheriff's office has since honored him as an outstanding citizen, but Stewart's own words say more than any medal could about why he went looking in the first place.",
+    "source": "Good News Network",
+    "source_url": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
+    "image": {
+      "kind": "og",
+      "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Pinal-County-Sheriffs-Office.jpg",
+      "attribution": "Good News Network",
+      "attribution_url": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/"
+    }
+  },
+  "photo": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg/960px-Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Lower Manhattan from Jersey City November 2014 panorama 3.jpg",
+    "description": "Four-segment panorama of Lower Manhattan, New York City, as viewed from Exchange Place, Jersey City, New Jersey",
+    "attribution": "King of Hearts (CC BY-SA 3.0)",
+    "link": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg"
+  }
+}
