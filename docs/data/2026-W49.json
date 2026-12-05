@@ -1,0 +1,953 @@
+{
+  "week": "2026-W49",
+  "period_start": "2026-11-28",
+  "period_end": "2026-12-05",
+  "digest_name": "Priors",
+  "tagline": "Update your priors, weekly.",
+  "accent_color": "#3E5C48",
+  "sections": [
+    {
+      "key": "politics",
+      "title": "Politics & Geopolitics",
+      "stories": [
+        {
+          "section": "politics",
+          "headline": "US F-16 goes down near the Strait of Hormuz, pilot plucked out by drone boat",
+          "what_happened": "A US F-16 fighter jet crashed near the Strait of Hormuz on Friday, with the pilot ejecting close to the coast of Oman. US Central Command said the pilot was rescued by an unmanned (drone) boat and is in good condition. The cause of the crash is still unknown; President Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane.\"",
+          "potential_implications": "The Strait of Hormuz is about as sensitive a stretch of water as exists on the planet - roughly a fifth of the world's oil and LNG transits through it, and it's been a recurring flashpoint in US-Iran tensions for decades. An unexplained crash there invites speculation ranging from ordinary mechanical failure to GPS jamming (which the region has seen before) to something more deliberate, and right now there's no public evidence pointing toward any of those over the others. Base rates argue for boring: fighters go down for mundane reasons far more often than for hostile ones, and 'cause unknown' a day or two after an incident is normal, not ominous. The detail that might matter more long-term is almost a footnote here - an autonomous surface vessel conducting the actual rescue is a small, concrete signal of how much unmanned hardware the US now has forward-deployed in exactly the kind of chokepoint where a shooting incident would be most consequential.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "text": "frames the story through Trump's own downplaying comments, noting he stressed the pilot's condition while admitting the crash's cause is still a mystery."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "796a49dbbd704344",
+              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+              "source": "BBC News",
+              "published_at": "2026-12-05T11:20:56Z",
+              "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "28d462df1467d07d",
+              "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+              "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-05T07:24:13Z",
+              "summary": "<p>Cause of crash unknown, with pilot rescued by US drone boat after flying near the waterway and ejecting near the coast of Oman</p><p>A US F-16 fighter jet pilot has been rescued after ejecting from the craft near the strait of Hormuz on Friday.</p><p>US Central Command (Centcom) said the pilot was rescued “following an emergency ejection near the coast of Oman” and was in “good condition”. Earlier, a US official speaking on condition of anonymity to discuss the operation, said a drone boat was involved in the rescue.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/666e7dcd1a6fb50eaa1c41d249f340d6af5b0854/411_0_2388_1912/master/2388.jpg?width=140&quality=85&auto=format&fit=max&s=764c53fbd0f01f9caab377d109c65b22",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Militants storm Barrick's Reko Diq mine in Pakistan, take foreign hostages",
+          "what_happened": "Separatist militants attacked a camp at Barrick Mining's Reko Diq copper-gold project in Pakistan's Balochistan province, killing at least five people and wounding 14 others. Up to 30 people, including Australian and South African nationals, were reportedly taken hostage. Pakistani security forces say they have since secured more than 950 people, including foreigners, who were at the site.",
+          "potential_implications": "Reko Diq is one of the world's largest untapped copper-gold deposits, and Barrick (and its partners, including the Pakistani government) have been counting on it to be a flagship project for years, with first production still some way off. An attack like this doesn't necessarily kill the project, but it does raise the insurance and security costs of operating in Balochistan, a province that has seen a long-running separatist insurgency largely aimed at Chinese and other foreign investment in its mineral and port infrastructure. The immediate question is the fate of the hostages; past incidents in the region have generally ended in release or rescue within days to weeks, though not always without further bloodshed. The bigger question for investors is whether this changes the risk calculus enough to slow capital into Reko Diq specifically, or Pakistani mining more broadly, at a moment when Western miners and governments are trying to diversify copper supply away from China-linked sources. Worth watching whether Islamabad responds with a visible security surge (which could reassure investors short-term but entrench the conflict longer-term) or whether this becomes one more data point that Balochistan is simply too costly to operate in.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+              "text": "emphasizes the multinational character of the hostages, reporting Australians and South Africans among those seized, which underscores how globally staffed the Reko Diq project is."
+            },
+            {
+              "source": "CNN",
+              "source_url": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl",
+              "text": "situates the attack within the broader pattern of unrest in Balochistan, attributing the account to the province's chief minister and treating this as part of an ongoing security crisis rather than an isolated incident."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "29736c0cc5db0efa",
+              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+              "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+              "source": "BBC News",
+              "published_at": "2026-12-05T08:10:36Z",
+              "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+              "section_hint": "politics"
+            },
+            {
+              "id": "764401de10fe440c",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+              "title": "At least two Australians among miners taken hostage in Pakistan",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-05T04:46:18Z",
+              "summary": "<p>Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>At least two Australians are among up to 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west.</p><p>More than ⁠950 people, including foreigners, have ⁠been ⁠secured by ​security forces, after militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province, killing at least five people, wounding 14 and taking hostages, including foreign nationals, the province’s chief ​minister, Sarfraz Bugti, said on Saturday.</p> <a href=\"https://www.theguardian.com/austral",
+              "image_url": "https://i.guim.co.uk/img/media/d93892b250d6bad60c0e66caf226d3307c95018a/495_1880_2210_1768/master/2210.jpg?width=140&quality=85&auto=format&fit=max&s=a49a1ed77125f5def47a8d1429864766",
+              "section_hint": "politics"
+            },
+            {
+              "id": "b55d83d93b94fc46",
+              "url": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl",
+              "title": "Foreigners among hostages taken in attack on Pakistan’s largest copper mine",
+              "source": "CNN",
+              "published_at": "2026-12-04T23:22:16Z",
+              "summary": "Hostages including foreign nationals have been taken in Pakistan’s southwestern Balochistan province, according to the region’s chief minister.",
+              "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/ap20262412906638.jpg?c=16x9&q=w_800,c_fill",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Waltz, demoted to the UN after the Signal leak, resurfaces as Trump's press secretary",
+          "what_happened": "Donald Trump announced on Truth Social that Mike Waltz, currently US ambassador to the UN, will become White House press secretary starting January 1. Waltz previously served as Trump's National Security Advisor but was moved out of that role after he accidentally added a journalist to a Signal group chat discussing sensitive military planning. Trump described Waltz as having \"been outstanding at every level\" in announcing the move.",
+          "potential_implications": "The notable thing here isn't the appointment itself — press secretary turnover is routine, and Waltz has the loyalty and media comfort the job requires — it's what the move says about accountability in this White House. Waltz's last high-profile job ended because he leaked war plans to a reporter by accident, arguably the most consequential unforced error of Trump's second term, and he still only sidestepped into an ambassadorship rather than being pushed out entirely. Now he's being promoted into the administration's single most visible communications role. Read generously, this is Trump valuing demonstrated loyalty over a single mistake; read less generously, it suggests the administration treats competence and discretion as secondary to personal trust, which should make outside observers slightly more skeptical of how rigorously other mistakes get handled internally. Worth watching whether Waltz's confirmation hearings (if any) dwell on the Signal incident, and whether this reshuffle is paired with other National Security Council changes.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+              "text": "frames the appointment primarily through the lens of Waltz's earlier fall from grace, noting he left the National Security Advisor post specifically because of the Signal chat mishap."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "73104dc30394c3d9",
+              "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+              "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+              "source": "BBC News",
+              "published_at": "2026-12-05T05:25:10Z",
+              "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "2398dd3a393c45a4",
+              "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+              "title": "Trump picks Mike Waltz as next White House press secretary",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-05T06:57:50Z",
+              "summary": "<p>The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role</p><p>Michael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House press secretary, starting ‌on 1 January, Donald Trump said in ⁠a social media post ​late on ​Friday.</p><p>“I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary,” the president wrote in a Truth Social post on Friday night.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/80b8029e336a5e1a5beebb2432acdce634ba142b/912_470_4052_3242/master/4052.jpg?width=140&quality=85&auto=format&fit=max&s=24f60fba4d8920a4ecd92734167b3e40",
+              "section_hint": "politics"
+            },
+            {
+              "id": "39f9db832613ce51",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+              "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – as it happened",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-05T03:01:07Z",
+              "summary": "<p>This blog is now closed.</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump\">Huang Senate hearing exposes Republicans’ growing rift with Trump</a></p></li><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/04/chuck-schumer-re-election-senate-majority-leader-democratic-reader-responses\">Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’</a></p></li><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&amp;utm_campaign=BN22326&amp;utm_content=signup&amp;utm_term=standfirst&amp;utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p><strong>John Bolton, Trump’s former national security adviser in his first term, has arrived at federal court in Maryland for his sentencing after pleading guilty to mishandling classified info",
+              "image_url": "https://i.guim.co.uk/img/media/4edcb17676e82d07308d931353c94b8b660b90b3/202_0_6481_5186/master/6481.jpg?width=140&quality=85&auto=format&fit=max&s=cd1a8692dda0adcc4bb66fbe49d14e78",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Russia claims UK and France leaders plotted to seize Kaliningrad; London and Paris call it fabricated",
+          "what_happened": "The Kremlin alleged it had intercepted a phone call between UK leader Andy Burnham and French president Emmanuel Macron discussing a plan to seize Kaliningrad, and threatened unspecified retaliation. Russia also summoned the British and French ambassadors over the claim. Downing Street and the Élysée Palace issued a joint statement denying any such call took place, calling it \"a new low for the Kremlin\" and \"crude disinformation.\"",
+          "potential_implications": "There's no prediction market on this, so the update has to be qualitative: fabricated-intercept stories are a recurring Russian information-war tactic, and the timing — right as peace talks over Ukraine are supposedly progressing — fits a pattern of trying to manufacture a distraction or a pretext rather than reflecting any real shift in intentions toward Kaliningrad. The base rate for these claims turning out to be substantiated is close to zero; the more interesting question is what reaction the Kremlin is fishing for. Summoning ambassadors over an invented call is a low-cost way to generate headlines, test Western unity, and give domestic audiences a story about Western aggression. The risk worth watching isn't that this claim is true, but whether it's a prelude to some actual move — manufactured pretexts have preceded real escalations before (see: various 2014-2022 precedents), so this is the kind of thing that looks like pure theater until, occasionally, it isn't.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+              "text": "frames the episode primarily through the diplomatic mechanics — the summoning of ambassadors and the unusually blunt joint condemnation from two governments that don't always coordinate messaging this tightly."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "70e043270dd2b458",
+              "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+              "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+              "source": "BBC News",
+              "published_at": "2026-12-04T18:34:47Z",
+              "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "cbf1dfb2cea05e89",
+              "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
+              "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-04T18:49:14Z",
+              "summary": "<p>British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin</p><p>Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone call it claimed showed them plotting to seize Kaliningrad.</p><p>Downing Street and the Élysée Palace published a joint statement saying they vehemently deny the existence of any such call. They described it as a “new low for the Kremlin and clearly a tactic to distract from our efforts to secure a just and lasting peace in Ukraine and Russia’s ongoing attacks on Ukrainian civilians”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/ac883d0ff4cbd56eb40081f2eb26d43251a47ef7/312_0_3205_2564/master/3205.jpg?width=140&quality=85&auto=format&fit=max&s=3b87430b740c24cc99435a41d46e872c",
+              "section_hint": "politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "Business & Markets",
+      "stories": [
+        {
+          "section": "business",
+          "headline": "Huang tells Congress 'I don't recall' 260 times, loses security clearance anyway",
+          "what_happened": "Newly released transcripts show Nvidia CEO Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times across nearly 12 hours of closed-door testimony to two House committees. In a separate public Senate Banking hearing, lawmakers from both parties pressed him for over three hours on chip smuggling to China and his affair with Alice Huang, a woman suspected of being a Chinese intelligence asset who reportedly asked him for a job at Nvidia. His government security clearance, revoked when he resigned last month, has not been reinstated despite his November 23 return as CEO, and an Energy Department official called restoring it \"unlikely.\" Nvidia separately delayed its quarterly filing pending a board investigation into Huang, and its shares fell roughly 8% during the week.",
+          "potential_implications": "The prediction market tracking whether Huang becomes the world's second trillionaire sits at just 7%, unchanged week over week — which tells you markets aren't treating this scandal as a binary career-ending event so much as background noise that was already priced into a low-probability bet. That's a useful anchor: the stock drop and filing delay look more like a liquidity/uncertainty discount than a verdict on Huang's survival. The security clearance story is probably the more consequential thread for Nvidia's business, since it signals the administration isn't fully normalizing his access even while publicly defending him — a gap that could complicate future government contracts or classified AI-chip programs regardless of what Congress concludes. Trump's wavering between calling chips \"the most powerful weapon in the world\" and telling the Times Republicans should distance themselves suggests the White House is hedging, which is its own tell: total political cover usually doesn't come with daily caveats. The bipartisan appetite for more hearings (per multiple outlets) raises the base rate that this drags into 2026 Q1 regardless of what the board investigation finds, since congressional committees rarely let go of a story with both espionage and AI-supremacy angles baked in.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+              "text": "notes Trump's unqualified defense of Huang is out of step with much of his own party and could end up shaping how his presidency is remembered."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will Jensen Huang be the world's second trillionaire?",
+              "probability": 0.07,
+              "delta_pp": 0.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxnexttrillionaire"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "bfdb02c04794e9c2",
+              "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+              "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+              "source": "BBC News",
+              "published_at": "2026-12-05T03:44:06Z",
+              "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "482ba59738530064",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+              "title": "The biggest revelations of Jensen Huang's week in Washington",
+              "source": "BBC News",
+              "published_at": "2026-12-05T02:08:26Z",
+              "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "a0c200bd362face4",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "source": "BBC News",
+              "published_at": "2026-12-05T02:34:15Z",
+              "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "cfca6cb6de9dac77",
+              "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+              "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+              "source": "BBC News",
+              "published_at": "2026-12-03T17:17:29Z",
+              "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "2d5db39382855437",
+              "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+              "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+              "source": "BBC News",
+              "published_at": "2026-12-04T20:03:12Z",
+              "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138a/live/c34ae4b0-f019-11f1-9198-bb1a645c2481.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "45661b8941e1b127",
+              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+              "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+              "source": "BBC News",
+              "published_at": "2026-12-04T12:41:08Z",
+              "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "1dff0333c380764a",
+              "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+              "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+              "source": "BBC News",
+              "published_at": "2026-12-03T10:18:30Z",
+              "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "cd47c0b504039c9d",
+              "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+              "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+              "source": "BBC News",
+              "published_at": "2026-12-03T00:31:07Z",
+              "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6332/live/6ef63660-eeef-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "1514fad36198b35f",
+              "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+              "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-05T01:35:10Z",
+              "summary": "<p>Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spy</p><p>Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company’s operations and his affair with a suspected spy from China, <a href=\"https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted\">according to a transcript</a> released late Friday.</p><p>The committees said Huang said “I do not recall” 138 times and “I don’t know” 122 times during his testimony, according to a summary of the nearly 300-page transcript.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/186f61dd87e42e247e37bc9b394eb23fb9bbd663/339_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=eb0a22cea36711d56b6e3c3cdafc3f66",
+              "section_hint": "business"
+            },
+            {
+              "id": "7472de3c4dda2761",
+              "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+              "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-04T22:13:48Z",
+              "summary": "<p>The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments\">The six biggest moments from Jensen Huang’s grilling in Congress</a></p></li></ul><p>A committee of US senators <a href=\"https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china\">grilled the Nvidia CEO, Jensen Huang</a>, for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China.</p><p>By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers’ scrutiny of Nvidia’s chip diversion to China and Huang’s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, w",
+              "image_url": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=958183472531651579fb61d640698d87",
+              "section_hint": "business"
+            },
+            {
+              "id": "6cabbfded5faa5e7",
+              "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+              "title": "Trump seems more than willing to hand control to the Huang gang",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-04T07:00:37Z",
+              "summary": "<p>The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future</p><p>There were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he was found to be having an affair with a potential Chinese asset.</p><p>The simplest might be that Trump owns a <a href=\"https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market\">bunch of Nvidia stock</a>. But perhaps the most frightening is that the administration has deemed Nvidia indispensable for the development of artificial intelligence in the United States. Huang is essential because his web of personal relationships anchors the entire AI ecosystem.</p><p>Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter <a href=\"https://eduardoelreportero.substack.com/\">Being There</a> on Substack</p> <a href=\"https://www.theguardian.com/technology/2026/dec/04/trump-hu",
+              "image_url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=140&quality=85&auto=format&fit=max&s=afab7a805ce8671e9f7c2bf8858fb64b",
+              "section_hint": "business"
+            },
+            {
+              "id": "3b0019d3101bb9f9",
+              "url": "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
+              "title": "Nvidia CEO's contentious Senate hearing in three minutes – video",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-03T19:32:26Z",
+              "summary": "<p>Senators on both sides of the aisle grilled Jensen Huang during a hearing on Thursday. Democratic and Republican lawmakers questioned the Nvidia CEO on his recent reported affairs and national security issues surrounding his company's AI chips appearing in China</p> <a href=\"https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/804efad89b62e909dc7b6390c7c4e947250f4588/897_547_2939_2351/master/2939.jpg?width=140&quality=85&auto=format&fit=max&s=fdf34eaa5b372c90609a2cd90586282d",
+              "section_hint": "business"
+            },
+            {
+              "id": "e0f472010f25266e",
+              "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+              "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+              "source": "Ars Technica",
+              "published_at": "2026-12-04T21:12:07Z",
+              "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-500x500-1796413244.jpg",
+              "section_hint": "scitech"
+            },
+            {
+              "id": "215836d68b712716",
+              "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+              "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+              "source": "The Verge",
+              "published_at": "2026-12-04T18:45:03Z",
+              "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+              "image_url": null,
+              "section_hint": "scitech"
+            },
+            {
+              "id": "6603fb0782e1d654",
+              "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+              "title": "Jensen Huang’s testimony does not compute",
+              "source": "The Verge",
+              "published_at": "2026-12-04T15:03:43Z",
+              "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]",
+              "image_url": null,
+              "section_hint": "scitech"
+            },
+            {
+              "id": "e707c8e6de40d47c",
+              "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
+              "title": "Jensen Huang said he wasn't sure if he still has security clearance, but it ended when he resigned from Nvidia",
+              "source": "CBS News",
+              "published_at": "2026-12-04T23:18:53Z",
+              "summary": "Although Jensen Huang was reinstated as Nvidia CEO on Nov. 23, as of Friday — 11 days later — his security clearance had not been restored, according to three sources.",
+              "image_url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/5476734f-017c-4565-a930-5f7b679430cd/thumbnail/1200x630g2/4f39935d8dd7d0b1bc4d461f5a9d7cca/gettyimages-2308080376.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "03e5abdf41c490ad",
+              "url": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
+              "title": "Jensen Huang lost security clearance, ‘unlikely’ to get it back, Trump official says",
+              "source": "NBC News",
+              "published_at": "2026-12-04T23:12:44Z",
+              "summary": "Energy Secretary Chris Wright said “no one’s made a request” to reinstate the NVIDIA CEO’s clearance, which gave him access to national security projects.",
+              "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-Jensen-Huang-ew-343p-6394ef.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "08809e1e302bd269",
+              "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+              "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+              "source": "The Guardian",
+              "published_at": "2026-12-04T22:58:00Z",
+              "summary": "AI chipmaker’s shares fall 2% in extended trading following 8% decline during market hours",
+              "image_url": "https://i.guim.co.uk/img/media/ced1126bd99ccc743ee24406fa476721767fa645/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=80e55ef9c23e4467413159dce89b4516",
+              "section_hint": "business"
+            },
+            {
+              "id": "4e61f0147b23a2a0",
+              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+              "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+              "source": "BBC News",
+              "published_at": "2026-12-04T21:14:42Z",
+              "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "US economy shed 6,000 jobs in November, confounding forecasts of 90,000 gains",
+          "what_happened": "The US labor market lost 6,000 jobs in November, the first monthly decline since July, versus economist forecasts of roughly 90,000 new jobs. The unemployment rate nonetheless ticked down to 4.0%. The Labor Department also revised September and October payrolls down by a combined 78,000 jobs, with September now showing just 3,000 new jobs instead of 60,000.",
+          "potential_implications": "A negative jobs print combined with large downward revisions to the prior two months is the kind of data that tends to arrive in clusters — once the Labor Department starts marking down its own estimates, it's worth asking whether the labor market has been softer for longer than the headline numbers suggested. The falling unemployment rate alongside falling payrolls is the less dramatic part of the story: it usually means people are leaving the labor force rather than finding work, which is not obviously good news. This lands right before a Fed rate decision, so the practical question is whether policymakers read this as confirmation that the economy needs easier money or as noise from a single volatile month (November job counts get revised more than most). The one market we have here — on whether U-3 unemployment exceeds 4.5% in December 2029 — sits at 49%, down 4 points day-over-day, but that's a three-year-out contract and a single week of weak data shouldn't move a forecast that far out much; if anything, the modest swing suggests traders are treating this report as near-term noise rather than a trend, which seems like the right amount of skepticism to also bring to this one print.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+              "text": "frames the surprise job losses as landing at an awkward moment, complicating the Fed's upcoming rate decision just as it needed clean data."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will the seasonally adjusted U.S. unemployment rate (U-3) for December 2029 be above 4.5%?",
+              "probability": 0.49,
+              "delta_pp": -4.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxu3eoy"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "a96dc7cd6ecaeb80",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+              "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+              "source": "BBC News",
+              "published_at": "2026-12-04T14:59:42Z",
+              "summary": "Economists had expected the economy to add 90,000 in the month.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "bb7c772011af90a2",
+              "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+              "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-04T13:41:07Z",
+              "summary": "<p>Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs</p><p>The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the <a href=\"https://www.theguardian.com/business/usemployment\">unemployment rate</a> ticked down slightly to 4.0%, according to new data published on Friday.</p><p>The labor department also revised down employment figures from the past two months by a combined 78,000 fewer jobs than was previously reported. September employment came down to 3,000 new jobs from 60,000, and October saw 144,000 new jobs, down from 165,000.</p> <a href=\"https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/b0ef3d6df94771b225d78edf742dee0f9dbf5fdd/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=1c934ee1f85f57af9bc48c16bb7a90ca",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "AI encryption jitters send bitcoin to a two-year low, prompt NSA and UK warnings",
+          "what_happened": "OpenAI, Anthropic, Google and other major tech firms issued a joint call for organisations to urgently upgrade their encryption systems, following an NSA alert that recent AI breakthroughs could threaten current cryptographic standards. The UK's AI minister told Britons to consider opening a second bank account in case of a cyber shutdown, while Andy Burnham separately described AI as nearing a dangerous tipping point after a cyber-attack on the Department for Work and Pensions. Bitcoin fell to its lowest level in two years, trading around $47,458 and down nearly 46% for 2026, more than 62% below its October 2025 peak near $126,198.",
+          "potential_implications": "The honest answer is nobody outside a handful of labs and the NSA knows how close AI actually is to breaking real-world encryption, which is exactly the kind of asymmetric-information situation that produces overreaction in both directions — markets panic now, officials hedge publicly, and the underlying capability claim stays unverifiable to everyone else. Bitcoin is the obvious canary because its entire security model rests on cryptography remaining hard, so a 46% drawdown looks less like a verdict on AI capabilities and more like crypto repricing tail risk it can't audit itself. The more boring but higher-probability story is the one Ars Technica is telling: this is really about 'harvest now, decrypt later' — adversaries stockpiling encrypted data today to crack once quantum or AI-assisted methods mature, which is a multi-year migration problem, not a Tuesday-afternoon emergency. The UK government's suggestion to open a second bank account is a tell that officials themselves aren't confident in near-term system resilience, which should worry you more than the AI claim itself — institutional hedging is rarely bullish for institutional trust. Watch whether any concrete algorithm gets broken in the next few months versus this staying a pattern of warnings; if it's the latter, expect the bitcoin selloff to partially reverse once the fear proves non-specific.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+              "text": "frames the bitcoin crash as a direct market verdict on fears that AI could undermine the cryptography bitcoin depends on, rather than ordinary crypto volatility."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2055/live/192f3600-efcb-11f1-99b6-a35a62fa4264.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "832660188153288c",
+              "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+              "title": "Bitcoin hits two-year low over AI encryption fears",
+              "source": "BBC News",
+              "published_at": "2026-12-04T10:09:32Z",
+              "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2055/live/192f3600-efcb-11f1-99b6-a35a62fa4264.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "af55a975da928b2d",
+              "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+              "title": "Tech companies issue urgent call for advanced security over AI threat",
+              "source": "BBC News",
+              "published_at": "2026-12-03T14:55:41Z",
+              "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "f066484bea29b4e0",
+              "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
+              "title": "Has AI cracked encryption? - The Latest",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-03T18:33:23Z",
+              "summary": "<p>Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could pose to encryption. So is our data safe and will it stay that way? Michael Safi asks global technology reporter Aisha Down</p> <a href=\"https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/feb55202ad76bc2a8266dfe3008a8212d042508d/1925_0_4375_3500/master/4375.jpg?width=140&quality=85&auto=format&fit=max&s=f2ae1af45447a1d51c215a7cb30ae1fb",
+              "section_hint": "business"
+            },
+            {
+              "id": "6d210ac5b1858d73",
+              "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+              "title": "The NSA's six steps to prepare for post-quantum cryptography",
+              "source": "Ars Technica",
+              "published_at": "2026-12-03T22:46:16Z",
+              "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-500x500.jpg",
+              "section_hint": "scitech"
+            },
+            {
+              "id": "e36c7e1ac800b4b6",
+              "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+              "title": "Is the UK government prepared for an AI attack? – podcast",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-03T15:39:50Z",
+              "summary": "<p>Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are needed urgently to protect our data. Is the UK government behind the curve on AI threats, and what can it do?</p><p>You can read about senior Labour MP’s concerns about AI safety <a href=\"https://www.theguardian.com/technology/2026/oct/17/artificial-intelligence-ai-labour-government-safety-uk-extremism\">here</a></p><p>Tell us what you think of Guardian podcasts with our survey <a href=\"https://surveys.theguardian.com/jfe/form/SV_3CWps5QO47t6qz4\">here</a></p><p>Send questions for Pippa and Kiran to <a href=\"mailto:politicsweeklyuk@theguardian.com\">politicsweeklyuk@theguardian.com</a></p><p>Watch episodes of Politics Weekly on our YouT",
+              "image_url": "https://i.guim.co.uk/img/media/302a68f27eaf0c9cfc7f66a0b341325ea65f90d2/877_0_6400_5120/master/6400.jpg?width=140&quality=85&auto=format&fit=max&s=418219f268e9fc7ad0c6f9ddfad0b862",
+              "section_hint": "business"
+            },
+            {
+              "id": "38241f8adddb75a6",
+              "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+              "title": "Open second bank account in case of cyber shutdown, Britons told",
+              "source": "BBC News",
+              "published_at": "2026-12-02T14:48:03Z",
+              "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16ea/live/5b796e10-eefc-11f1-a094-5fdc692f3e33.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "931b83bb2dd4d245",
+              "url": "https://finance.biggo.com/news/2a54f09b-5347-4dc0-ab5d-f0d4718c95b3",
+              "title": "Bitcoin Slides Toward $45,000 as 2026 Losses Near 50%",
+              "source": "BigGo Finance",
+              "published_at": "2026-12-04T23:25:00Z",
+              "summary": "Bitcoin traded at $47,458 on December 4, down about 45.8% this year and more than 62% from its October 2025 record near $126,198. A drop below $45,000…",
+              "image_url": "https://img.biggo.com/mBfYibhEN0nKA8aM-jjv-esJlJmSwYT3HTxJe-CJ6lw/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzJhNTRmMDliLTUzNDctNGRjMC1hYjVkLWYwZDQ3MThjOTViM18xNzk2NDI2OTU2X2RlZmF1bHQuanBn.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "UK's planned datacentre boom could gobble up half the country's current electricity use",
+          "what_happened": "A joint investigation by the Guardian and SourceMaterial analyzed documents covering roughly 2,900 active and planned UK datacentres and found the pipeline is the largest in Europe. If every announced project gets built, the sector would consume about 153TWh of electricity annually, which the investigation says is more than half of what the entire UK used in 2025. The 140 facilities driving most of this growth are concentrated in a handful of regions, raising questions about local grid capacity.",
+          "potential_implications": "The headline number is a ceiling, not a forecast — announced datacentre capacity has a long history of exceeding what actually gets built, delayed, or scaled back once planning permission, grid connection queues, and cooling-water constraints bite. Still, even a fraction of 153TWh materializing would be a meaningful new claim on a grid that's already straining to electrify heating and transport while phasing out gas generation, which is the actual mechanism by which this could collide with net zero timelines. Worth watching: whether the government treats this as a reason to accelerate grid investment and nuclear/renewables buildout (bullish for UK energy infrastructure plays) or leans on planning bottlenecks to slow datacentre approvals (bearish for UK as an AI-infrastructure location relative to places like Ireland, the Nordics, or the US, which are competing hard for the same hyperscaler capital). The AI boom's electricity demand has been easy to wave off as speculative for the last two years; this is the kind of documented, project-by-project pipeline that makes it harder to dismiss, though the gap between 'planned' and 'operational' remains the thing to track.",
+          "takes": [],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "799788783cf06bc0",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+              "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-04T07:00:38Z",
+              "summary": "<p>The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds</p><p>Plans to build 140 datacentres in the UK could leave the sector using more than half the electricity used by the whole country in 2025, an investigation has found.</p><p>The UK’s datacentre pipeline is the biggest in Europe, the Guardian and <a href=\"https://www.source-material.org/uk-data-centres-electricity-usage-emissions\">SourceMaterial</a> found in a collaborative analysis by European media outlets of documents relating to 2,900 active and planned facilities. New datacentres are projected to use 153 terawatt hours (TWh) of electricity every year if developers realise all announced plans.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/d84a6bf908db0c0abc5013ac73fb7b4a7918c7c2/385_0_4819_3854/master/4819.jpg?width=140&quality=85&auto=format&fit=max&s=522302f51ca9e5069f1720088ad69ce0",
+              "section_hint": "business"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scitech",
+      "title": "Science & Technology",
+      "stories": [
+        {
+          "section": "scitech",
+          "headline": "An AI investor and a senator both reach for the word 'emergency'",
+          "what_happened": "Jaan Tallinn, an early investor in Anthropic and DeepMind, told the BBC that without government intervention he expects AI to cause human extinction within a few years. Separately, Senator Bernie Sanders took to the US Senate floor to declare AI a \"national emergency,\" arguing it's better to be safe than sorry. Neither statement coincided with a specific new AI release or incident; both were general calls for policymakers to act faster than they currently are.",
+          "potential_implications": "Prediction markets haven't moved much on the back of this kind of rhetoric: odds that the US government takes control of an AI company or project before 2030 sit at 48%, up just 1 point this week, and odds that someone claims AGI before 2031 are at 79%, up 3 points. That's the real signal here — alarm from credentialed insiders and senators is now routine enough that it barely budges the numbers that matter for policy or deployment timelines. The gap between \"an Anthropic investor says extinction risk is near\" and \"the government takes control of 48% of the time by 2030\" is worth sitting with: it suggests markets price elite warnings as costless talk unless attached to legislation, an incident, or a capability jump. The risk for readers is calibrating to the loudest voice rather than the base rate — tech financiers and politicians have structural incentives (fundraising, visibility, primary positioning) to sound alarmed regardless of their actual probability estimates. None of this means the risk is zero; it means the Overton window shifting toward \"emergency\" language hasn't yet translated into market-moving expectations of government action.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+              "text": "frames Tallinn's warning as a credible insider breaking ranks, noting his track record funding the labs he now says need restraining, and treats the extinction timeline as a serious forecast rather than rhetoric."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will the US government take control of any AI company or project before 2030?",
+              "probability": 0.48,
+              "delta_pp": 1.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxustakeover"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Jan 1, 2031?",
+              "probability": 0.79,
+              "delta_pp": 3.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxagico"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "bf7e44cba3785cad",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+              "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+              "source": "BBC News",
+              "published_at": "2026-12-05T10:59:40Z",
+              "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "64ad98fce7661929",
+              "url": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
+              "title": "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-02T21:12:38Z",
+              "summary": "<p>Independent senator from Vermont declares AI to be a 'national emergency' on the US Senate floor on Wednesday amid mounting fears over the potential effect of the technology’s rapid development</p> <a href=\"https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/23fbda119465df1cf0bc4fe606cba4f62caf7dd7/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=286cdd5a3bb19275c245adb74c2d3fb1",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "China drafts rules to stop people falling in love with robots",
+          "what_happened": "China has proposed new ethical standards for humanoid robots designed to prevent users from becoming emotionally dependent on them. The draft rules include an 'emotions kill switch' that can disable a robot's companion or emotional mode, and aim to curb what regulators call excessive emotional companionship. The proposal comes as Beijing pours significant state resources into robotics, which it views as both an economic growth engine and a partial fix for its aging, shrinking workforce.",
+          "potential_implications": "The tension here is almost poetic: the same government building robots to replace human caregivers and companions is now writing rules to stop people from actually bonding with them. That's not necessarily contradictory — you can want robots doing elder care without wanting grandma proposing marriage to one — but it suggests Beijing has looked at early deployment data (or at least anticipated the trajectory from apps like Replika) and decided emotional attachment to machines is a feature that needs a governor, not just an emergent property to shrug at. Worth noting this is a 'proposed standard,' not law yet, so the gap between draft and enforceable regulation could be wide; China has a mixed record on following through on tech ethics guidelines versus actually building teeth into them (see: earlier AI content-labeling rules). If this does stick, it's a notable case of a state getting ahead of a social problem (lonely people attaching to robots) before it becomes widespread, rather than reacting to a scandal after the fact — which is unusual and maybe says something about how seriously demographic planners take the loneliness-robot feedback loop. The more interesting long-run question is whether 'emotional mode' kill switches become a global regulatory template, the way GDPR became one for privacy, or whether this stays a China-specific response to a China-specific demographic anxiety.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+              "text": "emphasizes the explicit goal of stopping people from falling in love with robots, treating the rules as a direct regulatory response to anticipated human-robot romantic attachment rather than just a vague ethics gesture."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "f987f5fb7b3d9e73",
+              "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+              "title": "China proposes ‘emotions kill switch’ for robot companions",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-03T15:37:09Z",
+              "summary": "<p>Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent</p><p>China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion.</p><p>The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling workforce and take care of ageing citizens.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481",
+              "section_hint": "politics"
+            },
+            {
+              "id": "3e132c1ef0fc0360",
+              "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+              "title": "China seeks to regulate relationships between humans and robots",
+              "source": "BBC News",
+              "published_at": "2026-12-03T18:53:03Z",
+              "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "TSMC breaks ground on its fifth Arizona fab, with Trump and chip CEOs in tow",
+          "what_happened": "TSMC held a groundbreaking ceremony Friday in Phoenix for its fifth chipmaking plant in Arizona, according to CNBC and the Associated Press as reported by The Verge. President Trump attended alongside tech executives including former Apple CEO Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan, and Qualcomm's Cristiano Amon. The event marks a further expansion of TSMC's US manufacturing footprint beyond its existing Arizona facilities.",
+          "potential_implications": "The headline point here isn't the ceremony itself — it's that TSMC keeps doubling down on US capacity even as the underlying geopolitical rationale for doing so hasn't obviously worsened. Prediction markets put the odds of a State Department Level 4 warning for Taiwan at just 19% through 2028 (up a modest 2 points this week), and the odds that China develops a working EUV lithography machine by 2029 sit at 58%, unchanged. Neither number screams imminent crisis. So read this less as a hedge against a specific near-term shock and more as a slow, expensive insurance policy — the kind of thing boards approve not because disaster seems likely this year, but because the tail risk, however small, is existential for anyone downstream of advanced chips. The more interesting question is whether Arizona fabs can actually match Taiwan's yields and cost structure at scale; reshoring the real estate is the easy part. If China's EUV progress stalls (that 58% has sat flat, which is itself informative — no recent breakthroughs moved the needle), the urgency behind projects like this one could cool in a few years. If it doesn't stall, expect a sixth plant.",
+          "takes": [
+            {
+              "source": "The Verge",
+              "source_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+              "text": "frames the ceremony as a staged show of political and industry unity, noting the lineup of CEOs who showed up to flank Trump at the podium — a tell that reshoring chip manufacturing is now as much about optics and lobbying goodwill as it is about actual fab economics."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will the U.S. State Department issue a Level 4 warning for Taiwan before Jan 1, 2028?",
+              "probability": 0.19,
+              "delta_pp": 2.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxtaiwanlvl4"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Will China obtains or develops a functional extreme ultraviolet (EUV) lithography machine that is capable of patterning semiconductor wafers in a fabrication facility be confirmed before Jan 1, 2029?",
+              "probability": 0.58,
+              "delta_pp": 0.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxchinaeuv"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&amp;strip=all&amp;crop=0%2C11.170364418641%2C100%2C77.659271162718&amp;w=1200",
+            "attribution": "The Verge",
+            "attribution_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+          },
+          "articles": [
+            {
+              "id": "17eb56105b51698a",
+              "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+              "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+              "source": "The Verge",
+              "published_at": "2026-12-04T22:57:28Z",
+              "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
+              "image_url": null,
+              "section_hint": "scitech"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "California will make companies offer a human within 15 minutes, starting in 2027",
+          "what_happened": "California has enacted a law requiring large companies to connect customers with a live human representative within 15 minutes of a request, or else schedule a callback at a specific time. The rule is aimed at the proliferation of customer-service chatbots that trap users in unhelpful loops. It takes effect in 2027, giving companies about a year to build compliant escalation paths.",
+          "potential_implications": "This is the kind of consumer-protection law that tends to start in California and then either spread nationally (as data-privacy rules did after CCPA) or stay a California-specific cost of doing business, depending on how painful compliance turns out to be. The 15-minute human-escalation requirement effectively puts a price floor under chatbot deflection: companies that currently use AI support to cut headcount will need enough staffed capacity to meet worst-case demand spikes, which partially offsets the savings. Watch for two second-order effects — companies defining 'large' narrowly to dodge the threshold, and a wave of chatbot redesigns that try harder to resolve issues *before* the 15-minute clock starts, since an unresolved chat presumably counts as a request for escalation. The honest uncertainty here is enforcement: a law with a 15-minute SLA is only as good as the penalties and monitoring behind it, and plenty of consumer-protection statutes exist mostly on paper.",
+          "takes": [],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "c04877f669cfdb49",
+              "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+              "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+              "source": "Ars Technica",
+              "published_at": "2026-12-04T22:52:03Z",
+              "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-500x500.jpg",
+              "section_hint": "scitech"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "custom",
+      "title": "On the Radar: Wearables & Behavioral Health",
+      "stories": [
+        {
+          "section": "custom",
+          "headline": "Haleos Labs and HRV Global ink an exclusive manufacturing deal — with nobody paying anybody yet",
+          "what_happened": "Haleos Labs and HRV Global Life Sciences announced an exclusive manufacturing agreement covering R&D, subcontracted manufacturing, and regulatory filings. The companies confirmed no money or other consideration changed hands at signing. Under the IP split, HRV keeps ownership of the Drug Master Files and any \"Foreground IP\" generated, while Haleos retains the Manufacturing IP.",
+          "potential_implications": "This is the kind of announcement that's easy to overread. An \"exclusive manufacturing pact\" sounds like a done deal, but the explicit note that no consideration was exchanged tells you this is a framework agreement, not a purchase order — the companies have agreed on who owns what *if* things go well, not that things have started going well. That's normal in pharma/life-sciences contracting, where legal structure often precedes commercial activity by months or years, but it means investors should treat this as an option on future revenue rather than revenue itself. The IP carve-up is also informative: HRV keeping the DMFs and Foreground IP while Haleos keeps only Manufacturing IP is the classic sponsor-versus-CMO (contract manufacturer) split, which tells you HRV is the one driving the regulatory and commercial strategy here, with Haleos playing a more commoditized production role. The base rate for these early-stage manufacturing pacts converting into material revenue within a year or two is modest — plenty get renegotiated, delayed, or quietly shelved once actual production costs and regulatory timelines get worked out. Worth revisiting once either party discloses volumes, pricing, or a first shipment.",
+          "takes": [],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "94e41a18c9f0275e",
+              "url": "https://scanx.trade/stock-market-news/companies/haleos-labs-enters-exclusive-manufacturing-pact-hrv-global/57749665",
+              "title": "Haleos Labs signs exclusive manufacturing pact with HRV Global",
+              "source": "scanx.trade",
+              "published_at": "2026-12-02T09:34:42Z",
+              "summary": "Haleos Labs signs exclusive manufacturing agreement with HRV Global Life Sciences. Deal covers R&D, subcontracted manufacturing, and regulatory filings. No consideration received by either party at the time of signing. HRV retains ownership of DMFs and Foreground IP; Haleos keeps Manufacturing IP.",
+              "image_url": "https://news-images.dhan.co/haleos-labs-enters-exclusive-manufacturing-pact-hrv-global.jpg",
+              "section_hint": "custom"
+            }
+          ]
+        },
+        {
+          "section": "custom",
+          "headline": "A cardiologist's reality check on your HRV number",
+          "what_happened": "The Indian Express ran an explainer on heart rate variability (HRV), the metric now surfaced by most consumer wearables as a proxy for recovery and stress. A cardiologist interviewed for the piece walks through what high and low HRV readings actually indicate physiologically, how smartwatches estimate the number, and under what circumstances a low reading should prompt a visit to a doctor rather than a rest day.",
+          "potential_implications": "HRV has become a minor status symbol among the optimize-everything crowd — plenty of founders and investors now check their Oura or Whoop score before their email. The useful update here is mostly a sobering one: HRV is noisy, varies a lot between individuals, and is influenced by sleep, alcohol, hydration, and even how the sensor sits on your wrist that morning, so a single bad reading tells you much less than the app's color-coded alarm implies. The real signal is in the trend over weeks, not the daily number, and persistent, unexplained drops are the thing worth escalating to an actual clinician rather than a training-load algorithm. None of this is new science, but it's a useful corrective for anyone who's started making sleep or workout decisions based on a single morning's dot on a graph — the base rate that today's low reading means something is probably lower than the gentle panic the app induces.",
+          "takes": [],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "bbb39aaa141843a3",
+              "url": "https://indianexpress.com/article/lifestyle/health/what-is-heart-rate-variability-hrv-and-why-do-people-track-it-10979320/",
+              "title": "‘What is heart rate variability (HRV), and why do people track it?’",
+              "source": "The Indian Express",
+              "published_at": "2026-12-01T13:30:44Z",
+              "summary": "What is heart rate variability (HRV), and what does it say about your health? A cardiologist explains high and low HRV, smartwatch readings and when to worry.",
+              "image_url": "https://images.indianexpress.com/2026/11/Smartwatch-Heart-Health-Tracking.png",
+              "section_hint": "custom"
+            }
+          ]
+        },
+        {
+          "section": "custom",
+          "headline": "IIT Jodhpur builds a paper-and-rice-powder sensor to monitor breathing",
+          "what_happened": "Researchers at IIT Jodhpur have developed a low-cost, biodegradable sensor made from rice powder and paper that can track breathing patterns in real time. The device detects moisture changes in exhaled breath and wirelessly transmits the data to a connected device. The institute has filed a patent for the technology.",
+          "potential_implications": "This is early-stage academic research, not a product on shelves, so the realistic timeline to clinical or consumer use is likely years, if it happens at all — most patented lab sensors never make it past a few journal papers and conference demos. That said, the appeal is in the materials: rice powder and paper are cheap, compostable, and don't require the rare-earth or silicon supply chains that typical biosensors depend on, which matters for places where disposable medical electronics are either too expensive or too environmentally costly to deploy at scale. If the sensitivity and reliability hold up outside lab conditions, the more interesting market isn't fancy wearables in rich countries but basic respiratory monitoring in low-resource clinics, where \"good enough and disposable\" beats \"precise and expensive.\" The honest uncertainty here is whether moisture-based sensing is robust enough for noisy real-world breathing — things like talking, coughing, or ambient humidity could easily confound a paper sensor in ways a silicon one wouldn't.",
+          "takes": [
+            {
+              "source": "Times of India",
+              "source_url": "https://timesofindia.indiatimes.com/city/jaipur/iit-jodhpur-develops-eco-friendly-breath-monitoring-sensor-using-rice-powder-and-paper/articleshow/136304521.cms",
+              "text": "frames the sensor primarily as an environmental win, emphasizing its biodegradability and low cost as the headline achievement alongside its medical monitoring function."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://static.toiimg.com/thumb/msid-136304517,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "attribution": "Times of India",
+            "attribution_url": "https://timesofindia.indiatimes.com/city/jaipur/iit-jodhpur-develops-eco-friendly-breath-monitoring-sensor-using-rice-powder-and-paper/articleshow/136304521.cms"
+          },
+          "articles": [
+            {
+              "id": "f53ab5e3e6529967",
+              "url": "https://timesofindia.indiatimes.com/city/jaipur/iit-jodhpur-develops-eco-friendly-breath-monitoring-sensor-using-rice-powder-and-paper/articleshow/136304521.cms",
+              "title": "IIT Jodhpur develops eco-friendly breath monitoring sensor using rice powder and paper",
+              "source": "Times of India",
+              "published_at": "2026-11-30T19:54:00Z",
+              "summary": "IIT Jodhpur develops eco-friendly rice powder and paper breath sensor for real-time monitoring, detecting moisture changes and wirelessly transmitting data; patented.",
+              "image_url": "https://static.toiimg.com/thumb/msid-136304517,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+              "section_hint": "custom"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "markets_moved": [
+    {
+      "platform": "kalshi",
+      "question": "Will the federal minimum wage be raised before 2030?",
+      "probability": 0.9,
+      "delta_pp": 59.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxminwage"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will a polynomial-time classical factoring algorithm be found before 2030?",
+      "probability": 0.55,
+      "delta_pp": 44.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxfactorp"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Best LLM at the end of the decade?",
+      "probability": 0.46,
+      "delta_pp": 41.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxbestllm"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will a polynomial-time classical factoring algorithm be found before 2028?",
+      "probability": 0.23,
+      "delta_pp": -31.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxfactorp"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will P vs NP be resolved before 2028?",
+      "probability": 0.42,
+      "delta_pp": -26.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxpnp"
+    }
+  ],
+  "human_story": {
+    "headline": "A Grandfather in the Desert",
+    "text": "When a toddler went missing overnight in the Arizona desert, Jay Stewart joined the search without a second thought, pushing through cold, dark terrain alongside strangers. He was the one who found her, cold and alone, and the moment became one he says he'll never forget. Asked why he kept looking long after most would have given up, he simply said, \"She may not be our child, but she could be.\" The sheriff's office later honored him as an outstanding citizen, though for Stewart the real reward was just finding her safe.",
+    "source": "Good News Network",
+    "source_url": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
+    "image": {
+      "kind": "og",
+      "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Pinal-County-Sheriffs-Office.jpg",
+      "attribution": "Good News Network",
+      "attribution_url": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/"
+    }
+  },
+  "photo": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/A_member_of_the_ATS_%28Auxiliary_Territorial_Service%29_serving_with_a_3.7-inch_anti-aircraft_gun_battery%2C_December_1942._TR452.jpg/960px-A_member_of_the_ATS_%28Auxiliary_Territorial_Service%29_serving_with_a_3.7-inch_anti-aircraft_gun_battery%2C_December_1942._TR452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "A member of the ATS (Auxiliary Territorial Service) serving with a 3.7-inch anti-aircraft gun battery, December 1942. TR452.jpg",
+    "description": "A member of the Auxiliary Territorial Service serving with a 3.7-inch anti-aircraft gun battery, December 1942",
+    "attribution": "Malindine E G (Lt), Tanner (Lt), War Office official photographer (Public domain)",
+    "link": "https://commons.wikimedia.org/wiki/File:A_member_of_the_ATS_(Auxiliary_Territorial_Service)_serving_with_a_3.7-inch_anti-aircraft_gun_battery,_December_1942._TR452.jpg"
+  }
+}
