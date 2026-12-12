@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "week": "2026-W50",
+      "period_start": "2026-12-05",
+      "period_end": "2026-12-12"
+    },
+    {
       "week": "2026-W49",
       "period_start": "2026-11-28",
       "period_end": "2026-12-05"

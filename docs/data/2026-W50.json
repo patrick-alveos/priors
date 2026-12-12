@@ -1,0 +1,813 @@
+{
+  "week": "2026-W50",
+  "period_start": "2026-12-05",
+  "period_end": "2026-12-12",
+  "digest_name": "Priors",
+  "tagline": "Update your priors, weekly.",
+  "accent_color": "#3E5C48",
+  "sections": [
+    {
+      "key": "politics",
+      "title": "Politics & Geopolitics",
+      "stories": [
+        {
+          "section": "politics",
+          "headline": "Eisenkot sworn in as Israel's PM; Gaza strikes continue within hours",
+          "what_happened": "The Knesset voted 58-50 to confirm Gadi Eisenkot, Israel's former military chief, as prime minister, ending Benjamin Netanyahu's nearly 20-year hold on power. On Eisenkot's first full day in office, Israeli strikes killed 10 Palestinians in Gaza, including a former national basketball player and a married couple. Doctors performed an emergency C-section to save the couple's baby after both parents died in the strike that hit their home.",
+          "potential_implications": "The headline change — a new PM who campaigned on 'changing the course' — hasn't yet translated into a change in Gaza. If strike tempo on day one is any signal (and one day is a small sample), the operational continuity between Netanyahu's government and Eisenkot's looks stronger than the rhetorical break. Prediction markets put the odds of a snap election before April 2027 at just 8%, down slightly on the day, which suggests traders expect this coalition to hold rather than collapse into immediate chaos — a modest vote for stability, not for policy reversal. The more interesting question for readers tracking the region isn't whether Eisenkot survives politically, but whether 'change bloc' rhetoric survives contact with the actual machinery of occupation and the settler movement, which no Israeli government in three years has meaningfully rolled back. Netanyahu's own trajectory — loudly out of office but not out of politics — adds a second layer of uncertainty: a comeback attempt, even an unsuccessful one, could pull Eisenkot rightward to shore up his coalition rather than left toward the change he's promised.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+              "text": "notes that Netanyahu's career-long mantra of 'we don't resign, we fight' is already shaping his opposition strategy, and warns that counting him out this early would be premature given his history of political survival."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will Israel announce a snap election before Apr 1, 2027?",
+              "probability": 0.08,
+              "delta_pp": -1.0,
+              "delta_label": "day-over-day",
+              "url": "https://kalshi.com/markets/kxisraelearlyelection"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "324c403773b102aa",
+              "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+              "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+              "source": "BBC News",
+              "published_at": "2026-12-12T12:44:39Z",
+              "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "fdb17a1032126aea",
+              "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+              "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+              "source": "BBC News",
+              "published_at": "2026-12-10T22:12:55Z",
+              "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8ac/live/c9313750-f4e5-11f1-a177-cdd300155b36.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "a613cf51e49d482a",
+              "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+              "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+              "source": "BBC News",
+              "published_at": "2026-12-11T13:18:53Z",
+              "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/193b/live/34c77f60-f559-11f1-a3b0-edb0cfb0b68a.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "e0290eed5f19314d",
+              "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+              "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-12T16:35:24Z",
+              "summary": "<p>Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack</p><p>Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight.</p><p>Staff performed an emergency surgery to save the baby, who has not yet been given a name, after 37-year-old Rawya Abu Musa succumbed to her injuries from the Israeli strike. Her husband, Tawfiq Abu Musa, was also killed in the attack.</p> <a href=\"https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/4ea42197112e783afa2f67d1606ed086568e92c7/391_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=b43f3ddcda007208bbe9ea714ad05875",
+              "section_hint": "politics"
+            },
+            {
+              "id": "d8a3a0920638b32c",
+              "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+              "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-12T11:50:21Z",
+              "summary": "<p>Former national basketball team player and married couple among those killed in series of strikes </p><p>Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources.</p><p>The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s former military chief, who has pledged to implement <a href=\"https://www.theguardian.com/world/2026/jul/16/trumps-board-of-peace-drops-full-gaza-recovery-plan-for-tiny-pilot-scheme\">Donald Trump’s plan for Gaza</a>.</p> <a href=\"https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=140&quality=85&auto=format&fit=max&s=db1788ccec1ef4ef632b16239e31b4ac",
+              "section_hint": "politics"
+            },
+            {
+              "id": "a4f83b47ef6fc2b1",
+              "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+              "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-12T06:00:30Z",
+              "summary": "<p>Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements</p><p>The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whether from <a href=\"https://www.theguardian.com/world/2026/may/02/israeli-militants-attack-west-bank-schools-settler-violence\">militias in the occupied West Bank</a> or through the siege and military strikes in Gaza.</p><p>The change of government offers little hope for political progress on ending Israel’s illegal occupation of Palestine, however, or even for a significant reversal of the ethnic cleansing and land theft of the past three years.</p> <a href=\"https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/82822400dee1acdfe46798131caf40a30cb6d22e/324_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=249171306801ef89f13d6ad765dc0c46",
+              "section_hint": "politics"
+            },
+            {
+              "id": "0dddbd081a3b6be7",
+              "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+              "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-11T06:44:48Z",
+              "summary": "<p>In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve</p><p>Good morning. The Netanyahu era is over – for now, at least.</p><p>Last night, after weeks of negotiations, members of the Knesset voted in a new Israeli government. The “change bloc”, led by newly elected prime minister, Gadi Eisenkot, has taken charge. Benjamin Netanyahu, who across three terms has spent almost 20 years in power – making him the longest-serving leader in Israel’s history – has been forced into opposition.</p><p><em><strong>Ukraine </strong></em>| Vladimir Putin has vowed to <a href=\"https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference\">press ahead with the war</a> in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad.</p><p><em><strong>UK news </strong></em>| The cost of Palantir’s controversial <a hre",
+              "image_url": "https://i.guim.co.uk/img/media/2775384e6a917188f53eba61c8557e2600d26e6a/278_0_2781_2225/master/2781.jpg?width=140&quality=85&auto=format&fit=max&s=812847d2c9ce1f88f51a3db6a8cc8288",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Explosion at Serbian TNT plant kills at least 11, injures over 1,700",
+          "what_happened": "A massive explosion tore through the Prva Iskra defense factory in Barič, near Belgrade, at around 3am local time on December 12th. The plant produces TNT and other high-order explosives; the blast triggered several smaller secondary explosions and was heard for kilometers, lighting up the night sky. At least 11 people are dead and more than 1,700 injured, with homes in the surrounding industrial town of roughly 6,600 people damaged by the force of the blasts. Serbian officials say they are investigating all possible causes, including sabotage.",
+          "potential_implications": "The injury-to-death ratio here is striking — over 150 injured for every fatality — which tells you this was mostly a blast-wave and shrapnel event hitting a residential area at night rather than a fire that trapped people, and it points to a factory sited uncomfortably close to homes. No prediction markets exist for this yet, so the read has to be qualitative: industrial accidents at aging explosives plants are common enough (improper storage, equipment failure, static discharge) that 'sabotage' claims should be treated as a hypothesis under investigation, not a conclusion, especially given Serbia's complicated regional politics and its defense industry's export ties to conflict zones. If investigators do find deliberate cause, expect ripple effects on Serbia's arms-export relationships and domestic security posture; if it's mechanical failure, expect a slower-burn story about regulatory gaps in former Yugoslav defense infrastructure, several of which operate decades-old Cold War-era plants. Either way, watch for how quickly Serbian authorities commit to an independent cause-of-blast finding versus letting the investigation drag, since that timeline itself is informative about how politically sensitive the answer might be.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+              "text": "centers the human toll, with survivors describing being jolted awake by screams and shockwaves tearing through their homes in the middle of the night."
+            },
+            {
+              "source": "The Kyiv Independent",
+              "source_url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/",
+              "text": "frames the story through the lens of Serbia's defense manufacturing base, noting the plant's role producing high-order explosives without yet asserting a cause."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "896a178419f20f3c",
+              "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+              "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+              "source": "BBC News",
+              "published_at": "2026-12-12T11:33:13Z",
+              "summary": "A number of people are dead and hundreds injured, local officials say.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "b3368552e6ac8c46",
+              "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+              "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+              "source": "BBC News",
+              "published_at": "2026-12-12T16:46:40Z",
+              "summary": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "04f61fcd5cc8ff60",
+              "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+              "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-12T17:15:15Z",
+              "summary": "<p>Authorities say they are investigating all possible causes, including ‘sabotage’</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area\">Full report from Serbia</a></p></li><li><p><a href=\"https://www.theguardian.com/world/gallery/2026/dec/12/scenes-of-devastation-after-huge-blast-at-serbian-explosives-factory-in-pictures\">In pictures: scenes of devastation after the blasts</a></p></li><li><p><a href=\"https://www.theguardian.com/world/video/2026/dec/12/we-lost-everything-survivors-recount-serbia-explosives-plant-blast-video\">‘We lost everything’: survivors recount explosions</a></p></li></ul><p>This drone footage shows the aftermath of the explosion in Barič this morning:</p><p>Serbia’s health ministry <a href=\"https://www.zdravlje.gov.rs/vest/500323/u-beogradskim-zdravstvenim-ustanovama-zbrinuto-vise-od-1000-povredjenih-122-pacijenta-zadrzana-na-lecenju-i-opservaciji.php\">said</",
+              "image_url": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8",
+              "section_hint": "politics"
+            },
+            {
+              "id": "1109c73c5d27f66e",
+              "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+              "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-12T14:17:52Z",
+              "summary": "<p>More than 1,600 injured after explosion rips through homes in industrial area near Belgrade</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates\">Europe live – latest updates</a></p></li></ul><p>A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an industrial area near Belgrade.<strong> </strong></p><p>The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions.</p> <a href=\"https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/094f5bc9fcf490e9be907df8d0d584a68594c5c9/836_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=c85702d46220357eb900f79406a90d8d",
+              "section_hint": "politics"
+            },
+            {
+              "id": "c00144e8c677a16a",
+              "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/",
+              "title": "Massive blasts rock Serbia's Belgrade in defense factory explosion",
+              "source": "The Kyiv Independent",
+              "published_at": "2026-12-12T05:14:46Z",
+              "summary": "The site of the blasts is the Prva Iskra defense plant, a factory southwest of the capital that produces high-order explosives. The cause of the explosion is not yet clear.",
+              "image_url": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11-23_09_53_20261212-051036_20261212-051425.jpeg",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Trump brokers ceasefire calls with Putin and Zelensky, hours after a car bomb killed Ukrainian military chiefs in Kyiv",
+          "what_happened": "Trump held separate calls with Putin and Zelensky to discuss a Christmas and New Year ceasefire alongside a prisoner swap, and both sides signaled support for the idea. Around the same time, a car bomb in Kyiv killed four people in what appears to be a targeted attack on senior Ukrainian military officials. The two events were not publicly linked, but they landed in the same 24-hour news cycle.",
+          "potential_implications": "The headline risk here is obvious: you don't usually get a durable ceasefire while someone is still running targeted assassinations against the other side's military leadership. Either this was a rogue actor trying to sabotage the talks, or it's a signal that whoever ordered it doesn't think the ceasefire is going to stick anyway — both readings should lower your confidence in a near-term deal, not raise it. Prediction markets seem to agree with the pessimistic read: the odds of Ukraine holding a presidential election before 2027 fell to just 1% (down 4 points week-over-week), and before 2028 fell to 9% (down 7 points). That's notable because a real peace settlement would typically be followed by movement toward elections, not away from them — markets are pricing in continued instability even as the diplomatic headlines sound more optimistic. Worth remembering that 'both sides signal support' for a ceasefire has happened before in this war and gone nowhere; the gap between a phone call and an enforceable truce is still enormous, and attacks like this one are exactly the kind of thing that tends to widen it.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+              "text": "frames the Kyiv car bombing as a targeted strike on senior military figures, raising the question of who had the motive and capability to hit such high-value targets just as ceasefire diplomacy was gathering momentum."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will Ukraine hold a presidential election before Jan 1, 2027?",
+              "probability": 0.01,
+              "delta_pp": -4.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxelectukraine"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Will Ukraine hold a presidential election before Jan 1, 2028?",
+              "probability": 0.09,
+              "delta_pp": -7.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxelectukraine"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "50366b7f7c561a56",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+              "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+              "source": "BBC News",
+              "published_at": "2026-12-12T06:02:14Z",
+              "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "959640d6ed961b09",
+              "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+              "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+              "source": "BBC News",
+              "published_at": "2026-12-11T16:43:48Z",
+              "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Belgium's PM De Wever resigns after coalition can't agree on budget cuts",
+          "what_happened": "Belgian prime minister Bart De Wever resigned on Saturday after his five-party coalition failed to agree on a €13bn savings package. De Wever had set an end-of-year deadline for a deal but gave up early, handing his government's resignation to King Philippe at the royal palace in Brussels. The collapse comes after months of negotiations over how to close Belgium's budget gap.",
+          "potential_implications": "Belgium has a well-earned reputation for government formation marathons — the record is 541 days without a government back in 2010-11 — so a resignation this far from a deal is less an emergency and more a reversion to type. The immediate question is who manages the budget in the interim: Belgium still has EU deficit obligations to meet, and a caretaker government with no mandate to cut €13bn is a caretaker government that probably doesn't cut much of anything soon. Watch Belgian bond spreads over German bunds in the coming weeks as a cleaner signal than the political theater itself; markets have historically shrugged off these crises as long as a caretaker budget keeps rolling over, but a protracted vacuum during a period when several euro-area countries are already under fiscal scrutiny raises the stakes a bit more than usual. The more interesting tell will be whether King Philippe's consultations produce a quick reshuffle of the same coalition or a genuine reset with new parties, since the former suggests the disagreement was tactical and the latter suggests it was structural.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+              "text": "frames the resignation simply as the end point of months of failed budget talks, without speculating on what comes next."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "8d645032e189785d",
+              "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+              "title": "Belgium's prime minister resigns after failed budget negotiations",
+              "source": "BBC News",
+              "published_at": "2026-12-12T17:15:24Z",
+              "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "efb2c34d35acadf9",
+              "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+              "title": "Belgian government resigns after failure to agree cost-cutting budget",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-12T17:09:40Z",
+              "summary": "<p>Political crisis deepens as Bart De Wever’s five-party coalition fails to reach a €13bn savings deal</p><p>The Belgian prime minister, Bart De Wever, has pulled the plug on his governing coalition after failing to agree a cost-cutting budget after months of wrangling.</p><p>Despite earlier setting an end-of-year deadline for a deal, the Flemish conservative threw in the towel on Saturday and handed in his government’s resignation to King Philippe of Belgium in an audience at the royal palace in Brussels.</p> <a href=\"https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=140&quality=85&auto=format&fit=max&s=c7cee01a8dfc26e47cba9cfb52d5b562",
+              "section_hint": "politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "Business & Markets",
+      "stories": [
+        {
+          "section": "business",
+          "headline": "Jensen Huang didn't know if he had security clearance, and Congress is still fuming",
+          "what_happened": "Nvidia CEO Jensen Huang testified before US lawmakers for a second time this week in closed-door session, following an earlier hearing where he admitted the firm's AI chips had been smuggled into China and couldn't say whether he personally held security clearance. Nvidia's board responded by cutting Huang's base salary to $1 and suspending bonuses until 2028, while warning shareholders of potential fines tied to the ongoing investigations. Lawmakers say they remain unsatisfied with the answers given so far and have scheduled Commerce Secretary Howard Lutnick to testify on December 17.",
+          "potential_implications": "A prediction market tracking whether Huang becomes the world's second trillionaire ticked down a single point to 6% this week — not a dramatic move, but a reminder that bettors see this scandal as a real, if modest, drag on his personal trajectory rather than noise. The bigger question is institutional: Nvidia is the most important company in the AI supply chain, and its CEO just told Congress he wasn't sure about his own clearance status while his firm's chips were allegedly smuggled to a sanctioned destination. That's the kind of governance gap that tends to invite exactly what's happening now — multiple investigations, a second hearing, and talk of criminal liability for executives who 'set loose AI.' The pay cut to $1 is mostly symbolic (Huang's wealth is almost entirely in Nvidia equity), but symbolism matters to a board trying to signal accountability without actually removing its most valuable asset. Watch the Lutnick hearing on the 17th — if Commerce can't explain how export controls failed either, this moves from a Nvidia problem to a federal enforcement problem, which is a much bigger deal for the whole chip industry.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "text": "reports that lawmakers left the hearing angrier than they arrived, unconvinced by Huang's promise to overhaul Nvidia's chip sales process given it came only days after he admitted smuggling had occurred on his watch."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will Jensen Huang be the world's second trillionaire?",
+              "probability": 0.06,
+              "delta_pp": -1.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxnexttrillionaire"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "d37307f71a2ad6b0",
+              "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+              "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+              "source": "BBC News",
+              "published_at": "2026-12-11T21:49:15Z",
+              "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "53b1e2d87ee21bc4",
+              "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+              "source": "BBC News",
+              "published_at": "2026-12-11T11:15:53Z",
+              "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "29b07a9029c8bee2",
+              "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+              "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+              "source": "BBC News",
+              "published_at": "2026-12-10T10:10:25Z",
+              "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "7957ed35eb4222e7",
+              "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+              "title": "What Jensen Huang's $1 Nvidia salary actually means",
+              "source": "BBC News",
+              "published_at": "2026-12-10T07:44:17Z",
+              "summary": "In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed \"to reduce his annual base salary to $1\". After returning to lead the company he co-founded, Huang agreed to have his base pay cut from a previous salary of $1.5m, and receive no bonuses until 2028.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a28/live/ad027980-f469-11f1-8195-9b194497d3ab.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "18cde75d4da55a50",
+              "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+              "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-12T12:00:35Z",
+              "summary": "<p>Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive</p><p>Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of the case.</p><p>Lawmakers have promised more scrutiny of Nvidia and Huang’s affair in the coming weeks, including bringing in Howard Lutnick, US commerce secretary, to testify on 17 December in front of the Senate banking committee. The scandal continues to loom over Nvidia’s future while potentially carrying policy implications for how the US federal government regulates AI chips, an issue with immense geopolitical implications for the AI race with China.</p> <a href=\"https://www.thegu",
+              "image_url": "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=140&quality=85&auto=format&fit=max&s=43f9b8a2dfe890dc0af28f32e4945e89",
+              "section_hint": "business"
+            },
+            {
+              "id": "1627a07cddf2359e",
+              "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+              "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-11T12:00:06Z",
+              "summary": "<p>Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt</p><p>Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves.</p><p>The testimony of the Nvidia CEO, Jensen Huang, shocked the US. Huang had <a href=\"https://techcrunch.com/2026/09/15/we-dont-need-ai-regulation-leave-safety-to-us-nvidias-jensen-huang-says/\">proudly declared</a>: “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws.</p><p><em><strong>The good news is that we’ve dealt with challenges like this before</strong></em></p> <a href=\"https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/8848b7e1676560b67d0372925eb857b135137cb7/936_0_4629_3704/master/4629.jpg?width=140&quality=85&auto=format&fit=max&s=faaec3831dd5184ef56a8020b9207c66",
+              "section_hint": "business"
+            },
+            {
+              "id": "b6bd91f4ac7bf577",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/quote-of-the-day-by-jensen-huang-remember-either-you-are-running-for-food-or-you-are-running-from-the-career-lesson-behind-his-unusual-comparison/articleshow/136645555.cms",
+              "title": "Quote of the day by Jensen Huang: “Remember, either you are running for food; or you are running from…” - the career lesson behind his unusual comparison",
+              "source": "The Times of India",
+              "published_at": "2026-12-12T04:59:00Z",
+              "summary": "A career rarely follows the route someone imagines at the beginning.",
+              "image_url": "https://static.toiimg.com/thumb/msid-136646620,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "Fed hikes rates again and signals more to come in 2027, brushing off Trump's demand for cuts",
+          "what_happened": "The Federal Reserve raised its benchmark interest rate and indicated further increases are likely in 2027. The move came days after President Trump publicly pressured the Fed to cut rates, calling current levels \"very unfair\" and demanding a \"giant\" cut. Trump argued lower rates would ease the government's debt burden, while the Fed went the opposite direction.",
+          "potential_implications": "No prediction markets were supplied for this one, so this is a qualitative read, but the headline fact is itself a signal: a sitting Fed chose to hike into direct, public presidential pressure rather than cave to it. That's a costly thing to do if you're worried about your own independence, which suggests the committee judged inflation risk as the bigger threat right now — worth remembering next time someone tells you the Fed is just doing what the White House wants. The immediate mechanical effects are familiar: pricier mortgages, car loans, and corporate borrowing, plus (ironically, given Trump's complaint) higher near-term interest costs on the federal debt itself, since new issuance resets at the higher rate. The more interesting second-order question is political: if the Fed keeps hiking against the administration's wishes through 2027, expect louder and more direct attempts to reshape the Fed's leadership or structure once terms turn over, which is a slower-moving but higher-stakes story than any single rate decision. The base rate for central banks maintaining independence under this kind of pressure is historically decent in developed economies, but not perfect — and markets tend to punish the first credible sign that it's eroding with a spike in long-term yields, not a drop.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+              "text": "frames the decision mainly through its practical reach into household finances, tracing how the rate hike will ripple into mortgages and car loan costs even as the political fight over the Fed plays out in the background."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "dba091e26113d886",
+              "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+              "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+              "source": "BBC News",
+              "published_at": "2026-12-09T21:02:37Z",
+              "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "417e8ea5f8739dd6",
+              "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+              "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+              "source": "BBC News",
+              "published_at": "2026-12-09T21:05:59Z",
+              "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "6c82dcd614ef4a94",
+              "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+              "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+              "source": "BBC News",
+              "published_at": "2026-12-09T19:12:42Z",
+              "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "A very bad week for UK cybersecurity: airlines, a nuclear agency, and a wealth manager all breached",
+          "what_happened": "In the space of a few days, Ryanair and Jet2 disclosed a data breach affecting roughly 575,000 passengers combined, while Wizz Air, Premier Inn and Gumtree reported separate cyber-attacks. Hargreaves Lansdown confirmed attackers stole National Insurance numbers, account details, names and dates of birth, and customers say they're struggling to use the credit-monitoring service the firm pointed them to. Separately, the UK Atomic Energy Authority suspended parts of its operations and shut down some Microsoft services after discovering a breach, without yet disclosing cause or culprit. Underlying at least some of this, the NCSC warned businesses to patch a Microsoft software vulnerability that could let attackers remotely execute code.",
+          "potential_implications": "The headline number here isn't any single breach — it's the clustering. Half a dozen UK organizations across travel, hospitality, finance and critical infrastructure got hit within days of each other, and a known Microsoft vulnerability with remote-code-execution potential was circulating at the same time. That's consistent with either a common exploit being used opportunistically against whoever hadn't patched yet, or just an unusually bad coincidence (these things do cluster seasonally — attackers like holiday season precisely because IT staff are thin and customer data is flowing). Worth separating two different risk categories: consumer-data breaches (Ryanair, Jet2, Gumtree) are costly and embarrassing but mostly bounded — identity theft and reputational damage, insurable and litigable. The Atomic Energy Authority breach is a different animal; critical infrastructure getting hit at all, regardless of whether anything sensitive was actually touched, tends to draw regulatory and possibly state-level attention that consumer breaches don't. If you're running a mid-sized UK firm with Microsoft infrastructure, the practical takeaway is boring but real: patch now, because the NCSC doesn't issue these warnings casually, and the gap between 'vulnerability disclosed' and 'vulnerability exploited at scale' is shrinking, plausibly because AI tooling is lowering the cost of writing working exploits faster than defenders can roll out patches.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+              "text": "highlights the secondary failure here — that Hargreaves Lansdown's own remediation service, meant to reassure affected customers, is itself hard to access, compounding the original breach with a trust problem."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "d3d12ce9908fa365",
+              "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+              "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+              "source": "BBC News",
+              "published_at": "2026-12-12T11:14:55Z",
+              "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+              "section_hint": "politics"
+            },
+            {
+              "id": "2c9b9f379fe36a68",
+              "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+              "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-12T11:22:22Z",
+              "summary": "<p>Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised</p><p>A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks.</p><p>The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more numerous.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/9f3c8916439dab776da1fa9b46d95e6591956c47/346_0_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=a97e9ed627c6ee66e7fd9f421a86cf99",
+              "section_hint": "business"
+            },
+            {
+              "id": "aa3adc68ffce41f0",
+              "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+              "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+              "source": "BBC News",
+              "published_at": "2026-12-10T13:26:22Z",
+              "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "505938985f46da93",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+              "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+              "source": "BBC News",
+              "published_at": "2026-12-09T19:19:54Z",
+              "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "de71f09b68640270",
+              "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+              "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-12T16:29:55Z",
+              "summary": "<p>UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator</p><p>The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems.</p><p>The UK Atomic Energy Authority discovered a breach earlier this week, forcing it to suspend a range of its operations. The authority confirmed the incident on Friday through a notice on its website, adding it had closed some of its Microsoft services as a precautionary measure.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/d52113a60a5cf982d9afd1b6281b13b607e9b259/0_0_4160_3328/master/4160.jpg?width=140&quality=85&auto=format&fit=max&s=bbc2187b06eaec103c12612613533c30",
+              "section_hint": "politics"
+            },
+            {
+              "id": "099188dc1b6a7766",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+              "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+              "source": "BBC News",
+              "published_at": "2026-12-09T19:05:08Z",
+              "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "UK economy flatlines in October but the broader trend still looks fine",
+          "what_happened": "Britain's GDP showed zero growth in October, missing forecasts that had pointed to a modest expansion. The flat reading came despite the wider economy still posting solid growth over a longer horizon, according to the official data covered by the BBC. Analysts had been expecting a small uptick, making the stall a mild surprise rather than an outright warning sign.",
+          "potential_implications": "One month of flat growth is noise more than signal — UK monthly GDP figures are notoriously choppy and get revised often, so the sensible move is to wait for November and December prints before concluding anything has actually shifted. That said, a miss against consensus does nudge the probability distribution slightly toward a softer Q4 than the Bank of England has been pencilling in, which matters for how aggressively it cuts rates in early 2026. If this turns out to be a blip, expect commentators to quietly forget it happened; if it's the start of a pattern, it becomes the first data point in a 'stagnation returns' narrative that's been dormant since mid-year. Worth watching whether the slowdown is broad-based or concentrated in a sector (energy, construction, and retail are the usual suspects when October numbers wobble) — the implications for rate policy differ a lot depending on which it is.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+              "text": "frames the stall as a near-term disappointment that sits alongside, rather than overturns, a still-solid longer-run growth picture — the headline number undershot forecasts, but the broader trend gives little reason yet to call it a turning point."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "0ce2ec645c041ea8",
+              "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+              "title": "UK economy stalls in October but overall growth robust",
+              "source": "BBC News",
+              "published_at": "2026-12-11T10:07:51Z",
+              "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+              "section_hint": "business"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scitech",
+      "title": "Science & Technology",
+      "stories": [
+        {
+          "section": "scitech",
+          "headline": "A researcher found he could pull up anyone's passport data from six countries' border systems, including royals and ex-PMs",
+          "what_happened": "Security researcher Eaton Zveare says he discovered flaws in the immigration and border-control systems of six countries that let him access millions of travelers' passport and visa records. Among the exposed data were passports belonging to Prince Harry, Meghan Markle, and several former prime ministers, along with other government officials, executives, and celebrities. Zveare disclosed the vulnerabilities to the BBC and says he did so to pressure the affected governments into fixing them rather than to exploit the data himself.",
+          "potential_implications": "The uncomfortable pattern here is that it took an independent researcher, not the governments running these systems, to find flaws that apparently sat exposed for some unknown length of time touching millions of records. Border and immigration databases are attractive targets precisely because they're rich, centralized, and used across agencies with varying security maturity — a single weak API or misconfigured endpoint can cascade into exposure well beyond its original scope. The involvement of high-profile figures (ex-PMs, royals) will likely accelerate political attention and funding for fixes faster than if it had only affected ordinary travelers, which says something uncomfortable about how security investment actually gets prioritized. The harder question is scope: how long was this exploitable, did anyone else find it first, and what's the realistic odds this is one of several similar flaws sitting undiscovered in other countries' systems — my prior is that six is a lower bound, not the full count.",
+          "takes": [
+            {
+              "source": "Ars Technica",
+              "source_url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+              "text": "frames this as a systemic failure of border-system security architecture, noting the breach exposed data on millions of ordinary travelers alongside the high-profile names that are driving headlines."
+            },
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+              "text": "emphasizes the specific celebrity and political figures caught up in the exposure, using their names to illustrate just how deep the researcher's access went."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
+            "attribution": "Ars Technica",
+            "attribution_url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+          },
+          "articles": [
+            {
+              "id": "75b7cb93e3710f62",
+              "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+              "title": "The passport data of world leaders was exposed by flaws in border systems",
+              "source": "Ars Technica",
+              "published_at": "2026-12-11T11:00:59Z",
+              "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-500x500.jpg",
+              "section_hint": "scitech"
+            },
+            {
+              "id": "e59bede90fe8c00e",
+              "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+              "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+              "source": "BBC News",
+              "published_at": "2026-12-11T20:56:01Z",
+              "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "d3851b98103ed309",
+              "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+              "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+              "source": "BBC News",
+              "published_at": "2026-12-11T09:45:23Z",
+              "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce22/live/b3ba4080-f551-11f1-a11e-7d1d67700488.jpg",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "A critical Windows flaw is being exploited by seemingly every hacker crew at once",
+          "what_happened": "Ars Technica reports that a critical Windows vulnerability, dubbed NemesIIS, is under mass exploitation by dozens of distinct threat actors. Thousands of organizations have already been compromised, and security researchers say many victims likely don't yet know it. The flaw appears serious enough, and widely enough known among attackers, that it's being treated as a free-for-all rather than the work of one sophisticated group.",
+          "potential_implications": "The pattern here matters more than the specific bug: once a critical vulnerability becomes known to the broader criminal ecosystem rather than one patient APT, the window between disclosure and mass exploitation collapses from weeks to days, sometimes hours. That means patch management, historically a 'get to it this quarter' item for many IT departments, is increasingly a same-week liability issue, and the gap between fast-patching orgs and slow ones is where this year's breach headlines will come from. The 'many victims don't know yet' detail is the more unsettling part — it implies the eventual damage count will look worse in three months than it does today, which is the usual shape of these stories. Worth watching whether this accelerates the slow move toward attack-surface monitoring and faster patch-cycle tooling as a baseline enterprise expense rather than a nice-to-have.",
+          "takes": [
+            {
+              "source": "Ars Technica",
+              "source_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+              "text": "frames this as unusually chaotic even by zero-day standards, noting that dozens of independent adversaries rather than one or two sophisticated groups are racing to exploit the same hole, which suggests the vulnerability details spread through criminal channels faster than defenders could respond."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+            "attribution": "Ars Technica",
+            "attribution_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+          },
+          "articles": [
+            {
+              "id": "2eff0a45181ecbdf",
+              "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+              "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+              "source": "Ars Technica",
+              "published_at": "2026-12-10T21:02:53Z",
+              "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1-500x500.jpg",
+              "section_hint": "scitech"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "Voyager 1 goes dark for three weeks, comes back without anyone quite knowing why",
+          "what_happened": "Voyager 1 stopped sending usable data to Earth starting around November 14, and NASA's fix was essentially the oldest trick in IT support: power-cycle the system and see what happens. After roughly three weeks of outage, the spacecraft resumed transmitting engineering telemetry, but the root cause of the blackout remains unidentified. The probe is now more than one light-day from Earth, meaning any command takes over 24 hours just to arrive.",
+          "potential_implications": "Voyager 1 launched in 1977 and is running on a power supply that loses a few watts a year as its plutonium decays, so the engineering team has been shutting down instruments one by one for years just to keep the core systems alive. An unexplained three-week outage followed by a recovery that nobody can fully account for is exactly the pattern you'd expect from a spacecraft where redundant systems are failing in ways the original 1970s engineers never had test data for. The optimistic read is that this was a transient glitch, maybe a cosmic ray hit or a sensor fault, and the reboot cleared it the same way restarting your router clears a weird connectivity issue. The more sobering read is that each of these incidents is a preview of the one that doesn't resolve: at some point, probably within the next decade, a power-cycle attempt will go out and nothing will come back. There's no market signal here to anchor on, but the base rate for 1970s-era deep space hardware having a terminal failure in any given year is rising, not falling, simply because the power budget keeps shrinking and there's no way to send someone out to look at it.",
+          "takes": [
+            {
+              "source": "Ars Technica",
+              "source_url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+              "text": "frames the fix with dry amusement — the most famous machine humanity has ever built, 15 billion miles from home, and the troubleshooting step that actually worked was the same one IT support gives everyone."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
+            "attribution": "Ars Technica",
+            "attribution_url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+          },
+          "articles": [
+            {
+              "id": "36783ab9b79504ea",
+              "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+              "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+              "source": "Ars Technica",
+              "published_at": "2026-12-11T20:07:30Z",
+              "summary": "Voyager 1 is now more than one light-day from Earth.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-500x500.jpg",
+              "section_hint": "scitech"
+            },
+            {
+              "id": "5886912c5712a5f5",
+              "url": "https://finance.biggo.com/news/5dce48c4-a2d7-4b7b-9876-a6538b72660c",
+              "title": "Week Blackout, Root Cause Still a Mystery — BigGo Finance",
+              "source": "BigGo Finance",
+              "published_at": "2026-12-12T04:55:00Z",
+              "summary": "Voyager 1 resumed sending engineering telemetry to Earth after a roughly three-week outage that began Nov. 14, during which ground stations received…",
+              "image_url": "https://img.biggo.com/pVosMaRIi4Bk9AOrHufbHz-ytDLVeh62oycHgcYtfCE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzVkY2U0OGM0LWEyZDctNGI3Yi05ODc2LWE2NTM4YjcyNjYwY18xNzk3MDUxNTc5X2RlZmF1bHQuanBn.jpg",
+              "section_hint": "scitech"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "OpenAI's tidy per-query energy stats dodge the data center math that matters",
+          "what_happened": "OpenAI published a technical report this week claiming a median ChatGPT query uses 0.33 watt-hours of electricity, which it likened to about 15 seconds of television, plus a tiny fraction of a bottle of water. The Verge reports that these comparisons, while technically accurate, sidestep the aggregate and local impacts of the data center buildout actually powering the company's growth. The report doesn't address water drawn from specific stressed watersheds or the cumulative electricity load communities near new facilities are absorbing.",
+          "potential_implications": "Per-query efficiency numbers are the wrong unit of analysis if you're trying to understand whether AI infrastructure strains a local grid or aquifer — a tiny number times a billion queries a day still adds up to a very large number, and that's before accounting for training runs, which OpenAI's figures conveniently exclude. The more interesting signal for infrastructure watchers is on the supply side: a prediction market tracking whether the US begins building a nuclear-powered data center on a military base before 2030 sits at 59%, up a point this week. That's a tell that regardless of how AI companies frame their per-query footprint in PR terms, the people actually planning power procurement are treating cumulative AI demand as large enough to justify dedicated nuclear generation on federal land — not exactly the posture of an industry whose footprint rounds to a sesame seed.",
+          "takes": [
+            {
+              "source": "The Verge",
+              "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+              "text": "argues that OpenAI's sesame-seed and TV-second comparisons are a deliberate rhetorical move to make individually tiny numbers feel reassuring while avoiding any accounting of the aggregate, community-level toll of the data centers that make those tiny numbers possible."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will the US start the process of building a nuclear-powered data center on a military base before 2030?",
+              "probability": 0.59,
+              "delta_pp": 1.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxdatacenter"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+            "attribution": "The Verge",
+            "attribution_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+          },
+          "articles": [
+            {
+              "id": "145f5dd3b2f3ae57",
+              "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+              "title": "OpenAI’s new water and power numbers are missing the big picture",
+              "source": "The Verge",
+              "published_at": "2026-12-12T17:24:57Z",
+              "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+              "image_url": null,
+              "section_hint": "scitech"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "custom",
+      "title": "On the Radar: Wearables & Behavioral Health",
+      "stories": []
+    }
+  ],
+  "markets_moved": [
+    {
+      "platform": "kalshi",
+      "question": "Will Taye Atske Selassie leave office next in this set?",
+      "probability": 0.65,
+      "delta_pp": 63.5,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxafricaleaderout"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Best LLM at the end of the decade?",
+      "probability": 0.03,
+      "delta_pp": -43.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxbestllm"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will all remaining Millennium Prize Problems be solved before 2028?",
+      "probability": 0.6,
+      "delta_pp": 39.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxmillenniumall"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Best LLM at the end of the decade?",
+      "probability": 0.37,
+      "delta_pp": 33.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxbestllm"
+    },
+    {
+      "platform": "kalshi",
+      "question": "How much will a Fyre Festival 2 General Admission Ticket cost?",
+      "probability": 0.51,
+      "delta_pp": 29.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxfyrefestprice"
+    }
+  ],
+  "human_story": null,
+  "photo": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg/960px-Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Stargazer and Pegasus F43 in flight over Atlantic (KSC-20161212-PH LAL01 0009).jpg",
+    "description": "The Lockheed L-1011 TriStar Stargazer aircraft of Orbital ATK flying over the Atlantic Ocean offshore from Daytona Beach, Florida. The aircraft carries a Pegasus XL rocket with eight satellites of the Cyclone Global Navigation Satellite System.",
+    "attribution": "NASA/Lori Losey (Public domain)",
+    "link": "https://commons.wikimedia.org/wiki/File:Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_(KSC-20161212-PH_LAL01_0009).jpg"
+  }
+}
