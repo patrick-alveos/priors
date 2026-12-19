@@ -1,0 +1,860 @@
+{
+  "week": "2026-W51",
+  "period_start": "2026-12-12",
+  "period_end": "2026-12-19",
+  "digest_name": "Priors",
+  "tagline": "Update your priors, weekly.",
+  "accent_color": "#3E5C48",
+  "sections": [
+    {
+      "key": "politics",
+      "title": "Politics & Geopolitics",
+      "stories": [
+        {
+          "section": "politics",
+          "headline": "Burnham's 10-year plan picks a fight with the palace, and markets don't love it",
+          "what_happened": "Andy Burnham unveiled his long-promised 10-year plan for Britain, covering housing, rail fares, energy markets, and welfare, alongside a proposal to abolish the House of Lords and replace it with an indirectly elected senate of nations. Buckingham Palace publicly raised concerns about the plan, prompting Burnham to reveal he had sent it to the king in advance and insist he remains confident he can address the palace's worries. He said Britain \"cannot become a museum state,\" and Whitehall officials expressed surprise at the rare royal intervention. Separately, questions remain about how the broader plan will be funded, with the Guardian noting that headroom for higher public spending is \"very limited.\"",
+          "potential_implications": "Prediction markets moved Labour's odds of winning the next election from 45% to 38% over the week the plan dropped, which is a sharp move for a single week and worth taking seriously. The obvious read is that picking a constitutional fight with the monarchy, on top of an already thin funding story, cost more in perceived competence than it gained in reform credibility; voters tend to punish governments that look like they're relitigating institutions instead of fixing potholes and energy bills. But it's also possible the market move is noise, or reflects something else entirely in the news cycle that week — seven points is a lot to pin on one plan launch. The more durable question is whether Burnham can actually pay for any of this: the energy market changes and rail fare caps sound appealing in isolation, but without clear funding they read as promises rather than policy, and that gap is exactly the kind of thing that erodes trust faster than it builds it.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+              "text": "walks through what the plan concretely changes for ordinary people — housing supply, NHS and welfare — treating the constitutional fight as secondary to the bread-and-butter policy."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will Labour win the next U.K. election?",
+              "probability": 0.38,
+              "delta_pp": -7.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxukparty"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "c6116ec522483c0c",
+              "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+              "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+              "source": "BBC News",
+              "published_at": "2026-12-17T17:26:57Z",
+              "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "564842a5091a9dcd",
+              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+              "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+              "source": "BBC News",
+              "published_at": "2026-12-17T20:47:12Z",
+              "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "740d8e5249a5eab3",
+              "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+              "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-18T17:56:38Z",
+              "summary": "<p>The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan</p><p><strong>Zack Polanksi</strong> said the king made a <strong>“huge mistake”</strong> in responding to Burnhham’s plans for reform to the House of Lords.</p><p>Polanski said <a href=\"https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates?page=with%3Ablock-6b24f9498f086fb3baa6c92c#block-6b24f9498f086fb3baa6c92c\">earlier</a> that he supported the plan but that he also wanted to see electoral reform in the Commons.</p><p>To have an unelected monarch wade into this conversation in the way that he has, I think, demonstrates why we need more democracy in this country.</p><p>We need to make sure that the people who speak for us are representative and are elected.</p><p><strong>I think the king’s made a huge mistake. I think it’s a massive overreach.”</strong></p><",
+              "image_url": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&quality=85&auto=format&fit=max&s=17e287692f952546070f206e7ab99299",
+              "section_hint": "politics"
+            },
+            {
+              "id": "1951b704bfb1a4bd",
+              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+              "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-18T17:47:02Z",
+              "summary": "<p>Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals</p><p>The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles for publicly intervening in <a href=\"https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace\">plans to abolish the House of Lords</a>.</p><p>Sources in Whitehall said they were taken aback at the royal intervention, but insisted the prime minister had not been put off his proposals for radical constitutional reform.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/457_19_2692_2154/master/2692.jpg?width=140&quality=85&auto=format&fit=max&s=316cc2416dfbee721f6295d09c2881be",
+              "section_hint": "politics"
+            },
+            {
+              "id": "ced1c0097eb31da2",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+              "title": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-18T17:15:12Z",
+              "summary": "<p>Exclusive: Former chancellor says there is ‘no alternative’ as transport minister ponders whether project represents value for money</p><p>Rachel Reeves has urged ministers to “get on with” delivering the £5bn Leeds tram, and expressed frustration at a Whitehall review that criticised its handling by local leaders.</p><p>The former chancellor said there was “no alternative” to a tram network for the West Yorkshire city, as ministers weigh up whether the project represents value for money.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/c83a6b9fa3b657788b5594a5a22af91445e58065/0_0_5554_4444/master/5554.jpg?width=140&quality=85&auto=format&fit=max&s=afce3961f64701bf9399a05abaf2fffa",
+              "section_hint": "politics"
+            },
+            {
+              "id": "f3efce85087c0fb0",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+              "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-17T17:39:14Z",
+              "summary": "<p>While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited</p> <a href=\"https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/d38592536ff7397014b60593eb61a391ee00b408/469_114_3163_2530/master/3163.jpg?width=140&quality=85&auto=format&fit=max&s=365cef738ff9820c953ac3f8e0cd630f",
+              "section_hint": "business"
+            },
+            {
+              "id": "bc675ebb417d8fb7",
+              "url": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+              "title": "What to expect in Andy Burnham’s 10-year plan",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-16T22:30:56Z",
+              "summary": "<p>The prime minister will unveil his long-awaited blueprint, and is expected to have plans for housing, energy, AI and ties with Europe</p><p>Andy Burnham’s 10-year plan is coming, and just before Christmas as promised. The prime minister will set out the blueprint for, not just this parliament, but what Labour will offer in its next manifesto, on Thursday in a speech followed by a Commons statement.</p><p>Some elements have been heavily trailed, while others remain more opaque, but here the main areas expected to be included in the document.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/d6d9b54566390d42f4d00eb728ab7cdbd2726a3b/161_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=9ef627a3c48568675c6341e03b14eeb6",
+              "section_hint": "business"
+            },
+            {
+              "id": "48f961d6352e841c",
+              "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+              "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-19T07:00:32Z",
+              "summary": "<p>On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill</p><ul><li><p><a href=\"https://www.theguardian.com/politics/2026/dec/17/andy-burnham-10-year-plan-key-takeaways\">From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan?</a></p></li></ul><p>It was once Andy Burnham’s very own Rail Force One: the Avanti West Coast train between London and Manchester. And in June, in a move seemingly engineered to show how much he is one of us, he made his grand arrival down south, disembarking from the 10.54am service – 20 minutes late – to all but collect the keys to No 10 after ousting Keir Starmer.</p><p>Several months on, the prime minister finally launched his 10-year plan to rewire Britain on Thursday, and among the flurry of announcements was one close to his heart: extortionate rail fares.</p> <a href=\"https://www.theguardian.com/money/2026/dec/19/andy-burnham-rai",
+              "image_url": "https://i.guim.co.uk/img/media/06a71da0e48cf08ea0b8c97a4fd47ecc9415c77d/0_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=b41160336ebc6d5209398457f9e0ea12",
+              "section_hint": "business"
+            },
+            {
+              "id": "6d29d9bc73cb7a15",
+              "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+              "title": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-17T18:29:37Z",
+              "summary": "<p>Andy Burnham’s 10-year plan proposes big changes to how the UK electricity market works in what looks like a scaling back of clean energy ambitions </p><p>Hope for Britain? Here’s one bit that qualifies from the 10-year plan. The penny has dropped (finally) in government that <a href=\"https://www.theguardian.com/business/nils-pratley-on-finance/2025/jul/08/cost-of-clean-energy-uk-bills\">clean energy is not a free lunch</a> in itself, whatever the former energy secretary Ed Miliband <a href=\"https://x.com/Ed_Miliband/status/1836104858421940732\">used to tweet</a>.</p><p>To improve the UK’s energy market, ministers will <a href=\"https://www.theguardian.com/business/nils-pratley-on-finance/2025/oct/20/labour-clean-energy-plan-needs-a-revamp-get-real-on-costs-ignore-artificial-deadline\">need to have an iron grip on costs</a>, build the infrastructure in the right order, ensure ageing gas plants don’t become the accidental beneficiaries of energy transition and have an eye on industrial c",
+              "image_url": "https://i.guim.co.uk/img/media/9da08b53b1de57c6714b2d31a4823c97299d0378/148_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=b3155e60659e6265b7c6169d914d86bf",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Trump revives old threat to pull troops from South Korea over trade deficit",
+          "what_happened": "At a Mar-a-Lago meeting, Donald Trump told South Korean president Lee Jae Myung that the US would withdraw its troops from South Korea unless Seoul narrows the trade deficit with Washington and shoulders more of the cost of the US military presence. It's a threat Trump first raised during his first term, but this time he was more explicit about tying it directly to trade concessions. He also said he expects to meet North Korea's Kim Jong-un at some point next year.",
+          "potential_implications": "The headline threat is probably best read as leverage rather than a real policy shift — Trump made a nearly identical threat in 2018 and troop levels didn't move, and the US military footprint in South Korea serves American strategic interests (containing China, projecting power in the Pacific) that have nothing to do with trade math. Still, 'probably bluster' isn't the same as 'definitely bluster,' and alliance-as-leverage is now a recurring pattern rather than a one-off. The prediction market tracking whether Lee Jae Myung serves his full term ticked up slightly this week, from 62% to 64%, which suggests traders aren't reading this as a sign of imminent political crisis in Seoul — if anything, external pressure sometimes shores up a leader's domestic standing rather than undermining it. The more interesting subplot is the teased Kim Jong-un meeting: a renewed Trump-Kim summit track would be a bigger story than troop-level brinkmanship, and worth watching for whether it materializes or joins the long list of 'sometime next year' promises that quietly evaporate.",
+          "takes": [],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will South Korean President Lee Jae-myung serve their full term?",
+              "probability": 0.64,
+              "delta_pp": 2.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxfulltermskpres"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "d453f1556a6807ba",
+              "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+              "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-19T01:17:07Z",
+              "summary": "<p>In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’</p><p>Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.</p><p>During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated <a href=\"https://www.theguardian.com/us-news/2018/may/04/trump-tells-pentagon-to-sketch-out-south-korea-troop-cuts\">a threat he has made since his first term</a>, but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit.</p> <a href=\"https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced\">Continue reading...</",
+              "image_url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Maduro's fall keeps generating court cases, and the weirdest one involves a soldier's $400,000 bet",
+          "what_happened": "The ICC unsealed arrest warrants, originally issued last year, for two senior Venezuelan security officials accused of torture, rape, and persecution carried out between 2017 and 2020 under Nicolás Maduro's government. Separately, a lawyer for Maduro asked a Manhattan federal judge to dismiss drug-trafficking and torture charges against him, arguing he still deserves head-of-state immunity. And a US soldier, Gannon Ken Van Dyke, was convicted of wire fraud over a $400,000 bet that correctly predicted Maduro's ouster, though he was acquitted of four other charges, including unlawfully trading on confidential information.",
+          "potential_implications": "The Maduro story has split into three distinct legal tracks, each moving at its own speed and none likely to resolve cleanly. The ICC warrants show that international accountability mechanisms can outlast the dictator himself by years, but unsealing a warrant is a long way from a trial — Hernández Dala and Granko Arteaga would need to be in custody somewhere the ICC can reach, which is its own open question. The immunity argument in Maduro's own case looks like a long shot: head-of-state immunity is strongest for sitting leaders, and Maduro's deposition — by a US military operation, no less — makes 'sovereign immunity' a tough sell to a federal judge, though his lawyers may just be playing for delay rather than victory. The Van Dyke verdict is the most interesting footnote for people who think about prediction markets: a split verdict (guilty of fraud, acquitted of trading on inside information) suggests the jury believed he lied about something to place the bet, but wasn't convinced the information itself was improperly obtained — a distinction that will matter a lot if betting markets on geopolitical events (coups, wars, arrests) become more common and start attracting people with genuine access to classified movements.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+              "text": "zeroes in on the oddity of a US soldier being convicted of fraud over a bet on Maduro's capture while being cleared of the more serious charge of trading on inside information."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "4deb7071c2453714",
+              "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+              "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-17T19:21:42Z",
+              "summary": "<p>International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro</p><p>The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator <a href=\"https://www.theguardian.com/world/nicolas-maduro\">Nicolás Maduro</a>.</p><p>Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are <a href=\"https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko\">accused</a> of committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=140&quality=85&auto=format&fit=max&s=dca0e06f2d1a0d1edc1bcdcfb526539f",
+              "section_hint": "politics"
+            },
+            {
+              "id": "777da29eddf0c750",
+              "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+              "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-17T17:52:54Z",
+              "summary": "<p>Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges</p><p>A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country.</p><p>Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e",
+              "section_hint": "politics"
+            },
+            {
+              "id": "da1a2bfb0891841b",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+              "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+              "source": "BBC News",
+              "published_at": "2026-12-19T00:12:39Z",
+              "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+              "section_hint": "politics"
+            }
+          ]
+        },
+        {
+          "section": "politics",
+          "headline": "Ukraine strikes Kerch bridge again, but Russia reopens the trains by lunchtime",
+          "what_happened": "Ukrainian drones hit the Kerch rail bridge linking occupied Crimea to Russia, according to Russia's transport ministry. Train traffic was suspended for a few hours before resuming, and the extent of the damage remains unclear. This follows a strike last month that knocked out the bridge's parallel roadway span.",
+          "potential_implications": "The headline here is less about this single strike and more about the pattern: Ukraine has now hit the same bridge twice in a month, after the roadway span went down in November. Even if each individual strike causes only modest, repairable damage, the cumulative effect is to keep Russia's single overland link to Crimea in a state of perpetual repair rather than full function, which matters for military logistics even when it doesn't make for dramatic footage. The more interesting signal is that Ukraine retains the drone range and targeting precision to keep doing this nearly three years into a war where Western commentary periodically declares Ukrainian long-range capability exhausted. Whether this is pure attrition strategy or also a deliberate show of capability ahead of any ceasefire negotiations is hard to say from the outside — a bridge that can be hit on demand is a useful card to hold at a bargaining table. The symmetry worth watching: if rail traffic keeps getting restored within hours each time, that argues for 'theater with real costs' rather than 'strategic denial,' and the two have very different implications for how much longer Russia can treat Crimea as securely connected.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+              "text": "sticks to the facts on hand — trains halted, service restored, damage extent still unknown — without speculating on what repeated strikes mean for Russia's broader logistics in Crimea."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "3040a44c85de53a0",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+              "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+              "source": "BBC News",
+              "published_at": "2026-12-19T05:13:33Z",
+              "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+              "section_hint": "politics"
+            },
+            {
+              "id": "f1691b64f938d15b",
+              "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+              "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+              "source": "World news | The Guardian",
+              "published_at": "2026-12-18T13:22:23Z",
+              "summary": "<p>Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month</p><p>Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after <a href=\"https://www.theguardian.com/world/2026/nov/17/ukraine-strikes-critical-damage-russia-kerch-bridge-crimea\">similar strikes last month</a> brought down the parallel roadway.</p><p>The attacks led to a suspension of rail traffic but initial reports suggest the damage was not severe. Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/7bf9a341fba5dbbab43e28b309e86834e12fbee2/589_0_2461_1969/master/2461.jpg?width=140&quality=85&auto=format&fit=max&s=296530476aa11339df96f7cace7ef3c2",
+              "section_hint": "politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "Business & Markets",
+      "stories": [
+        {
+          "section": "business",
+          "headline": "Bank of England holds rates at 4%, governor's vote breaks the tie",
+          "what_happened": "The Bank of England's Monetary Policy Committee voted 5-4 to hold interest rates at 4%, with governor Andrew Bailey casting the deciding vote. The decision surprised City analysts, most of whom had priced in a rise to counter rising prices. The hold comes as UK households face higher winter energy bills linked to the conflict in the Middle East, and the Bank flagged that a rate rise in February remains possible.",
+          "potential_implications": "A 5-4 split with the governor as tiebreaker is about as close as these votes get, and it tells you the MPC itself is genuinely torn between two real risks: inflation that energy costs could reaccelerate, versus an economy that looks too fragile to absorb tighter credit. Markets had leaned toward a hike, so this is a modest dovish surprise, mortgage holders on trackers or facing remortgaging get a reprieve, at least for six more weeks, while savers get slightly worse rates than they might have expected. The explicit flagging of a possible February rise means this isn't a signal of a dovish pivot so much as a one-meeting punt; if energy-driven inflation data comes in hot over the next few weeks, expect the committee to flip. The more interesting read is what a bare-majority hold, driven by growth fears rather than inflation comfort, says about the Bank's confidence in the UK economy heading into next year.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+              "text": "emphasizes that most City analysts got this one wrong, having priced in a hike, and treats the hold as a reminder that a February rise is still very much on the table."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "4f21fcb6ccbf1a8d",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+              "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+              "source": "BBC News",
+              "published_at": "2026-12-17T15:34:08Z",
+              "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "6ec757d968d11c9d",
+              "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+              "title": "Bank of England leaves interest rates on hold at 4%",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-17T16:19:44Z",
+              "summary": "<p>MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy</p><p>The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in the Middle East.</p><p>In a decision wrongfooting City predictions for a rise, the Bank’s monetary policy committee (MPC) voted by a narrow majority of five to four to hold its critical base rate unchanged, with the governor, Andrew Bailey, casting the deciding vote.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/aa200c01fe952f79c219cafd9b1c79cfde58ce2b/143_252_6183_4950/master/6183.jpg?width=140&quality=85&auto=format&fit=max&s=a29f635f35dac47f69959dce5da099c8",
+              "section_hint": "business"
+            },
+            {
+              "id": "e4d30dd890d180c8",
+              "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+              "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+              "source": "BBC News",
+              "published_at": "2026-12-17T13:43:08Z",
+              "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "2026 is on pace to be the worst year for data breaches ever recorded, and AI is a big reason why",
+          "what_happened": "The UK's Information Commissioner's Office says Britain is now being hit by more than 100 cyber-attacks a week involving personal data, enough to make 2026 the worst hacking year on record. Recent weeks have seen Sainsbury's, New Look, AJ Bell, The Warehouse, AS Colour, Kmart and Ara Institute of Canterbury all disclose breaches, spanning retail, finance and education across the UK, Australia and New Zealand. The BBC reports an unprecedented surge in attack volume over just the last two months, hitting both major brands and smaller services simultaneously.",
+          "potential_implications": "No prediction markets are tracking this, so the update has to be qualitative, but the pattern is distinctive enough to say something about it: this isn't one big breach cascading through supply chains (like a MOVEit or SolarWinds event), it's many unrelated organizations across three countries getting hit in a short window, which points toward a lowered cost of attack rather than a single shared vulnerability. The Guardian's framing — that AI tooling is 'supercharging' the wave — is the most parsimonious explanation if true, since phishing, reconnaissance, and exploit-chaining are exactly the kind of grunt work that scales cheaply with language models. If that's right, the base rate for 'average company gets breached' should shift upward structurally, not just for this quarter, because the attacker's marginal cost per target has dropped while most corporate defenses (patching cadence, employee training, incident response budgets) haven't adjusted nearly as fast. For executives, the practical takeaway is that breach disclosure is becoming a near-routine cost of doing business rather than a rare crisis, which has implications for how cyber-insurance gets priced, how boards budget for security, and how much reputational damage a breach actually inflicts once it's this common (my guess: less per-incident damage, since customers are growing numb to the headlines, but higher aggregate regulatory and legal exposure). The one thing that would make me revise this story is if forensic reports later show these breaches share a common upstream vendor or vulnerability — that would turn a 'structural AI-driven surge' story back into a more familiar 'supply chain failure' story.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+              "text": "frames the surge as unprecedented in scale over just the last two months, hitting both household-name brands and everyday services indiscriminately."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "e53cf84bf1adf7cd",
+              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+              "title": "We have never seen this many cyber-attacks. This is why they're happening",
+              "source": "BBC News",
+              "published_at": "2026-12-18T16:25:48Z",
+              "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "fe11bd47df5c7eb0",
+              "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+              "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-18T08:22:11Z",
+              "summary": "<p>Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record</p><p>• <a href=\"https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack\">Have you protected your passwords? What to do if you’re caught in a data hack</a></p><p>Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record.</p><p>After <a href=\"https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack\">the supermarket Sainsbury’s</a>, the fashion retailer New Look and <a href=\"https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown\">the investment platform AJ Bell</a> became the latest household names struck by hackers, the Information Commissioner’s Office (ICO) said the number of report",
+              "image_url": "https://i.guim.co.uk/img/media/dfe8087e539ab79a1749482134e517eb4c79d7fa/985_392_4141_3313/master/4141.jpg?width=140&quality=85&auto=format&fit=max&s=2a8e0e89ce7f28f3712e15a2ba021b30",
+              "section_hint": "business"
+            },
+            {
+              "id": "08b375249f19e212",
+              "url": "https://www.nine.com.au/australia-news/live-updates-the-latest-on-the-cyberattack-hacking-crisis-hitting-australia-20261219-p61noj.html",
+              "title": "Live updates: The latest on the cyberattack hacking crisis hitting Australia",
+              "source": "Nine.com.au",
+              "published_at": "2026-12-18T20:29:39Z",
+              "summary": "We’re several weeks into the crisis with little sign it will end any time soon.",
+              "image_url": "https://static.ffx.io/images/$zoom_0.7286%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/80309b5df395c2974474515415559144a38792f0295ac1d46998457acaa3ab5a",
+              "section_hint": "business"
+            },
+            {
+              "id": "984009840854ce81",
+              "url": "https://www.nzherald.co.nz/business/the-warehouse-as-colour-kmart-and-ara-institute-among-organisations-caught-up-in-cyber-security-breaches/P3TJVENCMRBYNNMH6LU2WFCFBE/",
+              "title": "The Warehouse, AS Colour, Kmart and Ara Institute among organisations caught up in cyber security breaches",
+              "source": "NZ Herald",
+              "published_at": "2026-12-18T20:26:03Z",
+              "summary": "The Warehouse, AS Colour and Ara Institute of Canterbury are among New Zealand organisations caught up in a wave of cyber security breaches affecting...",
+              "image_url": "https://www.nzherald.co.nz/resizer/v2/HPGGJR6A3FH55O6HZPHJK5VLPQ.jpg?auth=7dcba8bb703c99a5aae339ee3de10fb3bb5213f8a8c05e2076b85aa3972234a3&width=1200&height=675&quality=70&smart=true",
+              "section_hint": "business"
+            },
+            {
+              "id": "114f877197fa559c",
+              "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+              "title": "A company has been hacked and my data has been stolen - what should I do?",
+              "source": "BBC News",
+              "published_at": "2026-12-17T10:07:16Z",
+              "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "Nvidia's Huang scandal widens: $1 salary, Congress hearings, and a commerce secretary under fire",
+          "what_happened": "US commerce secretary Howard Lutnick faced a combative Senate hearing over alleged Nvidia chip smuggling to China, dismissing some accusations as \"fake news\" while a Republican senator told him he was \"hurting your country.\" Separately, Nvidia CEO Jensen Huang told members of Congress he had more sexual encounters with foreign nationals than previously disclosed, amid allegations tying him to an alleged Chinese intelligence asset. In the fallout, Nvidia's board agreed to cut Huang's pay to $1 a year, and his personal net worth has reportedly dropped sharply.",
+          "potential_implications": "The obvious question is whether this dents Nvidia's market position or just its CEO's reputation. A prediction market tracking whether China develops functional EUV lithography by 2027 — the real bottleneck for indigenous chipmaking — sits at just 2%, unchanged week-over-week, which suggests informed observers don't think this scandal meaningfully accelerates China's ability to make its own advanced chips, whatever GPUs may have slipped across the border. That argues the bigger risks here are political and reputational rather than strategic: continued export-control chaos in Washington, governance scrutiny at Nvidia, and a possible opening for rivals to pitch themselves as the more boring, less scandal-prone alternative. Worth remembering the base rate on CEO scandals — most don't meaningfully dent a company's competitive moat unless the scandal itself touches the product (here, arguably, it does, since the allegations are about chips, not just personal conduct).",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+              "text": "notes rival chipmakers are positioned to pitch themselves as the stable alternative while Nvidia's leadership is distracted, though no major customer has defected yet."
+            },
+            {
+              "source": "Tekedia",
+              "source_url": "https://www.tekedia.com/jensen-huangs-net-worth-takes-a-massive-hit-as-nvidia-ceo-agrees-to-earn-just-1-a-year-amid-controversy/",
+              "text": "frames the $1 salary as a desperate, largely symbolic move by a CEO scrambling to preserve legitimacy as his fortune and credibility erode together."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will China obtains or develops a functional extreme ultraviolet (EUV) lithography machine that is capable of patterning semiconductor wafers in a fabrication facility be confirmed before Jan 1, 2027?",
+              "probability": 0.02,
+              "delta_pp": 0.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxchinaeuv"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "8b76c9ab02743720",
+              "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+              "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+              "source": "BBC News",
+              "published_at": "2026-12-17T23:22:33Z",
+              "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "6e68675eb90e6328",
+              "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+              "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+              "source": "BBC News",
+              "published_at": "2026-12-17T00:18:13Z",
+              "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "9b3f5107501d4776",
+              "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+              "title": "Will the Nvidia scandal help rival chip makers?",
+              "source": "BBC News",
+              "published_at": "2026-12-15T00:03:13Z",
+              "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "4bb8e22a967bf978",
+              "url": "https://www.tekedia.com/jensen-huangs-net-worth-takes-a-massive-hit-as-nvidia-ceo-agrees-to-earn-just-1-a-year-amid-controversy/",
+              "title": "Jensen Huang’s Net Worth Takes a Massive Hit as Nvidia CEO Agrees to Earn Just $1 a Year Amid Controversy",
+              "source": "Tekedia",
+              "published_at": "2026-12-18T20:24:57Z",
+              "summary": "Jensen Huang, the billionaire chief executive of Nvidia, is facing one of the most turbulent periods of his career as his personal fortune suffers a significant decline and his compensation package undergoes an extraordinary overhaul. The technology executive, who became one of the biggest financial beneficiaries of the artificial intelligence boom, has reportedly seen his […]",
+              "image_url": "https://www.tekedia.com/wp-content/uploads/2026/12/jensen-ndvidia.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "f13cd29cb1cd6325",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+              "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-17T06:00:05Z",
+              "summary": "<p>The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain</p><p>As it often does, the <a href=\"https://www.youtube.com/watch?v=D1G7MMopa0Y\">opening sketch</a> of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen Huang, said that in his evidence to Congress he would be making two points very clear: “One, I am the only person who can run my company. And two, I have no idea how that company works … like many of the smartest men in the world I am one of the dumbest men in the world.”</p><p>The careless genius cut a hapless figure on Capitol Hill, where he was questioned on whether he had helped China get hold of precious GPU chips and unwittingly shared goodness knows what other tech secrets with his lover, Alice Huang, alleged to be a Chinese intelligence asset. Just yesterday, he reportedly admitted to <a href=\"https://www.theguardian.com",
+              "image_url": "https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=140&quality=85&auto=format&fit=max&s=9fa305c17ec08304ad6c640564044635",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "business",
+          "headline": "EU hits TikTok with record €1.9bn fine over 'addictive' design",
+          "what_happened": "The European Union fined TikTok €1.9 billion ($2 billion) under the Digital Services Act, the largest penalty issued under that law so far. Regulators found the platform's recommendation algorithm and engagement features were designed to be addictive, particularly for younger users, and ordered TikTok to change them. TikTok says it strongly disagrees with the ruling and plans to appeal.",
+          "potential_implications": "This is less about the dollar figure — TikTok's parent ByteDance can absorb €1.9bn without much trouble — and more about precedent. The DSA has mostly been feared rather than enforced since it took effect; this is the clearest signal yet that Brussels is willing to use it against a major platform's core product, not just moderation failures or ad transparency. Expect Meta, Google, and Snap's compliance teams to be rereading this ruling closely this week, since 'addictive by design' is a standard that could in principle be applied to any recommendation algorithm, which is most of them. The appeal will likely take years and may narrow or soften the specific remedies, but the reputational and regulatory momentum probably doesn't reverse — EU enforcement actions tend to compound rather than fade. The open question is whether the US treats this as another data point in the broader TikTok-is-a-national-security-and-child-safety problem narrative, or shrugs it off as Europe doing its usual thing to American tech companies.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+              "text": "frames the fine primarily around TikTok's flat rejection of the decision and its planned appeal, treating this as the opening round of a longer legal fight rather than a settled matter."
+            },
+            {
+              "source": "Ars Technica",
+              "source_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+              "text": "emphasizes the scale of the penalty as a milestone for the Digital Services Act itself, reading it as evidence the law has teeth beyond its earlier, smaller enforcement actions."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "1f48d1b778860cc7",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "source": "BBC News",
+              "published_at": "2026-12-17T14:03:48Z",
+              "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+              "section_hint": "business"
+            },
+            {
+              "id": "c47e8a63898c7743",
+              "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+              "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+              "source": "Ars Technica",
+              "published_at": "2026-12-17T18:46:25Z",
+              "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-500x500-1797531457.jpg",
+              "section_hint": "scitech"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scitech",
+      "title": "Science & Technology",
+      "stories": [
+        {
+          "section": "scitech",
+          "headline": "Google DeepMind's interpretability lead quits, warns of an 'AI Chernobyl'",
+          "what_happened": "Neel Nanda, who led the interpretability team at Google DeepMind, announced his resignation this week. In an accompanying op-ed, he said the AI industry is moving faster than researchers can develop tools to understand what's happening inside these models, and that he no longer expects interpretability work to mature in time to catch an AI going rogue before it matters. He's leaving to focus instead on efforts to slow the pace of AI development broadly, describing the risk as a potential 'AI Chernobyl.'",
+          "potential_implications": "Nanda isn't a random alarmist — he's one of the people who built the interpretability field, so his pessimism about whether it can keep pace carries more weight than a generic 'AI is scary' warning. That said, there's a real selection effect here: safety researchers who grow convinced that labs are racing too fast are exactly the ones who quit loudly, so each individual departure is weaker evidence than the accumulating pattern of them. Worth noting the market tracking any company announcing AGI before 2028 dropped 6 points this week to 47%, which could mean traders are quietly discounting the industry's own confidence in its timelines — though a single week-over-week move this size is also well within noise, and causality here is a guess, not a fact. Meanwhile the market on which company will hold the top AI model by 2030 ticked up 3 points to 47%, suggesting competitive jockeying is, if anything, intensifying rather than slowing — which is the opposite of what Nanda is asking for. If more senior interpretability or safety staff follow him out the door in the coming months, that's the signal to watch; one resignation is a data point, three or four is a trend.",
+          "takes": [],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Jan 1, 2028?",
+              "probability": 0.47,
+              "delta_pp": -6.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxagico"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Which companies will have the top AI model before 2030?",
+              "probability": 0.47,
+              "delta_pp": 3.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxtopllmgeneral"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "ffd356a741eaf93b",
+              "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+              "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-18T19:37:05Z",
+              "summary": "<p>Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate</p><ul><li><p><a href=\"https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development\">I’m resigning from Google DeepMind. We must slow AI development – now</a></p></li></ul><p>A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”.</p><p>Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=5f681b554b09ab626175245ffadae287",
+              "section_hint": "business"
+            },
+            {
+              "id": "900c1b11d95bb7de",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+              "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+              "source": "Business | The Guardian",
+              "published_at": "2026-12-18T19:38:03Z",
+              "summary": "<p>I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world time</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown\">Lead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown</a></p></li></ul><p>I just resigned from Google, where I led the interpretability team. AI interpretability, a field I helped build, is the study of how to read the “minds” – understand the reasoning – of AIs. A central hope of plans to make AI safe is that we could use interpretability to notice before AIs go rogue.</p><p>Unfortunately, AI development is going too fast. I don’t expect interpretability to be ready in time. We urgently need to slow the pace of AI development, so I am shifting my focus to buying the world time.</p> <a href=\"https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development\">Continue reading...</a>",
+              "image_url": "https://i.guim.co.uk/img/media/6c8978138334eda548cabc28d126f2f7faa17f46/347_0_3497_2797/master/3497.jpg?width=140&quality=85&auto=format&fit=max&s=c30f3e2c2de19962bffd4b9155456766",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "US states sue OpenAI, Anthropic, and Google over 'ultrahazardous' AI",
+          "what_happened": "A coalition of US states has filed lawsuits against OpenAI, Anthropic, and Google, alleging their AI models pose 'ultrahazardous' risks to the public. The suits seek court-mandated safety measures and want the companies held legally liable for harms their models cause. This marks one of the first coordinated state-level legal actions targeting frontier AI developers directly over safety practices rather than copyright or privacy issues.",
+          "potential_implications": "This is less about any single incident and more about states trying to do federally what Washington hasn't: impose binding liability on AI labs before, rather than after, a major harm occurs. The 'ultrahazardous' framing is a legal term of art — it's the same standard historically applied to things like explosives or hazardous chemical storage, where strict liability applies regardless of negligence. If courts accept that framing for AI, it would be a meaningful shift from the current regime (mostly voluntary commitments and light-touch state AI laws) toward something closer to product liability for blasting caps. The base rate for this kind of novel legal theory succeeding against well-resourced defendants is not great — courts tend to be conservative about extending strict liability to new categories, and these suits will likely take years and face aggressive motions to dismiss. But even a partial win, or just surviving to discovery, could reshape how labs approach deployment decisions, insurance, and disclosure, since the mere threat of ultrahazardous-liability precedent changes risk calculus for boards and insurers well before any verdict.",
+          "takes": [
+            {
+              "source": "BBC News",
+              "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+              "text": "frames the suits as an attempt by states to force safety measures and liability rules onto AI companies through the courts, given the absence of comprehensive federal legislation."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "og",
+            "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+            "attribution": "BBC News",
+            "attribution_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+          },
+          "articles": [
+            {
+              "id": "8c65bfef756ae0a9",
+              "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+              "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+              "source": "BBC News",
+              "published_at": "2026-12-17T01:19:32Z",
+              "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+              "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "SpaceX aims for a Starship double catch on its last flight of 2026",
+          "what_happened": "SpaceX is set to launch Starship Flight 16 on Dec. 20, the company's final Starship mission of the year, attempting to catch both the Super Heavy booster and the Starship upper stage with the launch tower's mechanical arms in a single mission. Previous flights have landed one or the other, but never both simultaneously. Separately, Ars Technica reports on the buildout at Florida's Space Coast, including fueling tests, engine integration, and static fires, ahead of Starship's first launch from that site.",
+          "potential_implications": "A full double catch would be a meaningful operational milestone, not because the physics is new (SpaceX has caught boosters before) but because it demonstrates the kind of repeatable, low-turnaround recovery that makes the whole reusability pitch economically real rather than just technically impressive. If it fails, that's not alarming on its own given how young this capability is; what would be more informative is whether a failure stems from a known, already-mitigated issue or something new. The Florida buildout matters for a different reason: it's the clearest signal yet that SpaceX is trying to scale Starship launch cadence beyond what Boca Chica alone can support, which is a prerequisite for any serious Mars or lunar cargo timeline. On the Mars side specifically, prediction markets have ticked up only modestly this week — landing something on Mars by 2030 at 23% (+2pp), a crewed mission at 15% (+1pp) — which suggests traders see this flight as incremental progress rather than a step-change, a reasonable read given how much infrastructure (in-orbit refueling, Mars-specific life support, regulatory approval) still sits between here and there.",
+          "takes": [
+            {
+              "source": "Space",
+              "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+              "text": "frames the double landing attempt as historic, emphasizing that nailing both catches in one flight would be a first for the program and a capstone to 2026's test campaign."
+            },
+            {
+              "source": "Engadget",
+              "source_url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
+              "text": "notes this is a repeat attempt, pointing out SpaceX has tried and not fully succeeded at the double catch before, which tempers expectations for a clean result."
+            },
+            {
+              "source": "Ars Technica",
+              "source_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+              "text": "focuses less on this weekend's launch and more on the infrastructure milestones still needed before Starship can fly from Florida, suggesting the real story is cadence and scale rather than any single flight."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "Will SpaceX land anything on Mars before 2030?",
+              "probability": 0.23,
+              "delta_pp": 2.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxspacexmars"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Manned Starship mission to Mars before 2030?",
+              "probability": 0.15,
+              "delta_pp": 1.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxstarshipmars"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
+            "attribution": "Ars Technica",
+            "attribution_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+          },
+          "articles": [
+            {
+              "id": "e8a1a464e5501644",
+              "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+              "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+              "source": "Ars Technica",
+              "published_at": "2026-12-18T21:06:44Z",
+              "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+              "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-500x500.jpg",
+              "section_hint": "scitech"
+            },
+            {
+              "id": "1cc0db436900ff1a",
+              "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+              "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+              "source": "Space",
+              "published_at": "2026-12-18T20:51:42Z",
+              "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
+              "image_url": "https://cdn.mos.cms.futurecdn.net/rQqq3NpyFi8zFkh5qhxykn-1280-80.png",
+              "section_hint": "business"
+            },
+            {
+              "id": "5f7733139be9f8ce",
+              "url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
+              "title": "SpaceX Will Attempt A Starship Double Catch Again This Weekend",
+              "source": "Engadget",
+              "published_at": "2026-12-18T20:16:46Z",
+              "summary": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
+              "image_url": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
+              "section_hint": "business"
+            }
+          ]
+        },
+        {
+          "section": "scitech",
+          "headline": "FTC and DOJ say AI 'reverse acquihires' can't dodge antitrust review",
+          "what_happened": "The FTC and DOJ issued a joint policy statement targeting \"reverse acquihires\" — deals where a big company absorbs a startup's key talent and technology through licensing or hiring arrangements rather than a formal acquisition. These structures have proliferated in AI, letting companies like Microsoft and Google bring aboard entire teams and underlying tech without triggering a full merger. The agencies say such deals still need to be reported under Hart-Scott-Rodino rules when they function as de facto acquisitions.",
+          "potential_implications": "This is a policy statement, not new legislation, so its teeth depend entirely on how aggressively the agencies actually pursue these deals — and on how courts respond when companies push back. That's worth keeping in perspective given the regulators' recent track record: prediction markets this week put DOJ's odds of winning its Apple antitrust case at just 18% (down 3 points) and a court finding Amazon maintained an illegal monopoly at 41% (down 4 points). Both of those drops suggest the current enforcement environment is trending favorable to defendants, which should temper expectations that this statement alone will meaningfully slow AI consolidation. The more likely near-term effect is friction rather than prevention: companies doing these deals will lawyer up more, structure them more carefully, and perhaps close them slightly slower, but the underlying incentive — big companies want talent and IP without the liabilities of a full acquisition — isn't going away. Startups lose a bit of the optionality that made reverse acquihires attractive as a soft-landing exit, which could marginally discourage some founders from building toward that outcome at all.",
+          "takes": [
+            {
+              "source": "The Verge",
+              "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+              "text": "frames this as regulators catching up to a workaround that tech giants have used specifically in the AI boom to scoop up startups' people and technology while sidestepping the merger review process that would normally scrutinize such consolidation."
+            }
+          ],
+          "forecasts": [
+            {
+              "platform": "kalshi",
+              "question": "DOJ wins their anti-trust case against Apple?",
+              "probability": 0.18,
+              "delta_pp": -3.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxappleus"
+            },
+            {
+              "platform": "kalshi",
+              "question": "Will a court find that Amazon has illegally maintained a monopoly?",
+              "probability": 0.41,
+              "delta_pp": -4.0,
+              "delta_label": "week-over-week",
+              "url": "https://kalshi.com/markets/kxamazonftc"
+            }
+          ],
+          "no_market_note": false,
+          "image": {
+            "kind": "og",
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+            "attribution": "The Verge",
+            "attribution_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+          },
+          "articles": [
+            {
+              "id": "459b9f1e320ff2ad",
+              "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+              "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+              "source": "The Verge",
+              "published_at": "2026-12-18T22:37:33Z",
+              "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+              "image_url": null,
+              "section_hint": "scitech"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "custom",
+      "title": "On the Radar: Wearables & Behavioral Health",
+      "stories": [
+        {
+          "section": "custom",
+          "headline": "Budget smartwatches now promise whoop-style recovery scores for under ₹10,000, no subscription needed",
+          "what_happened": "A roundup from Hindustan Times highlights five smartwatches priced under ₹10,000 (roughly $120) that use onboard AI to track overnight sleep, heart rate variability, and generate morning \"readiness\" scores. None of them require a subscription to unlock these features. The article frames this as a budget alternative to premium wearables and fitness trackers that typically charge recurring fees for similar data.",
+          "potential_implications": "The interesting thing here isn't the hardware, it's the business model implication. Companies like Whoop and Oura built their valuations partly on the idea that continuous biometric tracking — sleep stages, HRV, recovery scores — was sticky enough to justify a subscription on top of the device cost. If $120 watches can approximate the same outputs for free, that's a soft signal that the data-processing layer is becoming commoditized faster than premium wearable makers might like. That said, 'approximate' is doing a lot of work: cheap PPG sensors and simplified algorithms tend to produce noisier HRV readings than medical-grade or premium sensors, so the actual accuracy gap between a ₹10,000 watch and a $300 one is probably still real, just invisible to most casual users who only look at the daily score. The more honest framing might be that budget wearables are good enough for casual health-curious consumers, while serious athletes and biohackers will keep paying for precision. Worth watching whether premium wearable companies respond by leaning harder into coaching/community features rather than raw data, since that's the part budget hardware can't easily copy.",
+          "takes": [
+            {
+              "source": "Hindustan Times",
+              "source_url": "https://www.hindustantimes.com/technology/5-ai-powered-smartwatches-under-10-000-that-track-overnight-sleep-recovery-morning-readiness-without-subscription-101796979282207.html",
+              "text": "frames the no-subscription angle as the main selling point, positioning these watches as a budget-friendly way to get fitness insights without recurring costs, implicitly inviting comparison to pricier subscription-based wearables."
+            }
+          ],
+          "forecasts": [],
+          "no_market_note": true,
+          "image": {
+            "kind": "card",
+            "url": null,
+            "attribution": null,
+            "attribution_url": null
+          },
+          "articles": [
+            {
+              "id": "34dfc8ad954f657f",
+              "url": "https://www.hindustantimes.com/technology/5-ai-powered-smartwatches-under-10-000-that-track-overnight-sleep-recovery-morning-readiness-without-subscription-101796979282207.html",
+              "title": "5 AI-powered smartwatches under ₹10,000 that track overnight sleep recovery morning readiness without subscription",
+              "source": "Hindustan Times",
+              "published_at": "2026-12-14T12:31:02Z",
+              "summary": "AI-powered smartwatches under ₹10,000 offer sleep tracking, HRV monitoring and recovery insights to help users understand fitness levels and daily readiness. | Technology News",
+              "image_url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/AI_smartwatch_1796988153245_wx9U_1796988165546_sF1N_de84f417-35c5-47c9-8c38-361ede994569_bIxz.png",
+              "section_hint": "custom"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "markets_moved": [
+    {
+      "platform": "kalshi",
+      "question": "GDP growth in 2030?",
+      "probability": 0.49,
+      "delta_pp": 47.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxgdpyear"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will the 12-month percentage change in CPI-U in December 2030 be above 4.5%?",
+      "probability": 0.6,
+      "delta_pp": 44.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxuscpiyear"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will Gadi Eisenkot be out as Prime Minister of Israel before Oct 1, 2027?",
+      "probability": 0.49,
+      "delta_pp": 42.0,
+      "delta_label": "day-over-day",
+      "url": "https://kalshi.com/markets/kxeisenkotout"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will SpaceX complete Phase 1 of Terafab before July 1, 2028?",
+      "probability": 0.59,
+      "delta_pp": 41.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxterafabcomplete"
+    },
+    {
+      "platform": "kalshi",
+      "question": "Will all remaining Millennium Prize Problems be solved before 2028?",
+      "probability": 0.24,
+      "delta_pp": -36.0,
+      "delta_label": "week-over-week",
+      "url": "https://kalshi.com/markets/kxmillenniumall"
+    }
+  ],
+  "human_story": {
+    "headline": "A Snowplow Driver's Midnight Escort for a Newborn",
+    "text": "When an Idaho hospital needed to rush a newborn girl 50 miles through a blinding snowstorm, paramedics called in veteran plow driver Deloy Kunz, even though he wasn't scheduled to work that night. Without hesitation, he climbed into his rig and spent hours clearing a path ahead of the ambulance, refusing to let it stop or get stranded in the whiteout. The crew had been blunt about the stakes: they couldn't afford to lose momentum with a newborn's life on the line. Kunz guided them the entire 50 miles, a stranger's late-night shift becoming the difference between a safe arrival and a dangerous delay.",
+    "source": "Good News Network",
+    "source_url": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
+    "image": {
+      "kind": "og",
+      "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/snowplow_driver_tight_16x9_12_11_26.jpg",
+      "attribution": "Good News Network",
+      "attribution_url": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/"
+    }
+  },
+  "photo": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/960px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg",
+    "description": "Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India.",
+    "attribution": "Tisha Mukherjee (CC BY-SA 4.0)",
+    "link": "https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg"
+  }
+}
